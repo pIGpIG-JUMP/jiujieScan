@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center|top" android:orientation="horizontal" android:id="@id/task_item_rl" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="3.0dp" android:layout_centerInParent="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:background="@drawable/shape_corner_blue" android:paddingBottom="@dimen/permission_dp_3" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="3.5">
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="11.0sp" android:textColor="@color/red" android:gravity="start" android:layout_gravity="center" android:id="@id/info_id" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_margin="@dimen/permission_dp_5" android:text="11" android:layout_weight="1.0" />
+                <TextView android:textSize="11.0sp" android:textColor="@color/gray70" android:ellipsize="end" android:gravity="end|center" android:layout_gravity="center" android:id="@id/commoditySupply" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="上传时间" android:maxLines="1" android:layout_weight="4.0" android:paddingEnd="@dimen/permission_dp_10" android:layout_marginEnd="@dimen/permission_dp_5" />
+            </LinearLayout>
+            <TextView android:textSize="13.0sp" android:textColor="@color/equ_color" android:gravity="start" android:layout_gravity="center" android:id="@id/barCode" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="1111111111111" android:paddingStart="@dimen/permission_dp_5" />
+            <TextView android:textSize="11.0sp" android:textColor="@color/colorLightGreen" android:ellipsize="end" android:gravity="start" android:id="@id/commodityName" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="名称名称名称名称名称名称名称名称名称名称名称名称名称名称名称" android:paddingStart="@dimen/permission_dp_5" />
+            <TextView android:textSize="11.0sp" android:textColor="@color/bg_black" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@id/commodityCustomer" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" />
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+                    <TextView android:textSize="11.0sp" android:textColor="@color/bg_black" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@id/commodityUpFlag" android:visibility="visible" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="备注" android:maxLines="1" android:layout_weight="3.0" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+                    <TextView android:textSize="11.0sp" android:textColor="@color/white" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@id/commodityRemarks" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="上传时间" android:maxLines="1" android:layout_weight="3.0" />
+                    <TextView android:textSize="11.0sp" android:textColor="@color/bg_black" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@id/commodityDate" android:background="@color/red" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="客户名称" android:maxLines="1" android:layout_weight="3.0" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

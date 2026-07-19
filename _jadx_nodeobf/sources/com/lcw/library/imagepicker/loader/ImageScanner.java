@@ -1,0 +1,57 @@
+package com.lcw.library.imagepicker.loader;
+
+import android.content.Context;
+import android.database.Cursor;
+import android.net.Uri;
+import android.provider.MediaStore;
+import com.lcw.library.imagepicker.data.MediaFile;
+
+/* JADX INFO: loaded from: classes.dex */
+public class ImageScanner extends AbsMediaScanner<MediaFile> {
+    public ImageScanner(Context context) {
+        super(context);
+    }
+
+    @Override // com.lcw.library.imagepicker.loader.AbsMediaScanner
+    protected Uri getScanUri() {
+        return MediaStore.Images.Media.EXTERNAL_CONTENT_URI;
+    }
+
+    @Override // com.lcw.library.imagepicker.loader.AbsMediaScanner
+    protected String[] getProjection() {
+        return new String[]{"_data", "mime_type", "bucket_id", "bucket_display_name", "datetaken"};
+    }
+
+    @Override // com.lcw.library.imagepicker.loader.AbsMediaScanner
+    protected String getSelection() {
+        return "mime_type=? or mime_type=? or mime_type=?";
+    }
+
+    @Override // com.lcw.library.imagepicker.loader.AbsMediaScanner
+    protected String[] getSelectionArgs() {
+        return new String[]{"image/jpeg", "image/png", "image/gif"};
+    }
+
+    @Override // com.lcw.library.imagepicker.loader.AbsMediaScanner
+    protected String getOrder() {
+        return "datetaken desc";
+    }
+
+    /* JADX INFO: Access modifiers changed from: protected */
+    /* JADX WARN: Can't rename method to resolve collision */
+    @Override // com.lcw.library.imagepicker.loader.AbsMediaScanner
+    public MediaFile parse(Cursor cursor) {
+        String path = cursor.getString(cursor.getColumnIndex("_data"));
+        String mime = cursor.getString(cursor.getColumnIndex("mime_type"));
+        Integer folderId = Integer.valueOf(cursor.getInt(cursor.getColumnIndex("bucket_id")));
+        String folderName = cursor.getString(cursor.getColumnIndex("bucket_display_name"));
+        long dateToken = cursor.getLong(cursor.getColumnIndex("datetaken"));
+        MediaFile mediaFile = new MediaFile();
+        mediaFile.setPath(path);
+        mediaFile.setMime(mime);
+        mediaFile.setFolderId(folderId);
+        mediaFile.setFolderName(folderName);
+        mediaFile.setDateToken(dateToken);
+        return mediaFile;
+    }
+}

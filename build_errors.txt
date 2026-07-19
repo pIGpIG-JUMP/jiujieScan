@@ -1,0 +1,1049 @@
+﻿> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+
+> Task :app:compileDebugJavaWithJavac FAILED
+.\gradlew.bat : D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\AliyunOssUtil.java:96: 错误: 找不到符号
+所在位置 C:\Users\ppjump\AppData\Local\Temp\ps-script-439e2f48-bc39-420d-9aec-eaffd283e196.ps1:81 字符: 1
++ .\gradlew.bat :app:compileDebugJavaWithJavac 2>&1 | Out-File "d:\jiuj ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (D:\jiujieScan\a...a:96: 错误: 找不到符号:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+                    e = e2;
+                    ^
+  符号:   变量 e
+  位置: 类 AliyunOssUtil
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\AliyunOssUtil.java:97: 错误: 找不到符号
+                    e.printStackTrace();
+                    ^
+  符号:   变量 e
+  位置: 类 AliyunOssUtil
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\AliyunOssUtil.java:100: 错误: 找不到符号
+                e = e3;
+                ^
+  符号:   变量 e
+  位置: 类 AliyunOssUtil
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\AliyunOssUtil.java:101: 错误: 找不到符号
+                e.printStackTrace();
+                ^
+  符号:   变量 e
+  位置: 类 AliyunOssUtil
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\AliyunOssUtil.java:104: 错误: 找不到符号
+            e = e4;
+            ^
+  符号:   变量 e
+  位置: 类 AliyunOssUtil
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\AliyunOssUtilWithCallback.java:209: 错误: 找不到符号
+                e = e2;
+                ^
+  符号:   变量 e
+  位置: 类 AliyunOssUtilWithCallback
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\AliyunOssUtilWithCallback.java:210: 错误: 找不到符号
+                e.printStackTrace();
+                ^
+  符号:   变量 e
+  位置: 类 AliyunOssUtilWithCallback
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\AliyunOssUtilWithCallback.java:217: 错误: 找不到符号
+            e = e3;
+            ^
+  符号:   变量 e
+  位置: 类 AliyunOssUtilWithCallback
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ExcelUtil.java:145: 错误: <匿名com.jiujie.scamqode.ExcelUtil$1>中的run()无
+法实现Runnable中的run()
+                                public void run() throws XmlPullParserException, IOException {
+                                            ^
+  被覆盖的方法未抛出IOException
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ExcelUtil.java:173: 错误: <匿名com.jiujie.scamqode.ExcelUtil$2>中的run()无
+法实现Runnable中的run()
+                                public void run() throws XmlPullParserException, IOException {
+                                            ^
+  被覆盖的方法未抛出IOException
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ExcelUtil.java:212: 错误: <匿名com.jiujie.scamqode.ExcelUtil$3>中的run()无
+法实现Runnable中的run()
+                            public void run() throws XmlPullParserException, IOException {
+                                        ^
+  被覆盖的方法未抛出IOException
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:150: 错误: 无法从静态上下文中引用非静态 变量 this
+                        SERVICEDATAHANDLER.this.lambda$finish$0$SERVICEDATAHANDLER$UploadRetryTracker(success, total);
+                                          ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:150: 错误: 找不到符号
+                        SERVICEDATAHANDLER.this.lambda$finish$0$SERVICEDATAHANDLER$UploadRetryTracker(success, total);
+                                               ^
+  符号: 方法 lambda$finish$0$SERVICEDATAHANDLER$UploadRetryTracker(int,int)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:193: 错误: <匿名com.jiujie.scamqode.SERVICEDATA
+HANDLER$3>中的run()无法实现Runnable中的run()
+                public final void run() throws Throwable {
+                                  ^
+  被覆盖的方法未抛出Throwable
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:293: 错误: 找不到符号
+                    e = e2;
+                    ^
+  符号:   变量 e
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:294: 错误: 找不到符号
+                    Log.e("SERVICEDATAHANDLER", "补传任务执行失败", e);
+                                                            ^
+  符号:   变量 e
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:332: 错误: 找不到符号
+            e = e3;
+            ^
+  符号:   变量 e
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:334: 错误: 找不到符号
+            th = th2;
+            ^
+  符号:   变量 th
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:343: 错误: 找不到符号
+            throw th;
+                  ^
+  符号:   变量 th
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:637: 错误: <匿名com.jiujie.scamqode.SERVICEDATA
+HANDLER$17>中的run()无法实现Runnable中的run()
+                    public final void run() throws Throwable {
+                                      ^
+  被覆盖的方法未抛出Throwable
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:696: 错误: 找不到符号
+                                    th = th2;
+                                    ^
+  符号:   变量 th
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:701: 错误: 找不到符号
+                                th = th3;
+                                ^
+  符号:   变量 th
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:706: 错误: 找不到符号
+                                throw th;
+                                      ^
+  符号:   变量 th
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:712: 错误: 找不到符号
+                                e = e2;
+                                ^
+  符号:   变量 e
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:714: 错误: 找不到符号
+                                Log.e(str5, "更新上传状态失败", e);
+                                                        ^
+  符号:   变量 e
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:720: 错误: 找不到符号
+                                th = th4;
+                                ^
+  符号:   变量 th
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:725: 错误: 找不到符号
+                                throw th;
+                                      ^
+  符号:   变量 th
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:733: 错误: 找不到符号
+                        e = e3;
+                        ^
+  符号:   变量 e
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:735: 错误: 找不到符号
+                        Log.e(str5, "更新上传状态失败", e);
+                                                ^
+  符号:   变量 e
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:741: 错误: 找不到符号
+                        th = th5;
+                        ^
+  符号:   变量 th
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:746: 错误: 找不到符号
+                        throw th;
+                              ^
+  符号:   变量 th
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:753: 错误: 找不到符号
+                e = e4;
+                ^
+  符号:   变量 e
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:756: 错误: 找不到符号
+                Log.e(str5, "更新上传状态失败", e);
+                                        ^
+  符号:   变量 e
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:762: 错误: 找不到符号
+                th = th6;
+                ^
+  符号:   变量 th
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:767: 错误: 找不到符号
+                throw th;
+                      ^
+  符号:   变量 th
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:777: 错误: 找不到符号
+            e = e5;
+            ^
+  符号:   变量 e
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:779: 错误: 找不到符号
+            th = th7;
+            ^
+  符号:   变量 th
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:288: 错误: 找不到符号
+                                    BaiduOCRRecognizer.this.lambda$onResponse$0$BaiduOCRRecognizer$2(str, oCRResultCall
+back, i2);
+                                                           ^
+  符号: 方法 lambda$onResponse$0$BaiduOCRRecognizer$2(String,OCRResultCallback,int)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1459: 错误: 找不到符号
+                            e = e2;
+                            ^
+  符号:   变量 e
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1463: 错误: 找不到符号
+                        e = e3;
+                        ^
+  符号:   变量 e
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1487: 错误: 找不到符号
+                                    e = e4;
+                                    ^
+  符号:   变量 e
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1490: 错误: 找不到符号
+                                e = e5;
+                                ^
+  符号:   变量 e
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1508: 错误: 找不到符号
+                                e = e6;
+                                ^
+  符号:   变量 e
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1513: 错误: 找不到符号
+                Log.e(str2, "从商品销售单中提取客户信息失败", e);
+                                               ^
+  符号:   变量 e
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1517: 错误: 找不到符号
+            e = e7;
+            ^
+  符号:   变量 e
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1778: 错误: 找不到符号
+                        Log.e(TAG, "提取产品信息失败", e);
+                                               ^
+  符号:   变量 e
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1954: 错误: 找不到符号
+                                e = e2;
+                                ^
+  符号:   变量 e
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1957: 错误: 找不到符号
+                            Log.e(TAG, "提取产品信息失败", e);
+                                                   ^
+  符号:   变量 e
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1966: 错误: 找不到符号
+                                while (r0.hasNext()) {
+                                       ^
+  符号:   变量 r0
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1968: 错误: 找不到符号
+                                    Log.i(TAG, "最终产品: " + product.productName + str11 + product.specification + ", 件数: 
+" + product.pieceCount + ", 瓶数: " + product.bottleCount);
+                                                          ^
+  符号:   变量 product
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1968: 错误: 找不到符号
+                                    Log.i(TAG, "最终产品: " + product.productName + str11 + product.specification + ", 件数: 
+" + product.pieceCount + ", 瓶数: " + product.bottleCount);
+                                                                                        ^
+  符号:   变量 product
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1968: 错误: 找不到符号
+                                    Log.i(TAG, "最终产品: " + product.productName + str11 + product.specification + ", 件数: 
+" + product.pieceCount + ", 瓶数: " + product.bottleCount);
+                                                                                                                       
+    ^
+  符号:   变量 product
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1968: 错误: 找不到符号
+                                    Log.i(TAG, "最终产品: " + product.productName + str11 + product.specification + ", 件数: 
+" + product.pieceCount + ", 瓶数: " + product.bottleCount);
+                                                                                                                       
+                                    ^
+  符号:   变量 product
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1972: 错误: 找不到符号
+                                e = e3;
+                                ^
+  符号:   变量 e
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1973: 错误: 找不到符号
+                                Log.e(TAG, "提取产品信息失败", e);
+                                                       ^
+  符号:   变量 e
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1976: 错误: 找不到符号
+                            e = e4;
+                            ^
+  符号:   变量 e
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1978: 错误: 找不到符号
+                            Log.e(TAG, "提取产品信息失败", e);
+                                                   ^
+  符号:   变量 e
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1983: 错误: 找不到符号
+                    e = e5;
+                    ^
+  符号:   变量 e
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1988: 错误: 找不到符号
+            e = e6;
+            ^
+  符号:   变量 e
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:2055: 错误: 找不到符号
+            e = e2;
+            ^
+  符号:   变量 e
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:2166: 错误: 找不到符号
+                String[] knownProducts = this.context.getResources().getStringArray(R.array.items);
+                                                                                     ^
+  符号:   变量 array
+  位置: 类 R
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BulkScanAdapter.java:198: 错误: 找不到符号
+                    BulkScanAdapter.this.lambda$new$0$BulkScanAdapter$ScanRecordViewHolder(view);
+                                        ^
+  符号: 方法 lambda$new$0$BulkScanAdapter$ScanRecordViewHolder(View)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BulkScanFragment.java:181: 错误: 找不到符号
+                        BulkScanFragment.this.lambda$onDataLoaded$0$BulkScanFragment$2(totalCount, hasMore, data);
+                                             ^
+  符号: 方法 lambda$onDataLoaded$0$BulkScanFragment$2(int,boolean,List<BasicInfo>)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BulkScanFragment.java:200: 错误: 找不到符号
+                        BulkScanFragment.this.lambda$onLoadError$1$BulkScanFragment$2(error);
+                                             ^
+  符号: 方法 lambda$onLoadError$1$BulkScanFragment$2(String)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BulkScanFragment.java:235: 错误: 找不到符号
+                        BulkScanFragment.this.lambda$onDataLoaded$0$BulkScanFragment$3(hasMore, data);
+                                             ^
+  符号: 方法 lambda$onDataLoaded$0$BulkScanFragment$3(boolean,List<BasicInfo>)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BulkScanFragment.java:253: 错误: 找不到符号
+                        BulkScanFragment.this.lambda$onLoadError$1$BulkScanFragment$3(error);
+                                             ^
+  符号: 方法 lambda$onLoadError$1$BulkScanFragment$3(String)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BulkScanFragment.java:284: 错误: 找不到符号
+                        BulkScanFragment.this.lambda$onDataLoaded$0$BulkScanFragment$4(totalCount, hasMore, data);
+                                             ^
+  符号: 方法 lambda$onDataLoaded$0$BulkScanFragment$4(int,boolean,List<BasicInfo>)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BulkScanFragment.java:302: 错误: 找不到符号
+                        BulkScanFragment.this.lambda$onLoadError$1$BulkScanFragment$4(error);
+                                             ^
+  符号: 方法 lambda$onLoadError$1$BulkScanFragment$4(String)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BulkScanFragment.java:332: 错误: 找不到符号
+                        BulkScanFragment.this.lambda$onScanSuccess$0$BulkScanFragment$5(info, currentCount, targetCount
+);
+                                             ^
+  符号: 方法 lambda$onScanSuccess$0$BulkScanFragment$5(BasicInfo,int,int)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BulkScanFragment.java:351: 错误: 找不到符号
+                        BulkScanFragment.this.lambda$onScanDuplicate$1$BulkScanFragment$5(info);
+                                             ^
+  符号: 方法 lambda$onScanDuplicate$1$BulkScanFragment$5(BasicInfo)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BulkScanFragment.java:368: 错误: 找不到符号
+                        BulkScanFragment.this.lambda$onScanError$2$BulkScanFragment$5(error);
+                                             ^
+  符号: 方法 lambda$onScanError$2$BulkScanFragment$5(String)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BulkScanFragment.java:385: 错误: 找不到符号
+                        BulkScanFragment.this.lambda$onTaskProgress$3$BulkScanFragment$5(currentCount, targetCount);
+                                             ^
+  符号: 方法 lambda$onTaskProgress$3$BulkScanFragment$5(int,int)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BulkScanFragment.java:401: 错误: 找不到符号
+                        BulkScanFragment.this.lambda$onTaskComplete$4$BulkScanFragment$5(totalCount);
+                                             ^
+  符号: 方法 lambda$onTaskComplete$4$BulkScanFragment$5(int)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BulkScanHandler.java:145: 错误: 找不到符号
+            e = e2;
+            ^
+  符号:   变量 e
+  位置: 类 BulkScanHandler
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BulkScanHandler.java:147: 错误: 找不到符号
+        Log.e(TAG, "处理扫码失败", e);
+                             ^
+  符号:   变量 e
+  位置: 类 BulkScanHandler
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BulkScanHandler.java:151: 错误: 找不到符号
+                callback.onScanError("处理失败: " + e.getMessage());
+
+[Incubating] Problems report is available at: file:///D:/jiujieScan/build/reports/problems/problems-report.html
+                                                ^
+  符号: 变量 e
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\OptimizedScanExample.java:91: 错误: 找不到符号
+                        OptimizedScanExample.this.lambda$onSuccess$0$OptimizedScanExample$2(data);
+                                                 ^
+  符号: 方法 lambda$onSuccess$0$OptimizedScanExample$2(List<BasicInfo>)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PageViewModel.java:17: 错误: 无法将类 Transformations中的方法 map应用到给
+定类型;
+        this.mText = Transformations.map(mutableLiveData, new Function<Integer, String>() { // from class: com.jiujie.s
+camqode.ui.main.PageViewModel.1
+                                    ^
+  需要: LiveData<X>,Function1<X,Y>
+  找到:    MutableLiveData<Integer>,<匿名Function<Integer,String>>
+  原因: 无法推断类型变量 X,Y
+    (参数不匹配; <匿名Function<Integer,String>>无法转换为Function1<X,Y>)
+  其中, X,Y是类型变量:
+    X扩展已在方法 <X,Y>map(LiveData<X>,Function1<X,Y>)中声明的Object
+    Y扩展已在方法 <X,Y>map(LiveData<X>,Function1<X,Y>)中声明的Object
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanAdapter.java:91: 错误: 找不到符号
+                    PendingScanAdapter.this.lambda$new$0$PendingScanAdapter$ViewHolder(view);
+                                           ^
+  符号: 方法 lambda$new$0$PendingScanAdapter$ViewHolder(View)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:640: 错误: PendingScanDao_Impl中的sear
+chDistinctByKeyword(String)无法实现PendingScanDao中的searchDistinctByKeyword(String)
+    public List<PendingScanItem> searchDistinctByKeyword(final String kw) throws Throwable {
+                                 ^
+  被覆盖的方法未抛出Throwable
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:790: 错误: PendingScanDao_Impl中的getP
+endingScanItemsByOrderNumber(String)无法实现PendingScanDao中的getPendingScanItemsByOrderNumber(String)
+    public List<PendingScanItem> getPendingScanItemsByOrderNumber(final String orderNumber) throws Throwable {
+                                 ^
+  被覆盖的方法未抛出Throwable
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:1182: 错误: PendingScanDao_Impl中的get
+PendingScanItemById(long)无法实现PendingScanDao中的getPendingScanItemById(long)
+    public PendingScanItem getPendingScanItemById(final long id) throws Throwable {
+                           ^
+  被覆盖的方法未抛出Throwable
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:928: 错误: PendingScanDao_Impl中的getI
+ncompleteItems()无法实现PendingScanDao中的getIncompleteItems()
+    public List<PendingScanItem> getIncompleteItems() throws Throwable {
+                                 ^
+  被覆盖的方法未抛出Throwable
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:513: 错误: PendingScanDao_Impl中的getD
+istinctPendingScanItems()无法实现PendingScanDao中的getDistinctPendingScanItems()
+    public List<PendingScanItem> getDistinctPendingScanItems() throws Throwable {
+                                 ^
+  被覆盖的方法未抛出Throwable
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:1055: 错误: PendingScanDao_Impl中的get
+CompletedItems()无法实现PendingScanDao中的getCompletedItems()
+    public List<PendingScanItem> getCompletedItems() throws Throwable {
+                                 ^
+  被覆盖的方法未抛出Throwable
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:386: 错误: PendingScanDao_Impl中的getA
+llPendingScanItems()无法实现PendingScanDao中的getAllPendingScanItems()
+    public List<PendingScanItem> getAllPendingScanItems() throws Throwable {
+                                 ^
+  被覆盖的方法未抛出Throwable
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:503: 错误: 找不到符号
+                th = th2;
+                ^
+  符号:   变量 th
+  位置: 类 PendingScanDao_Impl
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:507: 错误: 找不到符号
+            th = th3;
+            ^
+  符号:   变量 th
+  位置: 类 PendingScanDao_Impl
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:630: 错误: 找不到符号
+                th = th2;
+                ^
+  符号:   变量 th
+  位置: 类 PendingScanDao_Impl
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:634: 错误: 找不到符号
+            th = th3;
+            ^
+  符号:   变量 th
+  位置: 类 PendingScanDao_Impl
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:776: 错误: 找不到符号
+                    th = th2;
+                    ^
+  符号:   变量 th
+  位置: 类 PendingScanDao_Impl
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:780: 错误: 找不到符号
+                th = th3;
+                ^
+  符号:   变量 th
+  位置: 类 PendingScanDao_Impl
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:784: 错误: 找不到符号
+            th = th4;
+            ^
+  符号:   变量 th
+  位置: 类 PendingScanDao_Impl
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:914: 错误: 找不到符号
+                    th = th2;
+                    ^
+  符号:   变量 th
+  位置: 类 PendingScanDao_Impl
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:918: 错误: 找不到符号
+                th = th3;
+                ^
+  符号:   变量 th
+  位置: 类 PendingScanDao_Impl
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:922: 错误: 找不到符号
+            th = th4;
+            ^
+  符号:   变量 th
+  位置: 类 PendingScanDao_Impl
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:1045: 错误: 找不到符号
+                th = th2;
+                ^
+  符号:   变量 th
+  位置: 类 PendingScanDao_Impl
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:1049: 错误: 找不到符号
+            th = th3;
+            ^
+  符号:   变量 th
+  位置: 类 PendingScanDao_Impl
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:1172: 错误: 找不到符号
+                th = th2;
+                ^
+  符号:   变量 th
+  位置: 类 PendingScanDao_Impl
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:1176: 错误: 找不到符号
+            th = th3;
+            ^
+  符号:   变量 th
+  位置: 类 PendingScanDao_Impl
+注: 某些输入文件使用或覆盖了已过时的 API。
+注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+注: 某些输入文件使用了未经检查或不安全的操作。
+注: 有关详细信息, 请使用 -Xlint:unchecked 重新编译。
+100 个错误
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugJavaWithJavac'.
+> Compilation failed; see the compiler output below.
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PageViewModel.java:17: 错误: 无法将类 Transformations中的方法 map应用
+到给定类型;
+          this.mText = Transformations.map(mutableLiveData, new Function<Integer, String>() { // from class: com.jiujie
+.scamqode.ui.main.PageViewModel.1
+                                      ^
+    需要: LiveData<X>,Function1<X,Y>
+    找到:    MutableLiveData<Integer>,<匿名Function<Integer,String>>
+    原因: 无法推断类型变量 X,Y
+      (参数不匹配; <匿名Function<Integer,String>>无法转换为Function1<X,Y>)
+    其中, X,Y是类型变量:
+      X扩展已在方法 <X,Y>map(LiveData<X>,Function1<X,Y>)中声明的Object
+      Y扩展已在方法 <X,Y>map(LiveData<X>,Function1<X,Y>)中声明的Object
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:150: 错误: 找不到符号
+                          SERVICEDATAHANDLER.this.lambda$finish$0$SERVICEDATAHANDLER$UploadRetryTracker(success, total)
+;
+                                                 ^
+    符号: 方法 lambda$finish$0$SERVICEDATAHANDLER$UploadRetryTracker(int,int)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:288: 错误: 找不到符号
+                                      BaiduOCRRecognizer.this.lambda$onResponse$0$BaiduOCRRecognizer$2(str, oCRResultCa
+llback, i2);
+                                                             ^
+    符号: 方法 lambda$onResponse$0$BaiduOCRRecognizer$2(String,OCRResultCallback,int)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BulkScanAdapter.java:198: 错误: 找不到符号
+                      BulkScanAdapter.this.lambda$new$0$BulkScanAdapter$ScanRecordViewHolder(view);
+                                          ^
+    符号: 方法 lambda$new$0$BulkScanAdapter$ScanRecordViewHolder(View)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BulkScanFragment.java:181: 错误: 找不到符号
+                          BulkScanFragment.this.lambda$onDataLoaded$0$BulkScanFragment$2(totalCount, hasMore, data);
+                                               ^
+    符号: 方法 lambda$onDataLoaded$0$BulkScanFragment$2(int,boolean,List<BasicInfo>)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BulkScanFragment.java:200: 错误: 找不到符号
+                          BulkScanFragment.this.lambda$onLoadError$1$BulkScanFragment$2(error);
+                                               ^
+    符号: 方法 lambda$onLoadError$1$BulkScanFragment$2(String)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BulkScanFragment.java:235: 错误: 找不到符号
+                          BulkScanFragment.this.lambda$onDataLoaded$0$BulkScanFragment$3(hasMore, data);
+                                               ^
+    符号: 方法 lambda$onDataLoaded$0$BulkScanFragment$3(boolean,List<BasicInfo>)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BulkScanFragment.java:253: 错误: 找不到符号
+                          BulkScanFragment.this.lambda$onLoadError$1$BulkScanFragment$3(error);
+                                               ^
+    符号: 方法 lambda$onLoadError$1$BulkScanFragment$3(String)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BulkScanFragment.java:284: 错误: 找不到符号
+                          BulkScanFragment.this.lambda$onDataLoaded$0$BulkScanFragment$4(totalCount, hasMore, data);
+                                               ^
+    符号: 方法 lambda$onDataLoaded$0$BulkScanFragment$4(int,boolean,List<BasicInfo>)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BulkScanFragment.java:302: 错误: 找不到符号
+                          BulkScanFragment.this.lambda$onLoadError$1$BulkScanFragment$4(error);
+                                               ^
+    符号: 方法 lambda$onLoadError$1$BulkScanFragment$4(String)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BulkScanFragment.java:332: 错误: 找不到符号
+                          BulkScanFragment.this.lambda$onScanSuccess$0$BulkScanFragment$5(info, currentCount, targetCou
+nt);
+                                               ^
+    符号: 方法 lambda$onScanSuccess$0$BulkScanFragment$5(BasicInfo,int,int)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BulkScanFragment.java:351: 错误: 找不到符号
+                          BulkScanFragment.this.lambda$onScanDuplicate$1$BulkScanFragment$5(info);
+                                               ^
+    符号: 方法 lambda$onScanDuplicate$1$BulkScanFragment$5(BasicInfo)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BulkScanFragment.java:368: 错误: 找不到符号
+                          BulkScanFragment.this.lambda$onScanError$2$BulkScanFragment$5(error);
+                                               ^
+    符号: 方法 lambda$onScanError$2$BulkScanFragment$5(String)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BulkScanFragment.java:385: 错误: 找不到符号
+                          BulkScanFragment.this.lambda$onTaskProgress$3$BulkScanFragment$5(currentCount, targetCount);
+                                               ^
+    符号: 方法 lambda$onTaskProgress$3$BulkScanFragment$5(int,int)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BulkScanFragment.java:401: 错误: 找不到符号
+                          BulkScanFragment.this.lambda$onTaskComplete$4$BulkScanFragment$5(totalCount);
+                                               ^
+    符号: 方法 lambda$onTaskComplete$4$BulkScanFragment$5(int)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\OptimizedScanExample.java:91: 错误: 找不到符号
+                          OptimizedScanExample.this.lambda$onSuccess$0$OptimizedScanExample$2(data);
+                                                   ^
+    符号: 方法 lambda$onSuccess$0$OptimizedScanExample$2(List<BasicInfo>)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanAdapter.java:91: 错误: 找不到符号
+                      PendingScanAdapter.this.lambda$new$0$PendingScanAdapter$ViewHolder(view);
+                                             ^
+    符号: 方法 lambda$new$0$PendingScanAdapter$ViewHolder(View)
+  注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:150: 错误: 无法从静态上下文中引用非静态 变量 this
+                          SERVICEDATAHANDLER.this.lambda$finish$0$SERVICEDATAHANDLER$UploadRetryTracker(success, total)
+;
+                                            ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ExcelUtil.java:145: 错误: <匿名com.jiujie.scamqode.ExcelUtil$1>中的run(
+)无法实现Runnable中的run()
+                                  public void run() throws XmlPullParserException, IOException {
+                                              ^
+    被覆盖的方法未抛出IOException
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ExcelUtil.java:173: 错误: <匿名com.jiujie.scamqode.ExcelUtil$2>中的run(
+)无法实现Runnable中的run()
+                                  public void run() throws XmlPullParserException, IOException {
+                                              ^
+    被覆盖的方法未抛出IOException
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ExcelUtil.java:212: 错误: <匿名com.jiujie.scamqode.ExcelUtil$3>中的run(
+)无法实现Runnable中的run()
+                              public void run() throws XmlPullParserException, IOException {
+                                          ^
+    被覆盖的方法未抛出IOException
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:193: 错误: <匿名com.jiujie.scamqode.SERVICEDA
+TAHANDLER$3>中的run()无法实现Runnable中的run()
+                  public final void run() throws Throwable {
+                                    ^
+    被覆盖的方法未抛出Throwable
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:637: 错误: <匿名com.jiujie.scamqode.SERVICEDA
+TAHANDLER$17>中的run()无法实现Runnable中的run()
+                      public final void run() throws Throwable {
+                                        ^
+    被覆盖的方法未抛出Throwable
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:640: 错误: PendingScanDao_Impl中的se
+archDistinctByKeyword(String)无法实现PendingScanDao中的searchDistinctByKeyword(String)
+      public List<PendingScanItem> searchDistinctByKeyword(final String kw) throws Throwable {
+                                   ^
+    被覆盖的方法未抛出Throwable
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:790: 错误: PendingScanDao_Impl中的ge
+tPendingScanItemsByOrderNumber(String)无法实现PendingScanDao中的getPendingScanItemsByOrderNumber(String)
+      public List<PendingScanItem> getPendingScanItemsByOrderNumber(final String orderNumber) throws Throwable {
+                                   ^
+    被覆盖的方法未抛出Throwable
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:1182: 错误: PendingScanDao_Impl中的g
+etPendingScanItemById(long)无法实现PendingScanDao中的getPendingScanItemById(long)
+      public PendingScanItem getPendingScanItemById(final long id) throws Throwable {
+                             ^
+    被覆盖的方法未抛出Throwable
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:928: 错误: PendingScanDao_Impl中的ge
+tIncompleteItems()无法实现PendingScanDao中的getIncompleteItems()
+      public List<PendingScanItem> getIncompleteItems() throws Throwable {
+                                   ^
+    被覆盖的方法未抛出Throwable
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:513: 错误: PendingScanDao_Impl中的ge
+tDistinctPendingScanItems()无法实现PendingScanDao中的getDistinctPendingScanItems()
+      public List<PendingScanItem> getDistinctPendingScanItems() throws Throwable {
+                                   ^
+    被覆盖的方法未抛出Throwable
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:1055: 错误: PendingScanDao_Impl中的g
+etCompletedItems()无法实现PendingScanDao中的getCompletedItems()
+      public List<PendingScanItem> getCompletedItems() throws Throwable {
+                                   ^
+    被覆盖的方法未抛出Throwable
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:386: 错误: PendingScanDao_Impl中的ge
+tAllPendingScanItems()无法实现PendingScanDao中的getAllPendingScanItems()
+      public List<PendingScanItem> getAllPendingScanItems() throws Throwable {
+                                   ^
+    被覆盖的方法未抛出Throwable
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\AliyunOssUtil.java:96: 错误: 找不到符号
+                      e = e2;
+                      ^
+    符号:   变量 e
+    位置: 类 AliyunOssUtil
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\AliyunOssUtil.java:97: 错误: 找不到符号
+                      e.printStackTrace();
+                      ^
+    符号:   变量 e
+    位置: 类 AliyunOssUtil
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\AliyunOssUtil.java:100: 错误: 找不到符号
+                  e = e3;
+                  ^
+    符号:   变量 e
+    位置: 类 AliyunOssUtil
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\AliyunOssUtil.java:101: 错误: 找不到符号
+                  e.printStackTrace();
+                  ^
+    符号:   变量 e
+    位置: 类 AliyunOssUtil
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\AliyunOssUtil.java:104: 错误: 找不到符号
+              e = e4;
+              ^
+    符号:   变量 e
+    位置: 类 AliyunOssUtil
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\AliyunOssUtilWithCallback.java:209: 错误: 找不到符号
+                  e = e2;
+                  ^
+    符号:   变量 e
+    位置: 类 AliyunOssUtilWithCallback
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\AliyunOssUtilWithCallback.java:210: 错误: 找不到符号
+                  e.printStackTrace();
+                  ^
+    符号:   变量 e
+    位置: 类 AliyunOssUtilWithCallback
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\AliyunOssUtilWithCallback.java:217: 错误: 找不到符号
+              e = e3;
+              ^
+    符号:   变量 e
+    位置: 类 AliyunOssUtilWithCallback
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:293: 错误: 找不到符号
+                      e = e2;
+                      ^
+    符号:   变量 e
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:294: 错误: 找不到符号
+                      Log.e("SERVICEDATAHANDLER", "补传任务执行失败", e);
+                                                              ^
+    符号:   变量 e
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:332: 错误: 找不到符号
+              e = e3;
+              ^
+    符号:   变量 e
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:334: 错误: 找不到符号
+              th = th2;
+              ^
+    符号:   变量 th
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:343: 错误: 找不到符号
+              throw th;
+                    ^
+    符号:   变量 th
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:696: 错误: 找不到符号
+                                      th = th2;
+                                      ^
+    符号:   变量 th
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:701: 错误: 找不到符号
+                                  th = th3;
+                                  ^
+    符号:   变量 th
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:706: 错误: 找不到符号
+                                  throw th;
+                                        ^
+    符号:   变量 th
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:712: 错误: 找不到符号
+                                  e = e2;
+                                  ^
+    符号:   变量 e
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:714: 错误: 找不到符号
+                                  Log.e(str5, "更新上传状态失败", e);
+                                                          ^
+    符号:   变量 e
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:720: 错误: 找不到符号
+                                  th = th4;
+                                  ^
+    符号:   变量 th
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:725: 错误: 找不到符号
+                                  throw th;
+                                        ^
+    符号:   变量 th
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:733: 错误: 找不到符号
+                          e = e3;
+                          ^
+    符号:   变量 e
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:735: 错误: 找不到符号
+                          Log.e(str5, "更新上传状态失败", e);
+                                                  ^
+    符号:   变量 e
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:741: 错误: 找不到符号
+                          th = th5;
+                          ^
+    符号:   变量 th
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:746: 错误: 找不到符号
+                          throw th;
+                                ^
+    符号:   变量 th
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:753: 错误: 找不到符号
+                  e = e4;
+                  ^
+    符号:   变量 e
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:756: 错误: 找不到符号
+                  Log.e(str5, "更新上传状态失败", e);
+                                          ^
+    符号:   变量 e
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:762: 错误: 找不到符号
+                  th = th6;
+                  ^
+    符号:   变量 th
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:767: 错误: 找不到符号
+                  throw th;
+                        ^
+    符号:   变量 th
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:777: 错误: 找不到符号
+              e = e5;
+              ^
+    符号:   变量 e
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:779: 错误: 找不到符号
+              th = th7;
+              ^
+    符号:   变量 th
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1459: 错误: 找不到符号
+                              e = e2;
+                              ^
+    符号:   变量 e
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1463: 错误: 找不到符号
+                          e = e3;
+                          ^
+    符号:   变量 e
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1487: 错误: 找不到符号
+                                      e = e4;
+                                      ^
+    符号:   变量 e
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1490: 错误: 找不到符号
+                                  e = e5;
+                                  ^
+    符号:   变量 e
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1508: 错误: 找不到符号
+                                  e = e6;
+                                  ^
+    符号:   变量 e
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1513: 错误: 找不到符号
+                  Log.e(str2, "从商品销售单中提取客户信息失败", e);
+                                                 ^
+    符号:   变量 e
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1517: 错误: 找不到符号
+              e = e7;
+              ^
+    符号:   变量 e
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1778: 错误: 找不到符号
+                          Log.e(TAG, "提取产品信息失败", e);
+                                                 ^
+    符号:   变量 e
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1954: 错误: 找不到符号
+                                  e = e2;
+                                  ^
+    符号:   变量 e
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1957: 错误: 找不到符号
+                              Log.e(TAG, "提取产品信息失败", e);
+                                                     ^
+    符号:   变量 e
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1966: 错误: 找不到符号
+                                  while (r0.hasNext()) {
+                                         ^
+    符号:   变量 r0
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1968: 错误: 找不到符号
+                                      Log.i(TAG, "最终产品: " + product.productName + str11 + product.specification + ", 件数
+: " + product.pieceCount + ", 瓶数: " + product.bottleCount);
+                                                            ^
+    符号:   变量 product
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1968: 错误: 找不到符号
+                                      Log.i(TAG, "最终产品: " + product.productName + str11 + product.specification + ", 件数
+: " + product.pieceCount + ", 瓶数: " + product.bottleCount);
+                                                                                          ^
+    符号:   变量 product
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1968: 错误: 找不到符号
+                                      Log.i(TAG, "最终产品: " + product.productName + str11 + product.specification + ", 件数
+: " + product.pieceCount + ", 瓶数: " + product.bottleCount);
+                                                                                                                       
+      ^
+    符号:   变量 product
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1968: 错误: 找不到符号
+                                      Log.i(TAG, "最终产品: " + product.productName + str11 + product.specification + ", 件数
+: " + product.pieceCount + ", 瓶数: " + product.bottleCount);
+                                                                                                                       
+                                      ^
+    符号:   变量 product
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1972: 错误: 找不到符号
+                                  e = e3;
+                                  ^
+    符号:   变量 e
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1973: 错误: 找不到符号
+                                  Log.e(TAG, "提取产品信息失败", e);
+                                                         ^
+    符号:   变量 e
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1976: 错误: 找不到符号
+                              e = e4;
+                              ^
+    符号:   变量 e
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1978: 错误: 找不到符号
+                              Log.e(TAG, "提取产品信息失败", e);
+                                                     ^
+    符号:   变量 e
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1983: 错误: 找不到符号
+                      e = e5;
+                      ^
+    符号:   变量 e
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1988: 错误: 找不到符号
+              e = e6;
+              ^
+    符号:   变量 e
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:2055: 错误: 找不到符号
+              e = e2;
+              ^
+    符号:   变量 e
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:2166: 错误: 找不到符号
+                  String[] knownProducts = this.context.getResources().getStringArray(R.array.items);
+                                                                                       ^
+    符号:   变量 array
+    位置: 类 R
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BulkScanHandler.java:145: 错误: 找不到符号
+              e = e2;
+              ^
+    符号:   变量 e
+    位置: 类 BulkScanHandler
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BulkScanHandler.java:147: 错误: 找不到符号
+          Log.e(TAG, "处理扫码失败", e);
+                               ^
+    符号:   变量 e
+    位置: 类 BulkScanHandler
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:503: 错误: 找不到符号
+                  th = th2;
+                  ^
+    符号:   变量 th
+    位置: 类 PendingScanDao_Impl
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:507: 错误: 找不到符号
+              th = th3;
+              ^
+    符号:   变量 th
+    位置: 类 PendingScanDao_Impl
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:630: 错误: 找不到符号
+                  th = th2;
+                  ^
+    符号:   变量 th
+    位置: 类 PendingScanDao_Impl
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:634: 错误: 找不到符号
+              th = th3;
+              ^
+    符号:   变量 th
+    位置: 类 PendingScanDao_Impl
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:776: 错误: 找不到符号
+                      th = th2;
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.0.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+                      ^
+    符号:   变量 th
+    位置: 类 PendingScanDao_Impl
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:780: 错误: 找不到符号
+                  th = th3;
+                  ^
+    符号:   变量 th
+    位置: 类 PendingScanDao_Impl
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:784: 错误: 找不到符号
+              th = th4;
+              ^
+    符号:   变量 th
+    位置: 类 PendingScanDao_Impl
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:914: 错误: 找不到符号
+                      th = th2;
+                      ^
+    符号:   变量 th
+    位置: 类 PendingScanDao_Impl
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:918: 错误: 找不到符号
+                  th = th3;
+                  ^
+    符号:   变量 th
+    位置: 类 PendingScanDao_Impl
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:922: 错误: 找不到符号
+              th = th4;
+              ^
+    符号:   变量 th
+    位置: 类 PendingScanDao_Impl
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:1045: 错误: 找不到符号
+                  th = th2;
+                  ^
+    符号:   变量 th
+    位置: 类 PendingScanDao_Impl
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:1049: 错误: 找不到符号
+              th = th3;
+              ^
+    符号:   变量 th
+    位置: 类 PendingScanDao_Impl
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:1172: 错误: 找不到符号
+                  th = th2;
+                  ^
+    符号:   变量 th
+    位置: 类 PendingScanDao_Impl
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:1176: 错误: 找不到符号
+              th = th3;
+              ^
+    符号:   变量 th
+    位置: 类 PendingScanDao_Impl
+  注: 有关详细信息, 请使用 -Xlint:unchecked 重新编译。
+  注: 某些输入文件使用或覆盖了已过时的 API。
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BulkScanHandler.java:151: 错误: 找不到符号
+                  callback.onScanError("处理失败: " + e.getMessage());
+                                                  ^
+    符号: 变量 e
+  注: 某些输入文件使用了未经检查或不安全的操作。
+  100 个错误
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to generate a Build Scan (Powered by Develocity).
+
+BUILD FAILED in 2s
+15 actionable tasks: 1 executed, 14 up-to-date

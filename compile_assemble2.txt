@@ -1,0 +1,109 @@
+﻿> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+
+> Task :app:compileDebugJavaWithJavac FAILED
+.\gradlew.bat : D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ImageSaveUtil.java:168: 错误: 在相应的 try 语句主体中不能抛出异常错误I
+OException
+所在位置 C:\Users\ppjump\AppData\Local\Temp\ps-script-15d95e99-f1da-4df9-a61d-aa4601c5c91c.ps1:81 字符: 1
++ .\gradlew.bat :app:assembleDebug 2>&1 | Out-File "d:\jiujieScan\compi ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (D:\jiujieScan\a...异常错误IOException:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+            } catch (IOException e2) {
+              ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ImageSaveUtil.java:182: 错误: 未报告的异常错误IOException; 必须对其进行捕获或声明以便抛出
+            throw th;
+            ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:193: 错误: <匿名com.jiujie.scamqode.SERVICEDATA
+HANDLER$3>中的run()无法实现Runnable中的run()
+                public final void run() throws Throwable {
+                                  ^
+  被覆盖的方法未抛出Throwable
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:635: 错误: <匿名com.jiujie.scamqode.SERVICEDATA
+HANDLER$17>中的run()无法实现Runnable中的run()
+                    public final void run() throws Throwable {
+                                      ^
+  被覆盖的方法未抛出Throwable
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1271: 错误: 找不到符号
+            if (!callbackTriggered) {
+                 ^
+  符号:   变量 callbackTriggered
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1715: 错误: 找不到符号
+                        Log.e(TAG, "提取产品信息失败", e);
+                                               ^
+  符号:   变量 e
+  位置: 类 BaiduOCRRecognizer
+注: 某些输入文件使用或覆盖了已过时的 API。
+注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+注: 某些输入文件使用了未经检查或不安全的操作。
+注: 有关详细信息, 请使用 -Xlint:unchecked 重新编译。
+6 个错误
+
+[Incubating] Problems report is available at: file:///D:/jiujieScan/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugJavaWithJavac'.
+> Compilation failed; see the compiler output below.
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ImageSaveUtil.java:182: 错误: 未报告的异常错误IOException; 必须对其进行捕获或声明以便抛出
+              throw th;
+              ^
+  注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1271: 错误: 找不到符号
+              if (!callbackTriggered) {
+                   ^
+    符号:   变量 callbackTriggered
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1715: 错误: 找不到符号
+                          Log.e(TAG, "提取产品信息失败", e);
+                                                 ^
+    符号:   变量 e
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:193: 错误: <匿名com.jiujie.scamqode.SERVICEDA
+TAHANDLER$3>中的run()无法实现Runnable中的run()
+                  public final void run() throws Throwable {
+                                    ^
+    被覆盖的方法未抛出Throwable
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:635: 错误: <匿名com.jiujie.scamqode.SERVICEDA
+TAHANDLER$17>中的run()无法实现Runnable中的run()
+                      public final void run() throws Throwable {
+                                        ^
+    被覆盖的方法未抛出Throwable
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ImageSaveUtil.java:168: 错误: 在相应的 try 语句主体中不能抛出异常错误IOException
+              } catch (IOException e2) {
+                ^
+  注: 有关详细信息, 请使用 -Xlint:unchecked 重新编译。
+  注: 某些输入文件使用或覆盖了已过时的 API。
+  注: 某些输入文件使用了未经检查或不安全的操作。
+  6 个错误
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to generate a Build Scan (Powered by Develocity).
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.0.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 3s
+15 actionable tasks: 1 executed, 14 up-to-date

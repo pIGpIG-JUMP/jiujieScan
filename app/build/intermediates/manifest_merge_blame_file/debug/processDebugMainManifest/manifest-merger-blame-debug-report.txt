@@ -1,0 +1,288 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.jiujie.scamqode"
+4    android:versionCode="5"
+5    android:versionName="1.4" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="33" />
+10
+11    <uses-permission android:name="android.permission.CAMERA" />
+11-->D:\jiujieScan\app\src\main\AndroidManifest.xml:4:5-64
+11-->D:\jiujieScan\app\src\main\AndroidManifest.xml:4:22-62
+12    <uses-permission android:name="android.permission.FLASHLIGHT" />
+12-->D:\jiujieScan\app\src\main\AndroidManifest.xml:5:5-68
+12-->D:\jiujieScan\app\src\main\AndroidManifest.xml:5:22-66
+13    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+13-->D:\jiujieScan\app\src\main\AndroidManifest.xml:6:5-80
+13-->D:\jiujieScan\app\src\main\AndroidManifest.xml:6:22-78
+14    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+14-->D:\jiujieScan\app\src\main\AndroidManifest.xml:7:5-79
+14-->D:\jiujieScan\app\src\main\AndroidManifest.xml:7:22-77
+15
+16    <uses-feature android:name="android.hardware.camera" />
+16-->D:\jiujieScan\app\src\main\AndroidManifest.xml:8:5-59
+16-->D:\jiujieScan\app\src\main\AndroidManifest.xml:8:19-57
+17    <uses-feature android:name="android.hardware.camera.autofocus" />
+17-->D:\jiujieScan\app\src\main\AndroidManifest.xml:9:5-69
+17-->D:\jiujieScan\app\src\main\AndroidManifest.xml:9:19-67
+18
+19    <uses-permission android:name="android.permission.READ_CALENDAR" />
+19-->D:\jiujieScan\app\src\main\AndroidManifest.xml:10:5-71
+19-->D:\jiujieScan\app\src\main\AndroidManifest.xml:10:22-69
+20    <uses-permission android:name="android.permission.WRITE_CALENDAR" />
+20-->D:\jiujieScan\app\src\main\AndroidManifest.xml:11:5-72
+20-->D:\jiujieScan\app\src\main\AndroidManifest.xml:11:22-70
+21    <uses-permission android:name="android.permission.INTERNET" />
+21-->D:\jiujieScan\app\src\main\AndroidManifest.xml:12:5-66
+21-->D:\jiujieScan\app\src\main\AndroidManifest.xml:12:22-64
+22    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+22-->D:\jiujieScan\app\src\main\AndroidManifest.xml:13:5-78
+22-->D:\jiujieScan\app\src\main\AndroidManifest.xml:13:22-76
+23    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+23-->D:\jiujieScan\app\src\main\AndroidManifest.xml:14:5-75
+23-->D:\jiujieScan\app\src\main\AndroidManifest.xml:14:22-73
+24    <uses-permission android:name="android.permission.VIBRATE" />
+24-->D:\jiujieScan\app\src\main\AndroidManifest.xml:15:5-65
+24-->D:\jiujieScan\app\src\main\AndroidManifest.xml:15:22-63
+25    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+25-->D:\jiujieScan\app\src\main\AndroidManifest.xml:16:5-80
+25-->D:\jiujieScan\app\src\main\AndroidManifest.xml:16:22-78
+26
+27    <uses-feature
+27-->D:\jiujieScan\app\src\main\AndroidManifest.xml:17:5-90
+28        android:name="android.hardware.camera.front"
+28-->D:\jiujieScan\app\src\main\AndroidManifest.xml:17:19-63
+29        android:required="false" />
+29-->D:\jiujieScan\app\src\main\AndroidManifest.xml:17:64-88
+30    <uses-feature
+30-->D:\jiujieScan\app\src\main\AndroidManifest.xml:18:5-90
+31        android:name="android.hardware.camera.flash"
+31-->D:\jiujieScan\app\src\main\AndroidManifest.xml:18:19-63
+32        android:required="false" />
+32-->D:\jiujieScan\app\src\main\AndroidManifest.xml:18:64-88
+33    <uses-feature
+33-->D:\jiujieScan\app\src\main\AndroidManifest.xml:19:5-94
+34        android:name="android.hardware.screen.landscape"
+34-->D:\jiujieScan\app\src\main\AndroidManifest.xml:19:19-67
+35        android:required="false" />
+35-->D:\jiujieScan\app\src\main\AndroidManifest.xml:19:68-92
+36    <uses-feature
+36-->D:\jiujieScan\app\src\main\AndroidManifest.xml:20:5-82
+37        android:name="android.hardware.wifi"
+37-->D:\jiujieScan\app\src\main\AndroidManifest.xml:20:19-55
+38        android:required="false" />
+38-->D:\jiujieScan\app\src\main\AndroidManifest.xml:20:56-80
+39
+40    <permission
+40-->[androidx.core:core:1.9.0] C:\Users\ppjump\.gradle\caches\9.0.0\transforms\54870a887fa80b046fb973d62f5522e7\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+41        android:name="com.jiujie.scamqode.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+41-->[androidx.core:core:1.9.0] C:\Users\ppjump\.gradle\caches\9.0.0\transforms\54870a887fa80b046fb973d62f5522e7\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+42        android:protectionLevel="signature" />
+42-->[androidx.core:core:1.9.0] C:\Users\ppjump\.gradle\caches\9.0.0\transforms\54870a887fa80b046fb973d62f5522e7\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+43
+44    <uses-permission android:name="com.jiujie.scamqode.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+44-->[androidx.core:core:1.9.0] C:\Users\ppjump\.gradle\caches\9.0.0\transforms\54870a887fa80b046fb973d62f5522e7\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+44-->[androidx.core:core:1.9.0] C:\Users\ppjump\.gradle\caches\9.0.0\transforms\54870a887fa80b046fb973d62f5522e7\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+45
+46    <application
+46-->D:\jiujieScan\app\src\main\AndroidManifest.xml:22:5-49:19
+47        android:name="androidx.multidex.MultiDexApplication"
+47-->D:\jiujieScan\app\src\main\AndroidManifest.xml:23:9-61
+48        android:allowBackup="true"
+48-->D:\jiujieScan\app\src\main\AndroidManifest.xml:24:9-35
+49        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+49-->[androidx.core:core:1.9.0] C:\Users\ppjump\.gradle\caches\9.0.0\transforms\54870a887fa80b046fb973d62f5522e7\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+50        android:debuggable="true"
+51        android:extractNativeLibs="true"
+52        android:icon="@mipmap/ic_launcher"
+52-->D:\jiujieScan\app\src\main\AndroidManifest.xml:25:9-43
+53        android:label="@string/app_name"
+53-->D:\jiujieScan\app\src\main\AndroidManifest.xml:26:9-41
+54        android:roundIcon="@mipmap/ic_launcher_round"
+54-->D:\jiujieScan\app\src\main\AndroidManifest.xml:27:9-54
+55        android:supportsRtl="true"
+55-->D:\jiujieScan\app\src\main\AndroidManifest.xml:28:9-35
+56        android:testOnly="true"
+57        android:theme="@style/AppTheme"
+57-->D:\jiujieScan\app\src\main\AndroidManifest.xml:29:9-40
+58        android:usesCleartextTraffic="true" >
+58-->D:\jiujieScan\app\src\main\AndroidManifest.xml:30:9-44
+59        <activity
+59-->D:\jiujieScan\app\src\main\AndroidManifest.xml:31:9-126
+60            android:name="com.jiujie.scamqode.ui.main.CustomScanActivity"
+60-->D:\jiujieScan\app\src\main\AndroidManifest.xml:31:19-80
+61            android:theme="@style/AppTheme.NoActionBar" />
+61-->D:\jiujieScan\app\src\main\AndroidManifest.xml:31:81-124
+62        <activity
+62-->D:\jiujieScan\app\src\main\AndroidManifest.xml:32:9-119
+63            android:name="com.jiujie.scamqode.ui.main.PendingScanListActivity"
+63-->D:\jiujieScan\app\src\main\AndroidManifest.xml:32:19-85
+64            android:theme="@style/AppTheme" />
+64-->D:\jiujieScan\app\src\main\AndroidManifest.xml:32:86-117
+65
+66        <provider
+66-->D:\jiujieScan\app\src\main\AndroidManifest.xml:33:9-35:20
+67            android:name="androidx.core.content.FileProvider"
+67-->D:\jiujieScan\app\src\main\AndroidManifest.xml:33:19-68
+68            android:authorities="com.jiujie.scamqode.fileprovider"
+68-->D:\jiujieScan\app\src\main\AndroidManifest.xml:33:69-123
+69            android:exported="false"
+69-->D:\jiujieScan\app\src\main\AndroidManifest.xml:33:124-148
+70            android:grantUriPermissions="true" >
+70-->D:\jiujieScan\app\src\main\AndroidManifest.xml:33:149-183
+71            <meta-data
+71-->D:\jiujieScan\app\src\main\AndroidManifest.xml:34:13-111
+72                android:name="android.support.FILE_PROVIDER_PATHS"
+72-->D:\jiujieScan\app\src\main\AndroidManifest.xml:34:24-74
+73                android:resource="@xml/file_paths" />
+73-->D:\jiujieScan\app\src\main\AndroidManifest.xml:34:75-109
+74        </provider>
+75
+76        <activity
+76-->D:\jiujieScan\app\src\main\AndroidManifest.xml:36:9-41:20
+77            android:name="com.jiujie.scamqode.MainActivity"
+77-->D:\jiujieScan\app\src\main\AndroidManifest.xml:36:19-66
+78            android:exported="true"
+78-->D:\jiujieScan\app\src\main\AndroidManifest.xml:36:67-90
+79            android:label="@string/app_name"
+79-->D:\jiujieScan\app\src\main\AndroidManifest.xml:36:91-123
+80            android:screenOrientation="portrait"
+80-->D:\jiujieScan\app\src\main\AndroidManifest.xml:36:124-160
+81            android:theme="@style/AppTheme.NoActionBar" >
+81-->D:\jiujieScan\app\src\main\AndroidManifest.xml:36:161-204
+82            <intent-filter>
+82-->D:\jiujieScan\app\src\main\AndroidManifest.xml:37:13-40:29
+83                <action android:name="android.intent.action.MAIN" />
+83-->D:\jiujieScan\app\src\main\AndroidManifest.xml:38:17-68
+83-->D:\jiujieScan\app\src\main\AndroidManifest.xml:38:25-66
+84
+85                <category android:name="android.intent.category.LAUNCHER" />
+85-->D:\jiujieScan\app\src\main\AndroidManifest.xml:39:17-76
+85-->D:\jiujieScan\app\src\main\AndroidManifest.xml:39:27-74
+86            </intent-filter>
+87        </activity>
+88        <activity
+88-->D:\jiujieScan\app\src\main\AndroidManifest.xml:42:9-129
+89            android:name="com.lcw.library.imagepicker.activity.ImagePickerActivity"
+89-->D:\jiujieScan\app\src\main\AndroidManifest.xml:42:19-90
+90            android:screenOrientation="portrait" />
+90-->D:\jiujieScan\app\src\main\AndroidManifest.xml:42:91-127
+91        <activity
+91-->D:\jiujieScan\app\src\main\AndroidManifest.xml:43:9-126
+92            android:name="com.lcw.library.imagepicker.activity.ImagePreActivity"
+92-->D:\jiujieScan\app\src\main\AndroidManifest.xml:43:19-87
+93            android:screenOrientation="portrait" />
+93-->D:\jiujieScan\app\src\main\AndroidManifest.xml:43:88-124
+94
+95        <provider
+95-->D:\jiujieScan\app\src\main\AndroidManifest.xml:44:9-46:20
+96            android:name="com.lcw.library.imagepicker.provider.ImagePickerProvider"
+96-->D:\jiujieScan\app\src\main\AndroidManifest.xml:44:19-90
+97            android:authorities="com.jiujie.scamqode.provider"
+97-->D:\jiujieScan\app\src\main\AndroidManifest.xml:44:91-141
+98            android:exported="false"
+98-->D:\jiujieScan\app\src\main\AndroidManifest.xml:44:142-166
+99            android:grantUriPermissions="true" >
+99-->D:\jiujieScan\app\src\main\AndroidManifest.xml:44:167-201
+100            <meta-data
+100-->D:\jiujieScan\app\src\main\AndroidManifest.xml:34:13-111
+101                android:name="android.support.FILE_PROVIDER_PATHS"
+101-->D:\jiujieScan\app\src\main\AndroidManifest.xml:34:24-74
+102                android:resource="@xml/image_picker" />
+102-->D:\jiujieScan\app\src\main\AndroidManifest.xml:34:75-109
+103        </provider>
+104
+105        <activity
+105-->D:\jiujieScan\app\src\main\AndroidManifest.xml:47:9-279
+106            android:name="com.journeyapps.barcodescanner.CaptureActivity"
+106-->D:\jiujieScan\app\src\main\AndroidManifest.xml:47:19-80
+107            android:clearTaskOnLaunch="true"
+107-->D:\jiujieScan\app\src\main\AndroidManifest.xml:47:81-113
+108            android:screenOrientation="sensorLandscape"
+108-->D:\jiujieScan\app\src\main\AndroidManifest.xml:47:114-157
+109            android:stateNotNeeded="true"
+109-->D:\jiujieScan\app\src\main\AndroidManifest.xml:47:158-187
+110            android:theme="@style/zxing_CaptureTheme"
+110-->D:\jiujieScan\app\src\main\AndroidManifest.xml:47:188-229
+111            android:windowSoftInputMode="stateAlwaysHidden" />
+111-->D:\jiujieScan\app\src\main\AndroidManifest.xml:47:230-277
+112
+113        <service
+113-->D:\jiujieScan\app\src\main\AndroidManifest.xml:48:9-137
+114            android:name="androidx.room.MultiInstanceInvalidationService"
+114-->D:\jiujieScan\app\src\main\AndroidManifest.xml:48:18-79
+115            android:directBootAware="true"
+115-->D:\jiujieScan\app\src\main\AndroidManifest.xml:48:80-110
+116            android:exported="false" />
+116-->D:\jiujieScan\app\src\main\AndroidManifest.xml:48:111-135
+117
+118        <provider
+118-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ppjump\.gradle\caches\9.0.0\transforms\a08f6262bd4046f84960632434def019\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+119            android:name="androidx.startup.InitializationProvider"
+119-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ppjump\.gradle\caches\9.0.0\transforms\a08f6262bd4046f84960632434def019\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+120            android:authorities="com.jiujie.scamqode.androidx-startup"
+120-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ppjump\.gradle\caches\9.0.0\transforms\a08f6262bd4046f84960632434def019\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+121            android:exported="false" >
+121-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ppjump\.gradle\caches\9.0.0\transforms\a08f6262bd4046f84960632434def019\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+122            <meta-data
+122-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ppjump\.gradle\caches\9.0.0\transforms\a08f6262bd4046f84960632434def019\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+123                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+123-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ppjump\.gradle\caches\9.0.0\transforms\a08f6262bd4046f84960632434def019\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+124                android:value="androidx.startup" />
+124-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ppjump\.gradle\caches\9.0.0\transforms\a08f6262bd4046f84960632434def019\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+125            <meta-data
+125-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ppjump\.gradle\caches\9.0.0\transforms\0bab8af45b65a69dbf201f51e3ec0c7e\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+126                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+126-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ppjump\.gradle\caches\9.0.0\transforms\0bab8af45b65a69dbf201f51e3ec0c7e\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+127                android:value="androidx.startup" />
+127-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ppjump\.gradle\caches\9.0.0\transforms\0bab8af45b65a69dbf201f51e3ec0c7e\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+128            <meta-data
+128-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ppjump\.gradle\caches\9.0.0\transforms\5c42c41844ceab0bcacd3da3da56f643\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+129                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+129-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ppjump\.gradle\caches\9.0.0\transforms\5c42c41844ceab0bcacd3da3da56f643\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+130                android:value="androidx.startup" />
+130-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ppjump\.gradle\caches\9.0.0\transforms\5c42c41844ceab0bcacd3da3da56f643\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+131        </provider>
+132
+133        <receiver
+133-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ppjump\.gradle\caches\9.0.0\transforms\5c42c41844ceab0bcacd3da3da56f643\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+134            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+134-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ppjump\.gradle\caches\9.0.0\transforms\5c42c41844ceab0bcacd3da3da56f643\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+135            android:directBootAware="false"
+135-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ppjump\.gradle\caches\9.0.0\transforms\5c42c41844ceab0bcacd3da3da56f643\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+136            android:enabled="true"
+136-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ppjump\.gradle\caches\9.0.0\transforms\5c42c41844ceab0bcacd3da3da56f643\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+137            android:exported="true"
+137-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ppjump\.gradle\caches\9.0.0\transforms\5c42c41844ceab0bcacd3da3da56f643\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+138            android:permission="android.permission.DUMP" >
+138-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ppjump\.gradle\caches\9.0.0\transforms\5c42c41844ceab0bcacd3da3da56f643\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+139            <intent-filter>
+139-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ppjump\.gradle\caches\9.0.0\transforms\5c42c41844ceab0bcacd3da3da56f643\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+140                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+140-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ppjump\.gradle\caches\9.0.0\transforms\5c42c41844ceab0bcacd3da3da56f643\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+140-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ppjump\.gradle\caches\9.0.0\transforms\5c42c41844ceab0bcacd3da3da56f643\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+141            </intent-filter>
+142            <intent-filter>
+142-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ppjump\.gradle\caches\9.0.0\transforms\5c42c41844ceab0bcacd3da3da56f643\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+143                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+143-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ppjump\.gradle\caches\9.0.0\transforms\5c42c41844ceab0bcacd3da3da56f643\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+143-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ppjump\.gradle\caches\9.0.0\transforms\5c42c41844ceab0bcacd3da3da56f643\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+144            </intent-filter>
+145            <intent-filter>
+145-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ppjump\.gradle\caches\9.0.0\transforms\5c42c41844ceab0bcacd3da3da56f643\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+146                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+146-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ppjump\.gradle\caches\9.0.0\transforms\5c42c41844ceab0bcacd3da3da56f643\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+146-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ppjump\.gradle\caches\9.0.0\transforms\5c42c41844ceab0bcacd3da3da56f643\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+147            </intent-filter>
+148            <intent-filter>
+148-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ppjump\.gradle\caches\9.0.0\transforms\5c42c41844ceab0bcacd3da3da56f643\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+149                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+149-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ppjump\.gradle\caches\9.0.0\transforms\5c42c41844ceab0bcacd3da3da56f643\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+149-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ppjump\.gradle\caches\9.0.0\transforms\5c42c41844ceab0bcacd3da3da56f643\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+150            </intent-filter>
+151        </receiver>
+152    </application>
+153
+154</manifest>

@@ -1,0 +1,1480 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="items">
+        <item>52度西凤酒酒海陈藏（5）500ml*6</item>
+        <item>53度20年青花汾酒 500ml*6</item>
+        <item>43度贵州茅台酒 (新飞天)（带杯）500ml*6 2024</item>
+        <item>45度;五星西凤老窖</item>
+        <item>45度老绿瓶西凤酒 500ml*12 2024</item>
+        <item>45度老绿瓶西凤酒（三防伪）500ml*6</item>
+        <item>45度梦之蓝（M6+）烟酒店版（箱打九通码）</item>
+        <item>45度梦之蓝水晶版（烟酒店）550ml*4 2023</item>
+        <item>46度海之蓝（18版）烟酒店</item>
+        <item>46度海之蓝（22版）烟酒店 480ml*6 2023</item>
+        <item>46度天之蓝（21版）省外烟酒店 500ml*4 2023</item>
+        <item>51度汉酱酒（3.0） 500ml*6 2023</item>
+        <item>52度水井坊（井台） 500ml*6 2022</item>
+        <item>52度国窖1573酒 2010版 500ml*6</item>
+        <item>52度国窖1573酒(2022二维码装) 500ml*6 2023</item>
+        <item>52度红西凤（1978）500ml*4 2023</item>
+        <item>52度红西凤酒 500ml*4</item>
+        <item>52度红西凤酒 500ml*4 2024</item>
+        <item>52度红西凤酒（大包装） 1件*2.019L*1 2023</item>
+        <item>52度红西凤酒（品鉴酒）500ml*4 2024</item>
+        <item>52度梦之蓝（M6+）烟酒店版 550ml*4 2024</item>
+        <item>52度梦之蓝（M9）17版（烟酒店）数字版 2023</item>
+        <item>52度梦之蓝水晶版（酒店）550ml*4 2024</item>
+        <item>52度梦之蓝水晶版（烟酒店）550ml*4 2023</item>
+        <item>52度五粮液（八代）500ml*6 2024</item>
+        <item>52度西凤酒(珍藏版)</item>
+        <item>52度西凤酒酒海陈藏（10 ） 500ml*6 2024</item>
+        <item>52度西凤酒酒海陈藏（10）（品鉴酒）500ml*6</item>
+        <item>52度西凤酒酒海陈藏（5）（品鉴酒）500ml*6</item>
+        <item>52度洋河私藏 2.58L*2 2023</item>
+        <item>53度茅台王子酒(己亥猪年)</item>
+        <item>53度茅台迎宾中国红（2019）</item>
+        <item>53度 15年红花郎酒 红十五 500ml*6 2023</item>
+        <item>53度10年红花郎 500ml*6 2015</item>
+        <item>53度30年陈酿汾酒</item>
+        <item>53度30年青花汾酒（2023复兴版） 500ml*6 2023</item>
+        <item>53度丹泉酒(丹藏)</item>
+        <item>53度丹泉酒(丹品)</item>
+        <item>53度丹泉酒(丹选)</item>
+        <item>53度贵酒(贵15) 第三代烟酒店 500ml*4 2023</item>
+        <item>53度贵酒(贵15) 第三代烟酒店 500ml*6</item>
+        <item>53度贵酒新傢品</item>
+        <item>53度贵酒新心品 500ml*6</item>
+        <item>53度贵州大曲（70年代）500ml*6 2024</item>
+        <item>53度贵州大曲（80年代）500ml*6 2023</item>
+        <item>53度贵州大曲酒 1.5L*2 2024 线上</item>
+        <item>53度贵州茅台酒 (15年) 500ml*6 2024（范琳的货）</item>
+        <item>53度贵州茅台酒 (飞天) 200ml*12 2024</item>
+        <item>53度贵州茅台酒 (新飞天) 1L*6 2024</item>
+        <item>53度贵州茅台酒 (新飞天) 带杯 500ml*12 2024</item>
+        <item>53度贵州茅台酒 (新飞天) 带杯 500ml*6 2024</item>
+        <item>53度贵州茅台酒 (飞天) 3L*1 2024</item>
+        <item>53度贵州茅台酒（彩釉珍品）500ml*6 2023</item>
+        <item>53度贵州茅台酒（陈酿/燕京八景）500ml*6 2023</item>
+        <item>53度贵州茅台酒（甲辰龙年）375ml*2瓶*4盒 2024</item>
+        <item>53度贵州茅台酒（甲辰龙年）500ml *6 2024</item>
+        <item>53度贵州茅台酒（精品）500ml*6 2023</item>
+        <item>53度贵州茅台酒（精品）500ml*6 2024</item>
+        <item>53度国标酒国台酒（2018年酿造）500ml*6 2023</item>
+        <item>53度汉酱(茅) 500ml*6</item>
+        <item>53度红花郎酒 红十(第四代) 500ml*6 2023</item>
+        <item>53度金奖双沟（光瓶）</item>
+        <item>53度金质习酒(第四代) 500ml*6 2024</item>
+        <item>53度金质习酒(第四代) 500ml*6 2024</item>
+        <item>53度金质习酒(第四代)（品鉴酒 ） 500ml*12 2023</item>
+        <item>53度金质习酒（品鉴酒 ） 1件*200ml*12 2023</item>
+        <item>53度君品习酒 500ml*6 2023</item>
+        <item>53度君品习酒 500ml*6 2024</item>
+        <item>53度老珍酒(2021版) 500ml*6 2023</item>
+        <item>53度老珍酒(2021版) 500ml*6 2024</item>
+        <item>53度马年红花郎上市十周年纪念</item>
+        <item>53度茅台1935酒 500ml*6 2024</item>
+        <item>53度茅台不老酒(铂金) 500ml*6</item>
+        <item>53度茅台醇酱香之心 500ml*6</item>
+        <item>53度茅台王子酒（甲辰龙年）500ml *6 2024</item>
+        <item>53度茅台王子酒（酱香经典）500ml*6 2024</item>
+        <item>53度茅台王子酒(酱香经典-品鉴尊享) 375ml*6 2018</item>
+        <item>53度茅台王子酒（金王子） 500ml*6 2024</item>
+        <item>53度茅台习酒藏15年</item>
+        <item>53度茅台迎宾酒（紫）500ml*6 2024 线上销售</item>
+        <item>53度茅台迎宾酒2013(2017)</item>
+        <item>53度王茅（祥泰/红) 375ml*6</item>
+        <item>53度习酒鼎酱</item>
+        <item>53度习酒窖藏1988 500ml*6 2023</item>
+        <item>53度习酒原酿</item>
+        <item>53度习酒原酿 500ml*6</item>
+        <item>53度银质习酒（第三代） 500ml*6 2024</item>
+        <item>53度银质习酒（第三代） 500ml*6 2024 (福百坤）</item>
+        <item>53度银质习酒（第三代） 500ml*6 2024 (泰妍兴）</item>
+        <item>53度珍酒(珍十五) 500ml*6</item>
+        <item>55度老绿瓶西凤酒（盒）（省外） 500ml*9</item>
+        <item>55度老绿瓶西凤酒（盒）（省外） 500ml*9 2024</item>
+        <item>55度老绿瓶西凤酒（盒）（省外）500ml*6</item>
+        <item>55度西凤酒（模块化坛装定制酒）2.5L*1 2024</item>
+        <item>55度西凤酒（模块化坛装婚宴非卖品）2.5L*1 2023</item>
+        <item>55度西凤酒酒海陈藏（珍藏版） 1件*3L*1 2023</item>
+        <item>人头马CLUB特优香槟干邑白兰地 1.5L*6</item>
+        <item>人头马CLUB特优香槟干邑白兰地(春节礼盒) 700ml*6</item>
+        <item>人头马CLUB优质香槟区干邑白兰地 700ml*12</item>
+        <item>人头马路易十三干邑白兰地700ML(2.0版）700ml*3</item>
+        <item>人头马特优香槟干邑白兰地XO 700ml*12</item>
+        <item>人头马优质香槟区干邑白兰地XO(中秋礼盒) 700ml*6</item>
+    </string-array>
+    <string-array name="itemsCu">
+        <item>象山区鑫月综合商店</item>
+        <item>桂林市双桥酒类经营部</item>
+        <item>南宁市绿福糖烟店</item>
+        <item>南宁市武鸣区禹涵酒业商行</item>
+        <item>南宁市青秀区沁然烟酒店</item>
+        <item>南宁市富美便利店</item>
+        <item>南宁市经济技术开发区国爱便利店</item>
+        <item>广西辉豪建设工程有限公司</item>
+        <item>玉林市酒小二酒业有限公司</item>
+        <item>广西乐怡家贸易有限公司</item>
+        <item>湖南浩阔建设有限公司</item>
+        <item>广西日大投资有限公司</item>
+        <item>桂林市金时达商贸有限责任公司</item>
+        <item>广西乐思迪商贸有限公司</item>
+        <item>广西南宁鑫玖源酒业有限公司</item>
+        <item>广西南宁联益贸易有限公司</item>
+        <item>南宁高新区隆湖酒类经营部</item>
+        <item>南宁市青秀区至醇酒类经营部</item>
+        <item>南宁市金爵烟酒店</item>
+        <item>广西知行长驰商贸有限公司</item>
+        <item>广西新丝路国际物流有限公司</item>
+        <item>龙州新好农牧有限公司</item>
+        <item>韦柳菊</item>
+        <item>新邵县浩盾工程劳务有限公司</item>
+        <item>广西力海投资有限公司</item>
+        <item>源创医汇（广西）医疗科技有限公司</item>
+        <item>广西玖淼商贸有限公司</item>
+        <item>广西振铤贸易有限公司</item>
+        <item>陈任才</item>
+        <item>蒋荣</item>
+        <item>南宁市沁水烟酒店</item>
+        <item>南宁高新区鼎荟烟酒店</item>
+        <item>南宁市泰如超市</item>
+        <item>广西琅楠国际贸易有限公司</item>
+        <item>南宁市君赞烟酒店</item>
+        <item>南宁良庆区海成商行</item>
+        <item>南宁市诺友便利店</item>
+        <item>南宁市品韵便利店</item>
+        <item>南宁市盘阁商贸有限公司</item>
+        <item>南宁市东家商贸有限公司</item>
+        <item>南宁市良庆区星程烟酒茶部</item>
+        <item>南宁市兴宁区邕之客便利店</item>
+        <item>南宁市兴国糖烟酒店</item>
+        <item>南宁市梦雯日杂店</item>
+        <item>南宁市启航汇友商贸有限公司</item>
+        <item>南宁市良庆区程永超便利店</item>
+        <item>南宁市良庆区君度便利店</item>
+        <item>南宁市良庆区佩奇便利店</item>
+        <item>南宁市良庆区娜启便利店</item>
+        <item>南宁市良庆区启航食品便利店</item>
+        <item>南宁市二十五城百货便利店</item>
+        <item>南宁市思贤烟酒店</item>
+        <item>南宁市兴宁区徽湘缘烟酒茶经营部</item>
+        <item>南宁桂宁商贸有限公司</item>
+        <item>广西南宁市丰万家商贸有限公司</item>
+        <item>零售</item>
+        <item>广西殷华环保科技有限公司</item>
+        <item>广西紫圩坊酒业有限公司</item>
+        <item>南宁市鼎正小额贷款有限公司</item>
+        <item>南宁市皇龙超市</item>
+        <item>杨作青</item>
+        <item>袁海超</item>
+        <item>蔡秋梅</item>
+        <item>南宁思峰商贸有限公司</item>
+        <item>南宁桂翠商贸有限公司</item>
+        <item>南宁市兴宁区融酿烟酒商行</item>
+        <item>广西南宁俊轩泓商贸有限公司</item>
+        <item>南宁市苏记茶行</item>
+        <item>南宁市舟清食品经营部</item>
+        <item>广西韵林轩商贸有限公司</item>
+        <item>广西帕斯迪沃轮胎销售有限公司</item>
+        <item>南宁碧菲斯文化科技有限公司</item>
+        <item>广西福泰矿业有限公司</item>
+        <item>广西弘元瑞丰供应链管理有限公司</item>
+        <item>广西华业建筑工程有限公司</item>
+        <item>唐晓艳</item>
+        <item>南宁市华侨实验高中</item>
+        <item>南宁市经开区佰进烟酒店</item>
+        <item>南宁市诗万酒业</item>
+        <item>南宁市润兴烟酒经营部</item>
+        <item>南宁市东南茗茶店</item>
+        <item>广西吉爱丽供应链管理有限公司</item>
+        <item>南宁市江南区闽长弘百货超市</item>
+        <item>广西南宁日拓贸易有限公司</item>
+        <item>南宁市青秀区库展百货店</item>
+        <item>南宁市摩卡百货商店</item>
+        <item>南宁良畴商贸有限公司</item>
+        <item>南宁市高鑫酒业经营部</item>
+        <item>傅柱樽</item>
+        <item>汪广</item>
+        <item>南宁西乡塘区灵湛盈便利店</item>
+        <item>南宁市自景百货店</item>
+        <item>南宁市祝唐烟酒百货店</item>
+        <item>南宁市瑞汇烟酒店</item>
+        <item>南宁市青秀区尊恒烟酒茶店</item>
+        <item>博白县金海岸酒业商行</item>
+        <item>陈志强</item>
+        <item>广州叫酒网络科技有限责任公司</item>
+        <item>广西南宁赞赞商贸有限公司</item>
+        <item>广西元方产业服务有限公司</item>
+        <item>九号酒库</item>
+        <item>广西南宁市瑞鼎商贸有限公司</item>
+        <item>河南咸熙建设工程有限公司</item>
+        <item>广西卓睿建设工程有限公司</item>
+        <item>南宁市山品福茶叶店</item>
+        <item>南宁市鹿圣酒类经营部</item>
+        <item>盘涌</item>
+        <item>南宁西乡塘区宏鑫百货店</item>
+        <item>广西南宁龙光汇友商贸有限公司</item>
+        <item>南宁高新区茗茶阁茶馆</item>
+        <item>南宁市尊美裕商贸有限公司</item>
+        <item>南宁市良庆区魅力之星食品便利店</item>
+        <item>南宁市良庆区张萌便利店（个体工商户）</item>
+        <item>南宁市青秀区千礼名茶酒行</item>
+        <item>梧州市鑫磊鑫环保科技有限公司</item>
+        <item>秦智明</item>
+        <item>上海安吉能生物化工有限公司</item>
+        <item>江皇义</item>
+        <item>广西峥嵘卫士劳务服务有限公司</item>
+        <item>林忠清</item>
+        <item>桂林兆圆混凝土有限公司</item>
+        <item>南宁福迈商贸有限公司</item>
+        <item>南宁市红金烟酒店</item>
+        <item>南宁市酒之韵烟酒店</item>
+        <item>韦灵桂</item>
+        <item>许明忠</item>
+        <item>广西汇铭融资担保有限公司</item>
+        <item>广西德润全产业链科技有限公司</item>
+        <item>广西锐辉矿业有限公司</item>
+        <item>横县同业建材有限公司</item>
+        <item>南宁高新区物而美便利店</item>
+        <item>广西茅佳汇商贸有限公司</item>
+        <item>桂林市七星区粮多酒多茶酒经营部</item>
+        <item>桂林酒汇商贸有限公司</item>
+        <item>南宁市金顺祥烟酒便利店</item>
+        <item>南宁市泰妍兴商贸有限公司</item>
+        <item>广西鼎儒商贸有限公司</item>
+        <item>南宁市西乡塘区云茗馨茶酒经营部</item>
+        <item>赵钦</item>
+        <item>北京浩天（南宁）律师事务所</item>
+        <item>张满意</item>
+        <item>广西南宁市振博科技发展有限公司</item>
+        <item>广西善恩医药有限公司</item>
+        <item>广西四海八江商贸有限公司</item>
+        <item>广西南宁攀耀商贸有限公司</item>
+        <item>南宁市良庆区茅五茶酒商行</item>
+        <item>南宁市春雪烟酒日用百货经营部</item>
+        <item>广西大都金鑫商贸有限公司</item>
+        <item>广西鑫君乐烟酒有限公司</item>
+        <item>广西琅楠国际贸易公司</item>
+        <item>南宁市八开酒业</item>
+        <item>南宁高新区酒客临烟酒店</item>
+        <item>南宁良庆区国信便利店</item>
+        <item>南宁市青秀区湘醇酒类批发部</item>
+        <item>广西顺邑酒业有限公司</item>
+        <item>南宁市西乡塘区益高烟酒茶店</item>
+        <item>广西太氏酒业有限公司</item>
+        <item>南宁市欣铜奥食品店</item>
+        <item>南宁市彭宝便利店</item>
+        <item>零售客户</item>
+        <item>陆川县乡镇企业房地产开发有限公司</item>
+        <item>南宁市青秀区澍鑫百货经营部</item>
+        <item>南宁市卓客百货有限公司</item>
+        <item>江苏易电保云能源科技有限公司</item>
+        <item>南宁市三征贸易有限公司</item>
+        <item>广西笙动文化有限公司</item>
+        <item>赵家乐</item>
+        <item>夏伟男</item>
+        <item>孙世康</item>
+        <item>赵庆伟</item>
+        <item>刘欢</item>
+        <item>阙建峰</item>
+        <item>李烟烟</item>
+        <item>胡竣强</item>
+        <item>王博博</item>
+        <item>南宁市天天乐食杂店</item>
+        <item>南宁市美腾便利店</item>
+        <item>南宁市叁零陆糖烟店</item>
+        <item>南宁市斗十千商贸有限责任公司</item>
+        <item>南宁市青秀区聚鑫园烟酒店</item>
+        <item>南宁市青秀区跨玖洲便利店</item>
+        <item>南宁市车靓烟酒店</item>
+        <item>南宁市兴宁区静雅格烟酒店</item>
+        <item>孙秋娟</item>
+        <item>金英杰</item>
+        <item>张帅</item>
+        <item>张方圆</item>
+        <item>南宁市源之港食品饮料店</item>
+        <item>南宁千樽商贸有限公司</item>
+        <item>朱静静</item>
+        <item>张伟</item>
+        <item>刘庆伟</item>
+        <item>刘二豪</item>
+        <item>刘胜恒</item>
+        <item>李晨亮</item>
+        <item>覃青青</item>
+        <item>南宁福百坤商贸有限公司</item>
+        <item>玉林市玉州区宏壮副食商行</item>
+        <item>广西胜烽商贸有限公司</item>
+        <item>南宁市百醉便利店</item>
+        <item>南宁麦谷房地产代理有限公司</item>
+        <item>南宁市西乡塘区添鼎便利店</item>
+        <item>深圳市伟创自动化设备有限公司</item>
+        <item>南宁市牛坪坝商贸有限公司</item>
+        <item>南宁市西乡塘区鑫冠隆酒类经营部</item>
+        <item>广西南宁琪之琪商贸有限公司</item>
+        <item>南宁市亿隆翔百货便利店</item>
+        <item>南宁市谢长春烟酒食杂店</item>
+        <item>广西兴捷建设有限公司</item>
+        <item>上海创美凯威奇涂料商贸有限公司</item>
+        <item>广州鹏辉储能科技有限公司</item>
+        <item>中安瑞材（北京）科技有限公司</item>
+        <item>广西南宁市森宇贸易有限公司</item>
+        <item>巽风数字世界</item>
+        <item>南宁市黄冠程烟酒店</item>
+        <item>南宁市兴宁区仟惠智百货店</item>
+        <item>南宁市良庆区茅五剑百货店</item>
+        <item>南宁柳酒小二电子商贸有限公司</item>
+        <item>南宁良庆区豫鑫烟酒销售商行</item>
+        <item>广西苏源环保工程有限公司</item>
+        <item>南宁高新区轩轩烟酒茶店</item>
+        <item>南宁市西乡塘区陈千烟酒经营部</item>
+        <item>南宁市双隆百货超市</item>
+        <item>方天沐</item>
+        <item>南宁市帅航便利店</item>
+        <item>北京京东世纪信息技术有限公司</item>
+        <item>鑫晨超市</item>
+        <item>南宁市青秀区亿顺烟酒经营部</item>
+        <item>南宁市桐泽烟酒店</item>
+        <item>广西天聚合商贸有限公司</item>
+        <item>南宁市金汇泉食品经营部</item>
+        <item>南宁市富博烟酒店</item>
+        <item>南宁市丹贵烟酒茶经营部</item>
+        <item>南宁高新区搜喔便利店（个体工商户）</item>
+        <item>南宁滇桂和鑫商贸有限公司</item>
+        <item>南宁市敦华食品便利店</item>
+        <item>南宁高新区张历杰酒类商行</item>
+        <item>南宁市塑美超市</item>
+        <item>南宁市万玺烟酒商行</item>
+        <item>南宁市方兰便利店</item>
+        <item>南宁市鑫之俊商行</item>
+        <item>南宁市玉州烟酒店</item>
+        <item>南宁市全伟润百货商行</item>
+        <item>南宁市茗秀商贸有限公司</item>
+        <item>南宁市苏达商贸有限公司</item>
+        <item>南宁市程超飞百货店</item>
+        <item>王娟</item>
+        <item>赖异兰</item>
+        <item>陆兴孟</item>
+        <item>陈国</item>
+        <item>南宁市晨兴酒类经营部</item>
+        <item>谢桃源</item>
+        <item>南宁市大花盘评价店</item>
+        <item>南宁市富又达商贸有限公司</item>
+        <item>北海酒小侠网络科技有限公司</item>
+        <item>广西南宁万之兴酒业有限公司</item>
+        <item>叠彩区益丰酒业经营部</item>
+        <item>广西南宁市汇赢申商贸有限责任公司</item>
+        <item>罗录炎</item>
+        <item>楼红林</item>
+        <item>南宁市良庆区程依便利店</item>
+        <item>巴洛克木业（中山）有限公司</item>
+        <item>张丹</item>
+        <item>南宁市良庆区鸿兴烟酒店</item>
+        <item>广西田东龙胤钙业有限公司</item>
+        <item>南宁市龙翔荆楚高级中学</item>
+        <item>广西法盛法律咨询服务有限公司</item>
+        <item>广西顺旺发建筑工程有限公司</item>
+        <item>南宁市西乡塘区姚星烟酒店</item>
+        <item>广西天发商贸有限公司</item>
+        <item>南宁市西乡塘区永志食品店</item>
+        <item>南宁市姚星便利店</item>
+        <item>南宁市盼夏桶装水经营部</item>
+        <item>南宁市言安食杂店</item>
+        <item>广西自由贸易试验区南宁片区酒牛一茅商贸有限公司</item>
+        <item>南宁市良庆区晨夕食品店</item>
+        <item>南宁市西乡塘区兴兴瑞便利店</item>
+        <item>南宁市西乡塘区源醇酒类经营部</item>
+        <item>南宁市润在兴酒业商行</item>
+        <item>南宁市雅赞商贸有限公司</item>
+        <item>袁晓阳</item>
+        <item>马庆波</item>
+        <item>南宁邕酒小二电子商贸有限公司</item>
+        <item>南宁市良庆区佰仕达烟酒便利店</item>
+        <item>玉林市玉州区鼎力酒业商行</item>
+        <item>吴桂松</item>
+        <item>南宁市八开酒业有限公司</item>
+        <item>南宁市良庆区中观烟酒店</item>
+        <item>南宁市良庆区程前烟酒店（个体工商户）</item>
+        <item>胡元强</item>
+        <item>雷真榜</item>
+        <item>广西嘉荣食品科技有限公司</item>
+        <item>黄勇民</item>
+        <item>广西正青春信息科技有限公司</item>
+        <item>张哲烟酒</item>
+        <item>蓝天白云烟酒</item>
+        <item>谢艳伟</item>
+        <item>彭嘉辉</item>
+        <item>曹向丽</item>
+        <item>广西添翼投资有限公司</item>
+        <item>桂林市七星区薪富贸易商行（个体工商户）</item>
+        <item>何小刘</item>
+        <item>玉林市玉州区六顺副食商行（个体工商户）</item>
+        <item>巴马百年食品饮料有限公司</item>
+        <item>王鹏</item>
+        <item>潘娟</item>
+        <item>张磊权</item>
+        <item>深圳市劲拓自动化设备股份有限公司</item>
+        <item>中铁十七局集团（广州）建设有限公司</item>
+        <item>广西亿越商贸有限公司</item>
+        <item>汤子敬</item>
+        <item>邓毅</item>
+        <item>广西南宁海洋烟酒有限责任公司</item>
+        <item>南宁高新区鸿之毅酒业经营部</item>
+        <item>南宁市兰沁饮料店</item>
+        <item>南宁高新区钰胜烟酒店（个体工商户）</item>
+        <item>南宁市好运达平价超市</item>
+        <item>南宁市西乡塘区诚之质烟酒店</item>
+        <item>博白县一方天商行</item>
+        <item>肖益</item>
+        <item>江四清</item>
+        <item>陈新娥</item>
+        <item>肖戈</item>
+        <item>周才喜</item>
+        <item>赖安安</item>
+        <item>梁圣</item>
+        <item>南宁市猛赢便利店</item>
+        <item>王巧珍</item>
+        <item>南宁市良庆区昕炜百货店（个体工商户）</item>
+        <item>深圳九界酒业有限公司</item>
+        <item>广西正超建设工程有限公司</item>
+        <item>南宁市良庆区邕宝堂贸易商行（个体工商户）</item>
+        <item>陈景华</item>
+        <item>朱利强</item>
+        <item>刘海柱</item>
+        <item>唐朝阳</item>
+        <item>叠彩区汇诚食品商行</item>
+        <item>南宁市青秀区亿源副食品商行</item>
+        <item>广西盛达混凝土有限公司</item>
+        <item>广西瑞欣市政工程有限公司</item>
+        <item>瑞思云（武汉）科技有限公司</item>
+        <item>陈晓灵</item>
+        <item>秀峰区朱智慧食品商行尊神庙店</item>
+        <item>南宁深酒小二电子商贸有限公司</item>
+        <item>广西辉浩酒业有限公司</item>
+        <item>敬侠强</item>
+        <item>广西紫菀广告装饰有限公司</item>
+        <item>南宁市合洋泰商贸有限公司</item>
+        <item>刘盖盖</item>
+        <item>李展侠</item>
+        <item>南宁市西乡塘区伊涵商行</item>
+        <item>广西真誓盟贸易有限公司</item>
+        <item>韦采伶</item>
+        <item>南宁市爵来糖烟店</item>
+        <item>南宁市孙彬烟酒茶店</item>
+        <item>南宁市香山糖烟商店</item>
+        <item>南宁市西乡塘区虫宝便利店</item>
+        <item>南宁高新区史本吉酒业经营部（个体工商户）</item>
+        <item>许东莹</item>
+        <item>王闻奇</item>
+        <item>陈玲华</item>
+        <item>袁红波</item>
+        <item>李志娟</item>
+        <item>刘敏</item>
+        <item>郭彬煜</item>
+        <item>陈晓云</item>
+        <item>广西丰泉贸易有限公司</item>
+        <item>广西润涵投资有限公司</item>
+        <item>袁盼盼</item>
+        <item>时鸥</item>
+        <item>袁新营</item>
+        <item>张双</item>
+        <item>南宁桂酒小二电子商贸有限公司</item>
+        <item>南宁市高新区望涛商行</item>
+        <item>南宁一品香茗茶茶叶销售有限公司</item>
+        <item>南宁市屯鑫烟酒店</item>
+        <item>南宁市福成商店</item>
+        <item>广西全鑫互联网金融服务有限公司</item>
+        <item>广西田东县东特商贸有限责任公司</item>
+        <item>南宁市洪铨便利店</item>
+        <item>王祥力</item>
+        <item>仇伟权</item>
+        <item>跨洋（广东）能源化工有限公司</item>
+        <item>黎远连</item>
+        <item>黎霞</item>
+        <item>南宁良庆区冉鑫茶酒行</item>
+        <item>刘琳</item>
+        <item>夏鹏辉</item>
+        <item>夏新孝</item>
+        <item>霍卫星</item>
+        <item>桂林市七星区壹盟商贸行</item>
+        <item>横县忠贤烟酒店</item>
+        <item>广西群英科技有限责任公司</item>
+        <item>广西昌虹机械租赁有限公司</item>
+        <item>广西南宁百盛轩酒业有限公司</item>
+        <item>南宁市翔之旭便利店</item>
+        <item>陈义江</item>
+        <item>南宁市梓仔百货店</item>
+        <item>南宁市经开区佳泰便利店</item>
+        <item>南宁市经开区广誉好便利店</item>
+        <item>广西禹鼎新材料科技有限公司</item>
+        <item>绵阳鸿祥铭瑞建设工程有限公司</item>
+        <item>李娟</item>
+        <item>陈成</item>
+        <item>广西匡析商贸有限公司</item>
+        <item>彭厅厅</item>
+        <item>李智鹏</item>
+        <item>陆铭</item>
+        <item>周彩凤</item>
+        <item>徐开宇</item>
+        <item>南宁市西乡塘区瑞关源便利店</item>
+        <item>南宁市劲点乳饮食品经营部</item>
+        <item>南宁市瑞昌烟酒经营部</item>
+        <item>南宁市朝品便利店</item>
+        <item>广西良恒建材有限公司</item>
+        <item>广西酱香万家商贸有限公司</item>
+        <item>吴文伦</item>
+        <item>北京友德众邦科技有限公司</item>
+        <item>广西启航酒业有限公司</item>
+        <item>桂林市七星区品茅酱酒馆</item>
+        <item>南宁市旷瑞便利店</item>
+        <item>苏翔燕</item>
+        <item>李桂芳</item>
+        <item>南宁市轩福茶叶店</item>
+        <item>南宁市西乡塘区琦昌百货经营部</item>
+        <item>玉林市捷达烟酒商行（微型企业）</item>
+        <item>广西德重路桥工程集团有限公司</item>
+        <item>南宁市百酒汇烟酒商店</item>
+        <item>南宁高新区醉阁烟酒店</item>
+        <item>南宁市三建建筑工程集团有限公司</item>
+        <item>桂林市大晖商贸行</item>
+        <item>南宁高新区鹏茹便利店</item>
+        <item>南宁市兴宁区酌泉烟酒副食店（个体工商户）</item>
+        <item>南宁市胡民便利店</item>
+        <item>南宁市茶香源茶行</item>
+        <item>南宁市单俊便利店</item>
+        <item>广西植保科技有限公司</item>
+        <item>四川新晟达实业有限公司</item>
+        <item>上海兰德汽车服务有限公司</item>
+        <item>华运通供应链管理（北京）有限公司</item>
+        <item>广西唐博投资有限公司</item>
+        <item>南宁沪酒小二电子商贸有限公司</item>
+        <item>南宁市张西攀便利店</item>
+        <item>叠彩区诚成酒业经营部</item>
+        <item>南宁琼酒小二电子商贸有限公司</item>
+        <item>陕西福宝供应链管理有限公司</item>
+        <item>马玉虹</item>
+        <item>吕祖堪</item>
+        <item>南宁市良庆区娟成百货商行（个体工商户）</item>
+        <item>广西圣财建筑工程有限公司</item>
+        <item>吕永玲</item>
+        <item>钟勇</item>
+        <item>广西亿浩商贸有限公司</item>
+        <item>曾辉</item>
+        <item>南宁市何林烟店</item>
+        <item>玉林市玉州区亿翔酒业商行</item>
+        <item>南宁市金瑞烟酒店</item>
+        <item>广西百兴盛电子商务有限公司</item>
+        <item>南宁市运发烟酒饮料批零部</item>
+        <item>南宁市青秀区明花烟酒日用百货销售店</item>
+        <item>李子宏</item>
+        <item>王干征</item>
+        <item>王圆圆</item>
+        <item>陈秀云</item>
+        <item>黄小枚</item>
+        <item>李瑞安</item>
+        <item>南宁市凯高食品经营部</item>
+        <item>余月梅</item>
+        <item>广西康裕建设工程有限公司</item>
+        <item>曹艳</item>
+        <item>李韵竹</item>
+        <item>广西九界贸易有限公司（客户）</item>
+        <item>全州顺发商贸有限公司</item>
+        <item>南宁市枫炯烟酒店</item>
+        <item>湖南酒神网络科技有限公司</item>
+        <item>广西南宁轩泽商贸有限公司</item>
+        <item>容县余香茶店</item>
+        <item>桂林市子硕商贸有限责任公司</item>
+        <item>彭亚强</item>
+        <item>郝利香</item>
+        <item>彭权</item>
+        <item>桂林海控科技有限公司</item>
+        <item>深圳著信电气有限公司</item>
+        <item>广西万朝科技有限公司</item>
+        <item>南宁市青秀区纲靖烟酒店</item>
+        <item>南宁市四季锦家居有限公司</item>
+        <item>南宁市青秀区旺君便利店</item>
+        <item>南宁市良庆区久家便利店（个体工商户）</item>
+        <item>南宁高新区茂梦便利店</item>
+        <item>南宁市经开区一帆烟酒店（个体工商户）</item>
+        <item>广西星梦建筑工程有限公司</item>
+        <item>南宁市树尊烟酒店</item>
+        <item>南宁市鸿雷百货便利店</item>
+        <item>广西犇腾机电设备有限公司</item>
+        <item>董超峰</item>
+        <item>刘莉敏</item>
+        <item>董留迷</item>
+        <item>江葵</item>
+        <item>李林</item>
+        <item>广西途盈商贸有限公司</item>
+        <item>广西同济饲料有限公司</item>
+        <item>广西顺金建筑装饰材料有限公司</item>
+        <item>广西瑞诚科技有限公司</item>
+        <item>浙江吉宝新能源有限公司</item>
+        <item>广西书香门第托育有限公司</item>
+        <item>广西正荣环保科技有限公司</item>
+        <item>南宁市青秀区奕恒烟酒店</item>
+        <item>南宁市金之醇商贸行</item>
+        <item>南宁高新区嘉烁烟酒商行（个体工商户）</item>
+        <item>广西楷信商贸有限公司</item>
+        <item>广西南宁新正商贸有限责任公司</item>
+        <item>南宁市青秀区乐酒轩酒类经营部</item>
+        <item>甘清</item>
+        <item>南宁市颐美便利店</item>
+        <item>南宁市良庆区权润烟酒店</item>
+        <item>南宁博壹科技有限公司</item>
+        <item>广西茅友汇贸易有限公司</item>
+        <item>王朋军</item>
+        <item>刘海科</item>
+        <item>王静婷</item>
+        <item>张强</item>
+        <item>云芳</item>
+        <item>南宁市君贵工贸有限公司</item>
+        <item>蒙江</item>
+        <item>刘启田</item>
+        <item>苏桂文</item>
+        <item>南宁市李建强食杂店</item>
+        <item>桂林苏贵商贸有限公司</item>
+        <item>广西平航贸易有限公司</item>
+        <item>谭海波</item>
+        <item>北京贝瑞和康医疗器械有限公司</item>
+        <item>广西南宁市睿萱医药科技开发有限责任公司</item>
+        <item>南宁市飞云食品批发部</item>
+        <item>李家业</item>
+        <item>黄志成</item>
+        <item>广西晶飞能源科技集团有限公司</item>
+        <item>广西鑫博纳电力科技有限公司</item>
+        <item>广西广恒医药有限公司</item>
+        <item>徐美容</item>
+        <item>南宁市桂祥润酒业有限公司</item>
+        <item>南宁市鑫之泉便利店</item>
+        <item>南宁高新区荷港君武烟酒茶商行</item>
+        <item>南宁市川梦便利店</item>
+        <item>广西南宁欢之朋贸易有限公司</item>
+        <item>黎春澎</item>
+        <item>朱亮</item>
+        <item>朱明</item>
+        <item>黄善章</item>
+        <item>王丽宁</item>
+        <item>李华</item>
+        <item>广西区区小叶商贸有限公司</item>
+        <item>广西莱悦劳务有限公司</item>
+        <item>陕西鸿锐能源科技有限公司</item>
+        <item>百色市百兴盛酒业有限责任公司</item>
+        <item>南通中远电力工程设计有限公司</item>
+        <item>广东先导稀材股份有限公司</item>
+        <item>广西酒小二电子商贸有限公司</item>
+        <item>南宁市邕宁区桂鸿酒水经营部</item>
+        <item>南宁市永溢饮料经营部</item>
+        <item>南宁市良庆区攀贝食品便利店</item>
+        <item>广西宝轩酒业有限公司</item>
+        <item>广西瑞隆机电工程有限公司</item>
+        <item>南宁市青秀区宥宥烟酒店（个体工商户）</item>
+        <item>秀峰区高鹏商行</item>
+        <item>桂林市叠彩区继锋烟酒店</item>
+        <item>黄天鹏</item>
+        <item>赵雅琪</item>
+        <item>覃文海</item>
+        <item>叶彬</item>
+        <item>欧杰良</item>
+        <item>欧汉盛</item>
+        <item>欧敬才</item>
+        <item>丘水东</item>
+        <item>桂林点点建材科技有限公司</item>
+        <item>南宁市兴宁区富京便利店</item>
+        <item>广西蚂蚁智慧商贸有限公司</item>
+        <item>南宁市富笙景烟酒店</item>
+        <item>潘勇</item>
+        <item>蒙思含</item>
+        <item>余贤明</item>
+        <item>钦州市钦南区仁光酒类商行（个体工商户）</item>
+        <item>广西天鹅庄投资有限公司</item>
+        <item>南宁市西乡塘区膳贝便利店</item>
+        <item>南宁良庆区沐晚商贸有限公司</item>
+        <item>南宁市优活商贸有限公司</item>
+        <item>七星区桂恒便利店</item>
+        <item>南宁市良庆区泓昇贸易商行</item>
+        <item>广西天行市场管理集团有限公司</item>
+        <item>广西运宁汽车运输站场有限公司南宁金桥客运站</item>
+        <item>南宁市兴宁区尚品食品经营部</item>
+        <item>南宁市青秀区耀阖便利店</item>
+        <item>南宁高新区小布烟酒商行</item>
+        <item>南宁市长欣园茶叶店</item>
+        <item>南宁市青秀区复杰烟酒店</item>
+        <item>肖克成</item>
+        <item>梁洁如</item>
+        <item>覃映翠</item>
+        <item>广西星火体育文化有限公司</item>
+        <item>南宁市尊淙泽商贸有限公司</item>
+        <item>南宁市腾华烟酒店</item>
+        <item>南宁市华之维商贸有限公司</item>
+        <item>柳州市泽众人力资源有限公司</item>
+        <item>赵朝阳</item>
+        <item>广西吉峰机电设备有限公司</item>
+        <item>广西春奥建设工程有限公司</item>
+        <item>广西华联综合超市有限公司南宁商品分公司</item>
+        <item>南宁市彭翔郝酒类经营部</item>
+        <item>陈继格</item>
+        <item>广西中外烟酒商贸有限公司南宁万象分公司</item>
+        <item>桂林市四平贸易有限公司</item>
+        <item>叠彩区亿达烟酒自选店</item>
+        <item>广西贵港市鑫炎食品有限公司</item>
+        <item>广西南宁佛蝶商贸有限公司</item>
+        <item>广西溢华环保有限公司</item>
+        <item>南宁市良庆区甄邻便利店（个体工商户）</item>
+        <item>南宁市鸿仪烟酒店</item>
+        <item>广西恒兆丰贸易有限公司</item>
+        <item>南宁市豪雅烟酒店</item>
+        <item>王向前</item>
+        <item>柯晓英</item>
+        <item>罗丽娟</item>
+        <item>广西闽桂友贸易有限责任公司</item>
+        <item>广西优居科技集团有限公司</item>
+        <item>广西信予实业有限公司</item>
+        <item>南宁市百盛购物商场</item>
+        <item>南宁市鸿国烟店</item>
+        <item>广西顺麒建筑劳务分包有限公司</item>
+        <item>海南琳翰建设工程有限公司</item>
+        <item>桂林智强食品开发有限公司</item>
+        <item>广西恒桂建筑劳务有限公司</item>
+        <item>广西云玺酒业有限公司</item>
+        <item>南宁市邕宁区哈柏百货店</item>
+        <item>南宁市信瑶食品店</item>
+        <item>陶文珑</item>
+        <item>林其华</item>
+        <item>郑源生</item>
+        <item>谢春辉</item>
+        <item>谢春良</item>
+        <item>韦海燕</item>
+        <item>广西三山十景建设工程有限公司</item>
+        <item>杨月娇</item>
+        <item>南宁市钦然百货商行</item>
+        <item>邓善沂</item>
+        <item>南宁市饶赟便利店</item>
+        <item>桂林市开元酒业有限责任公司</item>
+        <item>广州新居网家居科技有限公司</item>
+        <item>南宁乘浪科技有限公司</item>
+        <item>南宁市汶鑫机械设备租赁有限公司</item>
+        <item>陈楚</item>
+        <item>宁静</item>
+        <item>美澳医院（广西）有限公司</item>
+        <item>覃俊</item>
+    </string-array>
+    <color name="bg_black">#000000</color>
+    <color name="bg_color">#303030</color>
+    <color name="black">#000000</color>
+    <color name="colorAccent">#ff6d00</color>
+    <color name="colorBlue">#21b0f7</color>
+    <color name="colorCheckGreen">#28b571</color>
+    <color name="colorGreen">#cdf6f8</color>
+    <color name="colorLightBlue">#58abcc</color>
+    <color name="colorLightGreen">#00c853</color>
+    <color name="colorLightOrange">#ffa726</color>
+    <color name="colorLightRed">#fec1c0</color>
+    <color name="colorPink">#ff6d00</color>
+    <color name="colorPrimaryDark">#111111</color>
+    <color name="colorRightGreen">#2ed182</color>
+    <color name="color_bg_1">#ffffff</color>
+    <color name="color_text_0">#101214</color>
+    <color name="equ_color">#ff6d00</color>
+    <color name="finder_laser">#64dd17</color>
+    <color name="gray70">#b3b3b3</color>
+    <color name="gray75">#bfbfbf</color>
+    <color name="main_bottom_bg">#110000</color>
+    <color name="main_bottom_text_normal">#ff847d7b</color>
+    <color name="red">#ff0000</color>
+    <color name="text_bg_gray">#99000000</color>
+    <color name="text_color_white">#ffffff</color>
+    <color name="tool_bar_color">#303030</color>
+    <color name="white">#ffffff</color>
+    <color name="zxing_status_text">#ffffffff</color>
+    <color name="zxing_transparent">#00000000</color>
+    <dimen name="appbar_padding">16dp</dimen>
+    <dimen name="fab_margin">16dp</dimen>
+    <dimen name="permission_dp_10">10dp</dimen>
+    <dimen name="permission_dp_15">15dp</dimen>
+    <dimen name="permission_dp_20">20dp</dimen>
+    <dimen name="permission_dp_3">3dp</dimen>
+    <dimen name="permission_dp_30">30dp</dimen>
+    <dimen name="permission_dp_5">5dp</dimen>
+    <dimen name="permission_sp_20">20sp</dimen>
+    <id name="ALT"/>
+    <id name="BOTTOM_END"/>
+    <id name="BOTTOM_START"/>
+    <id name="CTRL"/>
+    <id name="FUNCTION"/>
+    <id name="META"/>
+    <id name="NO_DEBUG"/>
+    <id name="SHIFT"/>
+    <id name="SHOW_ALL"/>
+    <id name="SHOW_PATH"/>
+    <id name="SHOW_PROGRESS"/>
+    <id name="SYM"/>
+    <id name="TOP_END"/>
+    <id name="TOP_START"/>
+    <id name="accelerate"/>
+    <id name="accessibility_action_clickable_span"/>
+    <id name="accessibility_custom_action_0"/>
+    <id name="accessibility_custom_action_1"/>
+    <id name="accessibility_custom_action_10"/>
+    <id name="accessibility_custom_action_11"/>
+    <id name="accessibility_custom_action_12"/>
+    <id name="accessibility_custom_action_13"/>
+    <id name="accessibility_custom_action_14"/>
+    <id name="accessibility_custom_action_15"/>
+    <id name="accessibility_custom_action_16"/>
+    <id name="accessibility_custom_action_17"/>
+    <id name="accessibility_custom_action_18"/>
+    <id name="accessibility_custom_action_19"/>
+    <id name="accessibility_custom_action_2"/>
+    <id name="accessibility_custom_action_20"/>
+    <id name="accessibility_custom_action_21"/>
+    <id name="accessibility_custom_action_22"/>
+    <id name="accessibility_custom_action_23"/>
+    <id name="accessibility_custom_action_24"/>
+    <id name="accessibility_custom_action_25"/>
+    <id name="accessibility_custom_action_26"/>
+    <id name="accessibility_custom_action_27"/>
+    <id name="accessibility_custom_action_28"/>
+    <id name="accessibility_custom_action_29"/>
+    <id name="accessibility_custom_action_3"/>
+    <id name="accessibility_custom_action_30"/>
+    <id name="accessibility_custom_action_31"/>
+    <id name="accessibility_custom_action_4"/>
+    <id name="accessibility_custom_action_5"/>
+    <id name="accessibility_custom_action_6"/>
+    <id name="accessibility_custom_action_7"/>
+    <id name="accessibility_custom_action_8"/>
+    <id name="accessibility_custom_action_9"/>
+    <id name="actionDown"/>
+    <id name="actionDownUp"/>
+    <id name="actionUp"/>
+    <id name="action_bar"/>
+    <id name="action_bar_activity_content"/>
+    <id name="action_bar_container"/>
+    <id name="action_bar_root"/>
+    <id name="action_bar_spinner"/>
+    <id name="action_bar_subtitle"/>
+    <id name="action_bar_title"/>
+    <id name="action_container"/>
+    <id name="action_context_bar"/>
+    <id name="action_divider"/>
+    <id name="action_image"/>
+    <id name="action_menu_divider"/>
+    <id name="action_menu_presenter"/>
+    <id name="action_mode_bar"/>
+    <id name="action_mode_bar_stub"/>
+    <id name="action_mode_close_button"/>
+    <id name="action_text"/>
+    <id name="actions"/>
+    <id name="activity_chooser_view_content"/>
+    <id name="add"/>
+    <id name="add_basic_info"/>
+    <id name="add_new_task"/>
+    <id name="alertTitle"/>
+    <id name="aligned"/>
+    <id name="all"/>
+    <id name="allStates"/>
+    <id name="always"/>
+    <id name="animateToEnd"/>
+    <id name="animateToStart"/>
+    <id name="antiClockwise"/>
+    <id name="anticipate"/>
+    <id name="arc"/>
+    <id name="asConfigured"/>
+    <id name="async"/>
+    <id name="auto"/>
+    <id name="autoComplete"/>
+    <id name="autoCompleteToEnd"/>
+    <id name="autoCompleteToStart"/>
+    <id name="barCode"/>
+    <id name="barCode_dialog"/>
+    <id name="barrier"/>
+    <id name="baseline"/>
+    <id name="beginOnFirstDraw"/>
+    <id name="beginning"/>
+    <id name="bestChoice"/>
+    <id name="blocking"/>
+    <id name="bottom"/>
+    <id name="bounce"/>
+    <id name="bounceBoth"/>
+    <id name="bounceEnd"/>
+    <id name="bounceStart"/>
+    <id name="bt_mao_db"/>
+    <id name="bt_maoyi"/>
+    <id name="bt_maoyi_cy"/>
+    <id name="bt_maoyi_qt"/>
+    <id name="btn_clear_completed"/>
+    <id name="btn_manual_upload"/>
+    <id name="btn_ocr_photo"/>
+    <id name="btn_pending_list"/>
+    <id name="btn_refresh"/>
+    <id name="btn_search_order"/>
+    <id name="btn_start_task"/>
+    <id name="btn_switch"/>
+    <id name="button"/>
+    <id name="button2"/>
+    <id name="button3"/>
+    <id name="buttonPanel"/>
+    <id name="cache_measures"/>
+    <id name="callMeasure"/>
+    <id name="cancel_button"/>
+    <id name="carryVelocity"/>
+    <id name="center"/>
+    <id name="centerCrop"/>
+    <id name="centerInside"/>
+    <id name="center_horizontal"/>
+    <id name="center_vertical"/>
+    <id name="chain"/>
+    <id name="chain2"/>
+    <id name="chains"/>
+    <id name="checkbox"/>
+    <id name="checked"/>
+    <id name="chip"/>
+    <id name="chip1"/>
+    <id name="chip2"/>
+    <id name="chip3"/>
+    <id name="chip_group"/>
+    <id name="chronometer"/>
+    <id name="circle_center"/>
+    <id name="clear_text"/>
+    <id name="clip_horizontal"/>
+    <id name="clip_vertical"/>
+    <id name="clockwise"/>
+    <id name="closest"/>
+    <id name="collapseActionView"/>
+    <id name="comdiy_name"/>
+    <id name="comdy_name_ll"/>
+    <id name="commodityCustomer"/>
+    <id name="commodityDate"/>
+    <id name="commodityHigh_dialog"/>
+    <id name="commodityLong_dialog"/>
+    <id name="commodityName"/>
+    <id name="commodityName_dialog"/>
+    <id name="commodityName_dialog_ll"/>
+    <id name="commodityPeriod_dialog"/>
+    <id name="commodityRemarks"/>
+    <id name="commodityRemarks_dialog"/>
+    <id name="commoditySize_dialog"/>
+    <id name="commoditySpecifications_dialog"/>
+    <id name="commoditySupply"/>
+    <id name="commodityUpFlag"/>
+    <id name="commodityWide_dialog"/>
+    <id name="commodityYear_dialog"/>
+    <id name="commonlyUsed"/>
+    <id name="compress"/>
+    <id name="confirm_button"/>
+    <id name="constraint"/>
+    <id name="constraintLayout"/>
+    <id name="container"/>
+    <id name="content"/>
+    <id name="contentPanel"/>
+    <id name="contiguous"/>
+    <id name="continuousVelocity"/>
+    <id name="coordinator"/>
+    <id name="cos"/>
+    <id name="count_Size"/>
+    <id name="count_unit"/>
+    <id name="counterclockwise"/>
+    <id name="currentState"/>
+    <id name="custom"/>
+    <id name="customPanel"/>
+    <id name="customer_dialog"/>
+    <id name="customer_setting_closed_img"/>
+    <id name="customer_setting_comfirm"/>
+    <id name="cut"/>
+    <id name="cy_db"/>
+    <id name="cy_mt_dr"/>
+    <id name="cy_qt"/>
+    <id name="cy_sale"/>
+    <id name="danju_ll"/>
+    <id name="date_picker"/>
+    <id name="date_picker_actions"/>
+    <id name="date_picker_cancel"/>
+    <id name="date_picker_confirm"/>
+    <id name="date_picker_ll"/>
+    <id name="date_picker_rl"/>
+    <id name="dbv_custom"/>
+    <id name="decelerate"/>
+    <id name="decelerateAndComplete"/>
+    <id name="decor_content_parent"/>
+    <id name="default_activity_button"/>
+    <id name="deltaRelative"/>
+    <id name="dependency_ordering"/>
+    <id name="design_bottom_sheet"/>
+    <id name="design_menu_item_action_area"/>
+    <id name="design_menu_item_action_area_stub"/>
+    <id name="design_menu_item_text"/>
+    <id name="design_navigation_view"/>
+    <id name="dialog_button"/>
+    <id name="dimensions"/>
+    <id name="direct"/>
+    <id name="disableHome"/>
+    <id name="disableIntraAutoTransition"/>
+    <id name="disablePostScroll"/>
+    <id name="disableScroll"/>
+    <id name="disjoint"/>
+    <id name="dragAnticlockwise"/>
+    <id name="dragClockwise"/>
+    <id name="dragDown"/>
+    <id name="dragEnd"/>
+    <id name="dragLeft"/>
+    <id name="dragRight"/>
+    <id name="dragStart"/>
+    <id name="dragUp"/>
+    <id name="dropdown_editable"/>
+    <id name="dropdown_menu"/>
+    <id name="dropdown_noneditable"/>
+    <id name="easeIn"/>
+    <id name="easeInOut"/>
+    <id name="easeOut"/>
+    <id name="east"/>
+    <id name="edit_query"/>
+    <id name="edittext_dropdown_editable"/>
+    <id name="edittext_dropdown_noneditable"/>
+    <id name="elastic"/>
+    <id name="emgCode_dialog"/>
+    <id name="end"/>
+    <id name="endToStart"/>
+    <id name="enterAlways"/>
+    <id name="enterAlwaysCollapsed"/>
+    <id name="et_order_number"/>
+    <id name="et_target_count"/>
+    <id name="exchange"/>
+    <id name="exitUntilCollapsed"/>
+    <id name="expand_activities_button"/>
+    <id name="expanded_menu"/>
+    <id name="fab"/>
+    <id name="fade"/>
+    <id name="fill"/>
+    <id name="fill_horizontal"/>
+    <id name="fill_vertical"/>
+    <id name="filled"/>
+    <id name="fitCenter"/>
+    <id name="fitEnd"/>
+    <id name="fitStart"/>
+    <id name="fitToContents"/>
+    <id name="fitXY"/>
+    <id name="fixed"/>
+    <id name="flip"/>
+    <id name="floating"/>
+    <id name="forever"/>
+    <id name="fragment_container_view_tag"/>
+    <id name="frost"/>
+    <id name="fruit_image"/>
+    <id name="fruit_name"/>
+    <id name="fullscreen_header"/>
+    <id name="ghost_view"/>
+    <id name="ghost_view_holder"/>
+    <id name="glide_custom_view_target_tag"/>
+    <id name="gone"/>
+    <id name="graph"/>
+    <id name="graph_wrap"/>
+    <id name="group_divider"/>
+    <id name="grouping"/>
+    <id name="groups"/>
+    <id name="guideline"/>
+    <id name="header_title"/>
+    <id name="hideable"/>
+    <id name="home"/>
+    <id name="homeAsUp"/>
+    <id name="honorRequest"/>
+    <id name="horizontal_only"/>
+    <id name="icon"/>
+    <id name="icon_group"/>
+    <id name="ifRoom"/>
+    <id name="ignore"/>
+    <id name="ignoreRequest"/>
+    <id name="image"/>
+    <id name="image_view_big"/>
+    <id name="image_view_big_rl"/>
+    <id name="immediateStop"/>
+    <id name="included"/>
+    <id name="info"/>
+    <id name="info_id"/>
+    <id name="invisible"/>
+    <id name="inward"/>
+    <id name="isvOwnerCode_dialog"/>
+    <id name="italic"/>
+    <id name="item_touch_helper_previous_elevation"/>
+    <id name="iv_actionBar_back"/>
+    <id name="iv_item_check"/>
+    <id name="iv_item_gif"/>
+    <id name="iv_item_image"/>
+    <id name="iv_item_imageCover"/>
+    <id name="iv_item_video"/>
+    <id name="iv_main_play"/>
+    <id name="jumpToEnd"/>
+    <id name="jumpToStart"/>
+    <id name="labeled"/>
+    <id name="layout"/>
+    <id name="layout_actionBar"/>
+    <id name="layout_progress"/>
+    <id name="left"/>
+    <id name="leftToRight"/>
+    <id name="legacy"/>
+    <id name="line1"/>
+    <id name="line3"/>
+    <id name="linear"/>
+    <id name="listMode"/>
+    <id name="list_item"/>
+    <id name="ll_pre_select"/>
+    <id name="masked"/>
+    <id name="match_constraint"/>
+    <id name="match_parent"/>
+    <id name="material_clock_display"/>
+    <id name="material_clock_face"/>
+    <id name="material_clock_hand"/>
+    <id name="material_clock_period_am_button"/>
+    <id name="material_clock_period_pm_button"/>
+    <id name="material_clock_period_toggle"/>
+    <id name="material_hour_text_input"/>
+    <id name="material_hour_tv"/>
+    <id name="material_label"/>
+    <id name="material_minute_text_input"/>
+    <id name="material_minute_tv"/>
+    <id name="material_textinput_timepicker"/>
+    <id name="material_timepicker_cancel_button"/>
+    <id name="material_timepicker_container"/>
+    <id name="material_timepicker_edit_text"/>
+    <id name="material_timepicker_mode_button"/>
+    <id name="material_timepicker_ok_button"/>
+    <id name="material_timepicker_view"/>
+    <id name="material_value_index"/>
+    <id name="matrix"/>
+    <id name="message"/>
+    <id name="middle"/>
+    <id name="mini"/>
+    <id name="month_grid"/>
+    <id name="month_navigation_bar"/>
+    <id name="month_navigation_fragment_toggle"/>
+    <id name="month_navigation_next"/>
+    <id name="month_navigation_previous"/>
+    <id name="month_title"/>
+    <id name="motion_base"/>
+    <id name="mtrl_anchor_parent"/>
+    <id name="mtrl_calendar_day_selector_frame"/>
+    <id name="mtrl_calendar_days_of_week"/>
+    <id name="mtrl_calendar_frame"/>
+    <id name="mtrl_calendar_main_pane"/>
+    <id name="mtrl_calendar_months"/>
+    <id name="mtrl_calendar_selection_frame"/>
+    <id name="mtrl_calendar_text_input_frame"/>
+    <id name="mtrl_calendar_year_selector_frame"/>
+    <id name="mtrl_card_checked_layer_id"/>
+    <id name="mtrl_child_content_container"/>
+    <id name="mtrl_internal_children_alpha_tag"/>
+    <id name="mtrl_motion_snapshot_view"/>
+    <id name="mtrl_picker_fullscreen"/>
+    <id name="mtrl_picker_header"/>
+    <id name="mtrl_picker_header_selection_text"/>
+    <id name="mtrl_picker_header_title_and_selection"/>
+    <id name="mtrl_picker_header_toggle"/>
+    <id name="mtrl_picker_text_input_date"/>
+    <id name="mtrl_picker_text_input_range_end"/>
+    <id name="mtrl_picker_text_input_range_start"/>
+    <id name="mtrl_picker_title_text"/>
+    <id name="mtrl_view_tag_bottom_padding"/>
+    <id name="multiply"/>
+    <id name="my_db"/>
+    <id name="my_qt"/>
+    <id name="my_sale"/>
+    <id name="national"/>
+    <id name="nationalShorthand"/>
+    <id name="navigation_bar_item_active_indicator_view"/>
+    <id name="navigation_bar_item_icon_container"/>
+    <id name="navigation_bar_item_icon_view"/>
+    <id name="navigation_bar_item_labels_group"/>
+    <id name="navigation_bar_item_large_label_view"/>
+    <id name="navigation_bar_item_small_label_view"/>
+    <id name="navigation_header_container"/>
+    <id name="never"/>
+    <id name="neverCompleteToEnd"/>
+    <id name="neverCompleteToStart"/>
+    <id name="noScroll"/>
+    <id name="noState"/>
+    <id name="none"/>
+    <id name="normal"/>
+    <id name="north"/>
+    <id name="notification_background"/>
+    <id name="notification_main_column"/>
+    <id name="notification_main_column_container"/>
+    <id name="off"/>
+    <id name="on"/>
+    <id name="onInterceptTouchReturnSwipe"/>
+    <id name="out_excel_basic_info"/>
+    <id name="outline"/>
+    <id name="outward"/>
+    <id name="overshoot"/>
+    <id name="packed"/>
+    <id name="parallax"/>
+    <id name="parent"/>
+    <id name="parentPanel"/>
+    <id name="parentRelative"/>
+    <id name="parent_matrix"/>
+    <id name="password_toggle"/>
+    <id name="path"/>
+    <id name="pathRelative"/>
+    <id name="peekHeight"/>
+    <id name="pending_list_recycler"/>
+    <id name="pending_search_input"/>
+    <id name="percent"/>
+    <id name="pin"/>
+    <id name="position"/>
+    <id name="postLayout"/>
+    <id name="product_cls"/>
+    <id name="product_date"/>
+    <id name="progress_bar"/>
+    <id name="progress_circular"/>
+    <id name="progress_horizontal"/>
+    <id name="query"/>
+    <id name="query_basic_info"/>
+    <id name="query_ll"/>
+    <id name="query_time_basic_info"/>
+    <id name="radio"/>
+    <id name="ratio"/>
+    <id name="rectangles"/>
+    <id name="recycler_view"/>
+    <id name="remarks"/>
+    <id name="remarks_dialog"/>
+    <id name="reserved1_dialog"/>
+    <id name="reserved2_dialog"/>
+    <id name="reverseSawtooth"/>
+    <id name="right"/>
+    <id name="rightToLeft"/>
+    <id name="right_half_guideline"/>
+    <id name="right_icon"/>
+    <id name="right_panel_root"/>
+    <id name="right_side"/>
+    <id name="rl_main_bottom"/>
+    <id name="rounded"/>
+    <id name="row_index_key"/>
+    <id name="rv_main_imageFolders"/>
+    <id name="rv_main_images"/>
+    <id name="sale_count"/>
+    <id name="save_non_transition_alpha"/>
+    <id name="save_overlay_view"/>
+    <id name="sawtooth"/>
+    <id name="scale"/>
+    <id name="scan_container"/>
+    <id name="scan_dialog"/>
+    <id name="screen"/>
+    <id name="scroll"/>
+    <id name="scrollIndicatorDown"/>
+    <id name="scrollIndicatorUp"/>
+    <id name="scrollView"/>
+    <id name="scrollable"/>
+    <id name="search_badge"/>
+    <id name="search_bar"/>
+    <id name="search_button"/>
+    <id name="search_close_btn"/>
+    <id name="search_edit_frame"/>
+    <id name="search_go_btn"/>
+    <id name="search_mag_icon"/>
+    <id name="search_plate"/>
+    <id name="search_src_text"/>
+    <id name="search_voice_btn"/>
+    <id name="select_dialog_listview"/>
+    <id name="selected"/>
+    <id name="selection_type"/>
+    <id name="sharedValueSet"/>
+    <id name="sharedValueUnset"/>
+    <id name="shortcut"/>
+    <id name="showCustom"/>
+    <id name="showHome"/>
+    <id name="showTitle"/>
+    <id name="showUsuallyData"/>
+    <id name="sin"/>
+    <id name="skipCollapsed"/>
+    <id name="skipped"/>
+    <id name="slide"/>
+    <id name="snackbar_action"/>
+    <id name="snackbar_text"/>
+    <id name="snap"/>
+    <id name="snapMargins"/>
+    <id name="south"/>
+    <id name="spacer"/>
+    <id name="special_effects_controller_view_tag"/>
+    <id name="species"/>
+    <id name="spline"/>
+    <id name="split_action_bar"/>
+    <id name="spread"/>
+    <id name="spread_inside"/>
+    <id name="spring"/>
+    <id name="square"/>
+    <id name="src_atop"/>
+    <id name="src_in"/>
+    <id name="src_over"/>
+    <id name="srl_item"/>
+    <id name="standard"/>
+    <id name="start"/>
+    <id name="startHorizontal"/>
+    <id name="startToEnd"/>
+    <id name="startVertical"/>
+    <id name="staticLayout"/>
+    <id name="staticPostLayout"/>
+    <id name="stop"/>
+    <id name="stretch"/>
+    <id name="submenuarrow"/>
+    <id name="submit_area"/>
+    <id name="supply_name"/>
+    <id name="supportScrollUp"/>
+    <id name="tabMode"/>
+    <id name="tabs"/>
+    <id name="tagImg"/>
+    <id name="tagImg_dialog"/>
+    <id name="tag_accessibility_actions"/>
+    <id name="tag_accessibility_clickable_spans"/>
+    <id name="tag_accessibility_heading"/>
+    <id name="tag_accessibility_pane_title"/>
+    <id name="tag_on_apply_window_listener"/>
+    <id name="tag_on_receive_content_listener"/>
+    <id name="tag_on_receive_content_mime_types"/>
+    <id name="tag_screen_reader_focusable"/>
+    <id name="tag_state_description"/>
+    <id name="tag_transition_group"/>
+    <id name="tag_unhandled_key_event_manager"/>
+    <id name="tag_unhandled_key_listeners"/>
+    <id name="tag_window_insets_animation_callback"/>
+    <id name="task_item_rl"/>
+    <id name="task_tag_rv"/>
+    <id name="test_checkbox_android_button_tint"/>
+    <id name="test_checkbox_app_button_tint"/>
+    <id name="test_radiobutton_android_button_tint"/>
+    <id name="test_radiobutton_app_button_tint"/>
+    <id name="text"/>
+    <id name="text2"/>
+    <id name="textEnd"/>
+    <id name="textSpacerNoButtons"/>
+    <id name="textSpacerNoTitle"/>
+    <id name="textStart"/>
+    <id name="textTop"/>
+    <id name="text_input_end_icon"/>
+    <id name="text_input_error_icon"/>
+    <id name="text_input_start_icon"/>
+    <id name="textinput_counter"/>
+    <id name="textinput_error"/>
+    <id name="textinput_helper_text"/>
+    <id name="textinput_placeholder"/>
+    <id name="textinput_prefix_text"/>
+    <id name="textinput_suffix_text"/>
+    <id name="time"/>
+    <id name="title"/>
+    <id name="titleDividerNoCustom"/>
+    <id name="title_template"/>
+    <id name="toggle"/>
+    <id name="top"/>
+    <id name="topPanel"/>
+    <id name="touch_outside"/>
+    <id name="transitionToEnd"/>
+    <id name="transitionToStart"/>
+    <id name="transition_current_scene"/>
+    <id name="transition_layout_save"/>
+    <id name="transition_position"/>
+    <id name="transition_scene_layoutid_cache"/>
+    <id name="transition_transform"/>
+    <id name="triangle"/>
+    <id name="tv_actionBar_commit"/>
+    <id name="tv_actionBar_title"/>
+    <id name="tv_barcode"/>
+    <id name="tv_create_time"/>
+    <id name="tv_customer_name"/>
+    <id name="tv_empty"/>
+    <id name="tv_image_time"/>
+    <id name="tv_index"/>
+    <id name="tv_item_folderName"/>
+    <id name="tv_item_imageSize"/>
+    <id name="tv_item_videoDuration"/>
+    <id name="tv_loading"/>
+    <id name="tv_main_imageFolders"/>
+    <id name="tv_order_number"/>
+    <id name="tv_piece_count"/>
+    <id name="tv_product_name"/>
+    <id name="tv_progress"/>
+    <id name="tv_quantity"/>
+    <id name="tv_remaining_count"/>
+    <id name="tv_scanned_count"/>
+    <id name="tv_stats"/>
+    <id name="tv_supplier"/>
+    <id name="tv_time"/>
+    <id name="tv_total_count"/>
+    <id name="unchecked"/>
+    <id name="uniform"/>
+    <id name="unlabeled"/>
+    <id name="up"/>
+    <id name="useLogo"/>
+    <id name="value"/>
+    <id name="vertical_only"/>
+    <id name="view_offset_helper"/>
+    <id name="view_pager"/>
+    <id name="view_transition"/>
+    <id name="view_tree_lifecycle_owner"/>
+    <id name="view_tree_on_back_pressed_dispatcher_owner"/>
+    <id name="view_tree_saved_state_registry_owner"/>
+    <id name="view_tree_view_model_store_owner"/>
+    <id name="visible"/>
+    <id name="visible_removing_fragment_view_tag"/>
+    <id name="vp_main_preImage"/>
+    <id name="week_setting_closed_img"/>
+    <id name="week_setting_comfirm"/>
+    <id name="week_setting_delete"/>
+    <id name="week_setting_rl_dialog"/>
+    <id name="west"/>
+    <id name="withText"/>
+    <id name="withinBounds"/>
+    <id name="wrap"/>
+    <id name="wrap_content"/>
+    <id name="wrap_content_constrained"/>
+    <id name="x_left"/>
+    <id name="x_right"/>
+    <id name="zero_corner_chip"/>
+    <id name="zxing_back_button"/>
+    <id name="zxing_barcode_scanner"/>
+    <id name="zxing_barcode_surface"/>
+    <id name="zxing_camera_closed"/>
+    <id name="zxing_camera_error"/>
+    <id name="zxing_decode"/>
+    <id name="zxing_decode_failed"/>
+    <id name="zxing_decode_succeeded"/>
+    <id name="zxing_possible_result_points"/>
+    <id name="zxing_preview_failed"/>
+    <id name="zxing_prewiew_size_ready"/>
+    <id name="zxing_status_view"/>
+    <id name="zxing_viewfinder_view"/>
+    <string name="all_media">全部</string>
+    <string name="all_video">所有视频</string>
+    <string name="app_name">jiujieScamQode</string>
+    <string name="baidu_ocr_api_key">CYl4Vxoa7z5WiVr86HBRhh9h</string>
+    <string name="baidu_ocr_app_id">7150283</string>
+    <string name="baidu_ocr_secret_key">Dw26thOogO2CbyQ8Ne7YZNVC9zzkpCFE</string>
+    <string name="cancel">取消</string>
+    <string name="confirm">更新</string>
+    <string formatted="false" name="confirm_msg">确定（%d/%d）</string>
+    <string name="error">错误</string>
+    <string name="image_num">%d张</string>
+    <string name="image_picker">图片选择器</string>
+    <string name="image_select">选择</string>
+    <string name="need_permission">需要相机权限</string>
+    <string name="permission_tip">当前没有读取存储卡或摄像头权限</string>
+    <string name="scanner_image">正在扫描图片..</string>
+    <string name="select_image_max">最多选择%d张图片</string>
+    <string name="server_base_url">http://116.62.17.66:8080</string>
+    <string name="setting">设置</string>
+    <string name="single_type_choose">不能同时选择图片与视频</string>
+    <string name="tab_text_1">Tab 1</string>
+    <string name="take_photo">拍摄图片</string>
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">@color/colorPink</item>
+        <item name="colorPrimaryDark">@color/colorPink</item>
+        <item name="colorAccent">@color/colorLightGreen</item>
+    </style>
+    <style name="AppTheme.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar"/>
+    <style name="AppTheme.NoActionBar" parent="AppTheme">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+    <style name="AppTheme.PopupOverlay" parent="ThemeOverlay.AppCompat.Light"/>
+    <style name="imageFolderAnimator">
+        <item name="android:windowEnterAnimation">@android:anim/fade_in</item>
+        <item name="android:windowExitAnimation">@android:anim/fade_out</item>
+    </style>
+    <style name="zxing_CaptureTheme" parent="@android:style/Theme.Holo.NoActionBar.Fullscreen"/>
+</resources>

@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.jiujie.scamqode.app-mergeDebugResources-36:/values-port/values-port.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\ppjump\\.gradle\\caches\\9.0.0\\transforms\\94445ef104c355037324cd6247478b99\\transformed\\appcompat-1.6.1\\res\\values-port\\values-port.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "55",
+                        "endOffsets": "106"
+                    }
+                }
+            ]
+        }
+    ]
+}

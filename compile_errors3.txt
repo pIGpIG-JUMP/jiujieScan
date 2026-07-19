@@ -1,0 +1,468 @@
+﻿> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+
+> Task :app:compileDebugJavaWithJavac FAILED
+.\gradlew.bat : D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:1: 错误: 非法字符: '\ufe
+ff'
+所在位置 C:\Users\ppjump\AppData\Local\Temp\ps-script-f818b18d-8c57-43d8-a0fe-6d5cc500ba75.ps1:81 字符: 1
++ .\gradlew.bat :app:compileDebugJavaWithJavac 2>&1 | Out-File "d:\jiuj ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (D:\jiujieScan\a... 非法字符: '\ufeff':String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+?package com.jiujie.scamqode.ui.main;
+^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:1: 错误: 需要class, interface或enum
+?package com.jiujie.scamqode.ui.main;
+         ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:405: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+            try {
+            ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:391: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+        try {
+        ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:526: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+            try {
+            ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:512: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+        try {
+        ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:663: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+                try {
+                ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:661: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+            try {
+            ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:797: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+                try {
+                ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:795: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+            try {
+            ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:923: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+            try {
+            ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:909: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+        try {
+        ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:1044: 错误: 'try' 不带有 'catch', 'fina
+lly' 或资源声明
+            try {
+            ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:1030: 错误: 'try' 不带有 'catch', 'fina
+lly' 或资源声明
+        try {
+        ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:1166: 错误: 'try' 不带有 'catch', 'fina
+lly' 或资源声明
+                try {
+                ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:1164: 错误: 'try' 不带有 'catch', 'fina
+lly' 或资源声明
+            try {
+            ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentDataBase_Impl.java:1: 错误: 非法字符: '\ufeff'
+?package com.jiujie.scamqode.ui.main;
+^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentDataBase_Impl.java:1: 错误: 需要class, interface或enum
+?package com.jiujie.scamqode.ui.main;
+         ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:1: 错误: 非法字符: '\ufeff'
+?package com.jiujie.scamqode.ui.main;
+^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:1: 错误: 需要class, interface或enum
+?package com.jiujie.scamqode.ui.main;
+         ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:724: 错误: 'try' 不带有 'catch', 'finally'
+ 或资源声明
+            try {
+            ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:710: 错误: 'try' 不带有 'catch', 'finally'
+ 或资源声明
+        try {
+        ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:951: 错误: 'try' 不带有 'catch', 'finally'
+ 或资源声明
+                try {
+                ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:949: 错误: 'try' 不带有 'catch', 'finally'
+ 或资源声明
+            try {
+            ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:1143: 错误: 'try' 不带有 'catch', 'finally
+' 或资源声明
+                try {
+                ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:1141: 错误: 'try' 不带有 'catch', 'finally
+' 或资源声明
+            try {
+            ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:1378: 错误: 'try' 不带有 'catch', 'finally
+' 或资源声明
+                try {
+                ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:1376: 错误: 'try' 不带有 'catch', 'finally
+' 或资源声明
+            try {
+            ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:1613: 错误: 'try' 不带有 'catch', 'finally
+' 或资源声明
+                try {
+                ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:1611: 错误: 'try' 不带有 'catch', 'finally
+' 或资源声明
+            try {
+            ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:1853: 错误: 'try' 不带有 'catch', 'finally
+' 或资源声明
+                try {
+                ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:1851: 错误: 'try' 不带有 'catch', 'finally
+' 或资源声明
+            try {
+            ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:2088: 错误: 'try' 不带有 'catch', 'finally
+' 或资源声明
+                try {
+                ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:2086: 错误: 'try' 不带有 'catch', 'finally
+' 或资源声明
+            try {
+            ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:2340: 错误: 'try' 不带有 'catch', 'finally
+' 或资源声明
+            try {
+            ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:2326: 错误: 'try' 不带有 'catch', 'finally
+' 或资源声明
+        try {
+        ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:2500: 错误: 'try' 不带有 'catch', 'finally
+' 或资源声明
+                try {
+                ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:2498: 错误: 'try' 不带有 'catch', 'finally
+' 或资源声明
+            try {
+            ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:2652: 错误: 'try' 不带有 'catch', 'finally
+' 或资源声明
+                try {
+                ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:2649: 错误: 'try' 不带有 'catch', 'finally
+' 或资源声明
+            try {
+            ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:2884: 错误: 'try' 不带有 'catch', 'finally
+' 或资源声明
+                try {
+                ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:2881: 错误: 'try' 不带有 'catch', 'finally
+' 或资源声明
+            try {
+            ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:3120: 错误: 'try' 不带有 'catch', 'finally
+' 或资源声明
+                try {
+                ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:3118: 错误: 'try' 不带有 'catch', 'finally
+' 或资源声明
+
+[Incubating] Problems report is available at: file:///D:/jiujieScan/build/reports/problems/problems-report.html
+            try {
+            ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:3399: 错误: 'try' 不带有 'catch', 'finally
+' 或资源声明
+                try {
+                ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:3397: 错误: 'try' 不带有 'catch', 'finally
+' 或资源声明
+            try {
+            ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:3596: 错误: 'try' 不带有 'catch', 'finally
+' 或资源声明
+                try {
+                ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:3593: 错误: 'try' 不带有 'catch', 'finally
+' 或资源声明
+            try {
+            ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:3827: 错误: 'try' 不带有 'catch', 'finally
+' 或资源声明
+                try {
+                ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:3825: 错误: 'try' 不带有 'catch', 'finally
+' 或资源声明
+            try {
+            ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:4129: 错误: 'try' 不带有 'catch', 'finally
+' 或资源声明
+                try {
+                ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:4122: 错误: 'try' 不带有 'catch', 'finally
+' 或资源声明
+            try {
+            ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:4405: 错误: 'try' 不带有 'catch', 'finally
+' 或资源声明
+                try {
+                ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:4403: 错误: 'try' 不带有 'catch', 'finally
+' 或资源声明
+            try {
+            ^
+54 个错误
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugJavaWithJavac'.
+> Compilation failed; see the compiler output below.
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:1: 错误: 需要class, interface或enum
+  ?package com.jiujie.scamqode.ui.main;
+           ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentDataBase_Impl.java:1: 错误: 需要class, interface或enum
+  ?package com.jiujie.scamqode.ui.main;
+           ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:1: 错误: 需要class, interface或enum
+  ?package com.jiujie.scamqode.ui.main;
+           ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:405: 错误: 'try' 不带有 'catch', 'fin
+ally' 或资源声明
+              try {
+              ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:391: 错误: 'try' 不带有 'catch', 'fin
+ally' 或资源声明
+          try {
+          ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:526: 错误: 'try' 不带有 'catch', 'fin
+ally' 或资源声明
+              try {
+              ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:512: 错误: 'try' 不带有 'catch', 'fin
+ally' 或资源声明
+          try {
+          ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:663: 错误: 'try' 不带有 'catch', 'fin
+ally' 或资源声明
+                  try {
+                  ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:661: 错误: 'try' 不带有 'catch', 'fin
+ally' 或资源声明
+              try {
+              ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:797: 错误: 'try' 不带有 'catch', 'fin
+ally' 或资源声明
+                  try {
+                  ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:795: 错误: 'try' 不带有 'catch', 'fin
+ally' 或资源声明
+              try {
+              ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:923: 错误: 'try' 不带有 'catch', 'fin
+ally' 或资源声明
+              try {
+              ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:909: 错误: 'try' 不带有 'catch', 'fin
+ally' 或资源声明
+          try {
+          ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:1044: 错误: 'try' 不带有 'catch', 'fi
+nally' 或资源声明
+              try {
+              ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:1030: 错误: 'try' 不带有 'catch', 'fi
+nally' 或资源声明
+          try {
+          ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:1166: 错误: 'try' 不带有 'catch', 'fi
+nally' 或资源声明
+                  try {
+                  ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:1164: 错误: 'try' 不带有 'catch', 'fi
+nally' 或资源声明
+              try {
+              ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:724: 错误: 'try' 不带有 'catch', 'finall
+y' 或资源声明
+              try {
+              ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:710: 错误: 'try' 不带有 'catch', 'finall
+y' 或资源声明
+          try {
+          ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:951: 错误: 'try' 不带有 'catch', 'finall
+y' 或资源声明
+                  try {
+                  ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:949: 错误: 'try' 不带有 'catch', 'finall
+y' 或资源声明
+              try {
+              ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:1143: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+                  try {
+                  ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:1141: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+              try {
+              ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:1378: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+                  try {
+                  ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:1376: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+              try {
+              ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:1613: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+                  try {
+                  ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:1611: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+              try {
+              ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:1853: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+                  try {
+                  ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:1851: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+              try {
+              ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:2088: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+                  try {
+                  ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:2086: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+              try {
+              ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:2340: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+              try {
+              ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:2326: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+          try {
+          ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:2500: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+                  try {
+                  ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:2498: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+              try {
+              ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:2652: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+                  try {
+                  ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:2649: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+              try {
+              ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:2884: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+                  try {
+                  ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:2881: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+              try {
+              ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:3120: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+                  try {
+                  ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:3118: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+              try {
+              ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:3399: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+                  try {
+                  ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:3397: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+              try {
+              ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:3596: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+                  try {
+                  ^
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.0.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+15 actionable tasks: 1 executed, 14 up-to-date
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:3593: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+              try {
+              ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:3827: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+                  try {
+                  ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:3825: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+              try {
+              ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:4129: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+                  try {
+                  ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:4122: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+              try {
+              ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:4405: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+                  try {
+                  ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:4403: 错误: 'try' 不带有 'catch', 'final
+ly' 或资源声明
+              try {
+              ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:1: 错误: 非法字符: '\ufeff'
+  ?package com.jiujie.scamqode.ui.main;
+  ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentDataBase_Impl.java:1: 错误: 非法字符: '\ufeff'
+  ?package com.jiujie.scamqode.ui.main;
+  ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentsDao_Impl.java:1: 错误: 非法字符: '\ufeff'
+  ?package com.jiujie.scamqode.ui.main;
+  ^
+  54 个错误
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to generate a Build Scan (Powered by Develocity).
+
+BUILD FAILED in 1s

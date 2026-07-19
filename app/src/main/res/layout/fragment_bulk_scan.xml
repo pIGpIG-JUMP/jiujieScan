@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/color_bg_1" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@color/white" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:elevation="2.0dp">
+        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/color_text_0" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:text="批量扫码任务" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp">
+            <TextView android:textSize="14.0sp" android:textColor="@color/color_text_0" android:gravity="center_vertical" android:layout_width="80.0dp" android:layout_height="wrap_content" android:text="订单号:" />
+            <EditText android:textSize="14.0sp" android:id="@id/et_order_number" android:background="@android:drawable/edit_text" android:padding="8.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:hint="请输入订单号" android:singleLine="true" android:layout_weight="1.0" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp">
+            <TextView android:textSize="14.0sp" android:textColor="@color/color_text_0" android:gravity="center_vertical" android:layout_width="80.0dp" android:layout_height="wrap_content" android:text="目标数量:" />
+            <EditText android:textSize="14.0sp" android:id="@id/et_target_count" android:background="@android:drawable/edit_text" android:padding="8.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:hint="请输入目标数量" android:singleLine="true" android:layout_weight="1.0" android:inputType="number" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <Button android:textSize="14.0sp" android:textColor="@color/white" android:id="@id/btn_start_task" android:background="@color/colorAccent" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="开始扫码任务" android:layout_weight="1.0" android:layout_marginEnd="8.0dp" />
+            <Button android:textSize="14.0sp" android:textColor="@color/white" android:id="@id/btn_search_order" android:background="@color/colorBlue" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="查询订单记录" android:layout_weight="1.0" android:layout_marginStart="8.0dp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/layout_progress" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp">
+            <TextView android:textSize="14.0sp" android:textColor="@color/color_text_0" android:gravity="center" android:id="@id/tv_progress" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:text="进度: 0/1000 (0.0%)" />
+            <ProgressBar android:id="@id/progress_bar" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="1000" android:progress="0" style="?android:progressBarStyleHorizontal" />
+        </LinearLayout>
+    </LinearLayout>
+    <RecyclerView android:id="@id/recycler_view" android:background="@color/white" android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" android:elevation="2.0dp" />
+</LinearLayout>

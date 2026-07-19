@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:orientation="vertical" android:id="@id/week_setting_rl_dialog" android:background="@color/white" android:padding="@dimen/permission_dp_5" android:layout_width="350.0dp" android:layout_height="550.0dp" android:layout_centerHorizontal="true">
+        <TextView android:gravity="center" android:id="@id/commodityName_dialog_ll" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/permission_dp_5" android:text="修改商品信息" />
+        <LinearLayout android:orientation="vertical" android:background="@drawable/shape_corner_blue" android:layout_width="match_parent" android:layout_height="450.0dp" android:layout_below="@id/commodityName_dialog_ll">
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_margin="@dimen/permission_dp_5" android:layout_weight="6.0">
+                <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_margin="@dimen/permission_dp_5" android:layout_weight="2.0">
+                    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+                        <TextView android:gravity="center" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="客户：" android:layout_weight="1.0" />
+                        <EditText android:gravity="start|center" android:layout_gravity="center" android:id="@id/commodityName_dialog" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_margin="@dimen/permission_dp_5" android:layout_weight="3.0" android:layout_below="@id/tagImg" />
+                    </LinearLayout>
+                    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+                        <TextView android:gravity="center" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="品名：" android:layout_weight="1.0" />
+                        <EditText android:id="@id/commoditySpecifications_dialog" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="3.0" android:layout_toRightOf="@id/tagImg_dialog" />
+                    </LinearLayout>
+                    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+                        <TextView android:gravity="center" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="生产日期                             批次：" android:layout_weight="1.0" />
+                        <EditText android:id="@id/commoditySize_dialog" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="3.0" />
+                    </LinearLayout>
+                    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+                        <TextView android:gravity="center" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="备注：" android:layout_weight="1.0" />
+                        <EditText android:textColor="@color/white" android:id="@id/commodityLong_dialog" android:background="@drawable/shape_corner_yellow" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_marginTop="@dimen/permission_dp_3" android:layout_marginBottom="@dimen/permission_dp_3" android:layout_weight="3.0" android:textCursorDrawable="@color/finder_laser" />
+                    </LinearLayout>
+                    <LinearLayout android:orientation="horizontal" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+                        <TextView android:gravity="center" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="ID：" android:layout_weight="1.0" />
+                        <EditText android:textColor="@color/white" android:id="@id/commodityHigh_dialog" android:background="@drawable/shape_corner_yellow" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_marginTop="@dimen/permission_dp_3" android:layout_marginBottom="@dimen/permission_dp_3" android:layout_weight="3.0" android:layout_toRightOf="@id/tagImg_dialog" android:textCursorDrawable="@color/finder_laser" />
+                    </LinearLayout>
+                    <LinearLayout android:orientation="horizontal" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+                        <TextView android:gravity="center" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="重量：" android:layout_weight="1.0" />
+                        <EditText android:textColor="@color/white" android:gravity="center" android:id="@id/reserved1_dialog" android:background="@drawable/shape_corner_yellow" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_marginTop="@dimen/permission_dp_3" android:layout_marginBottom="@dimen/permission_dp_3" android:maxLines="1" android:layout_weight="3.0" android:textCursorDrawable="@color/finder_laser" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginLeft="@dimen/permission_dp_5" android:layout_marginRight="@dimen/permission_dp_5" android:layout_weight="1.0">
+                <EditText android:textColor="@color/white" android:gravity="center" android:layout_gravity="center" android:id="@id/commodityRemarks_dialog" android:background="@drawable/shape_corner_yellow" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_marginLeft="@dimen/permission_dp_5" android:layout_marginRight="@dimen/permission_dp_5" android:layout_weight="2.0" android:textCursorDrawable="@color/finder_laser" />
+                <LinearLayout android:orientation="horizontal" android:background="@drawable/shape_corner_blue" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="2.0">
+                    <TextView android:gravity="center" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="年份" android:layout_weight="1.0" />
+                    <EditText android:gravity="center" android:layout_gravity="center" android:id="@id/commodityYear_dialog" android:background="@color/colorGreen" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_margin="2.0dp" android:maxLines="2" android:layout_weight="2.0" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_margin="@dimen/permission_dp_5" android:layout_weight="1.0">
+                <EditText android:textColor="@color/white" android:gravity="center" android:layout_gravity="center" android:id="@id/remarks_dialog" android:background="@drawable/shape_corner_yellow" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_marginLeft="@dimen/permission_dp_5" android:layout_marginRight="@dimen/permission_dp_5" android:layout_weight="2.0" android:textCursorDrawable="@color/finder_laser" />
+                <LinearLayout android:orientation="horizontal" android:background="@drawable/shape_corner_blue" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="2.5">
+                    <TextView android:gravity="center" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="保质期" android:layout_weight="2.5" />
+                    <EditText android:gravity="center" android:layout_gravity="center" android:id="@id/commodityPeriod_dialog" android:background="@color/colorGreen" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:maxLines="2" android:layout_weight="2.0" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginLeft="@dimen/permission_dp_5" android:layout_marginRight="@dimen/permission_dp_5" android:layout_weight="1.5">
+                <TextView android:textColor="@color/white" android:gravity="center" android:id="@id/scan_dialog" android:background="@color/colorRightGreen" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="5.0dp" android:text="采集更新物流码" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_margin="@dimen/permission_dp_5" android:layout_weight="0.5">
+                <TextView android:gravity="center" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="上传时间：" android:layout_weight="1.5" />
+                <TextView android:gravity="center" android:layout_gravity="center" android:id="@id/reserved2_dialog" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_margin="@dimen/permission_dp_5" android:text="进行中" android:maxLines="1" android:layout_weight="4.0" />
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:textColor="@color/white" android:layout_gravity="center" android:id="@id/week_setting_closed_img" android:background="@color/colorPink" android:padding="@dimen/permission_dp_10" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/permission_dp_20" android:layout_marginTop="@dimen/permission_dp_15" android:layout_marginRight="@dimen/permission_dp_15" android:layout_marginBottom="20.0dp" android:text="@string/cancel" android:layout_alignParentBottom="true" />
+        <TextView android:textColor="@color/white" android:layout_gravity="center" android:id="@id/week_setting_delete" android:background="@color/colorPink" android:padding="@dimen/permission_dp_10" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/permission_dp_20" android:layout_marginBottom="20.0dp" android:text="删除" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+        <TextView android:textColor="@color/white" android:layout_gravity="center" android:id="@id/week_setting_comfirm" android:background="@color/colorPink" android:padding="@dimen/permission_dp_10" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/permission_dp_20" android:layout_marginBottom="20.0dp" android:text="@string/confirm" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ListView
+        android:id="@+id/showUsuallyData"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="@dimen/permission_dp_10"
+        android:layout_marginTop="@dimen/permission_dp_5"
+        android:layout_marginRight="@dimen/permission_dp_10"
+        android:layout_marginBottom="@dimen/permission_dp_10"/>
+</LinearLayout>

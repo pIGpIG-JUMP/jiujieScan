@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/colorLightBlue" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:elevation="1.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/colorAccent" android:id="@id/tv_order_number" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dp" android:text="订单号: ORDER123456" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/gray75" android:id="@id/tv_total_count" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="总记录: 150 条" />
+</LinearLayout>

@@ -1,0 +1,1419 @@
+﻿Starting a Gradle Daemon (subsequent builds will be faster)
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths
+> Task :app:generateDebugResources
+> Task :app:packageDebugResources
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:mergeDebugResources
+> Task :app:parseDebugLocalResources
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+
+> Task :app:compileDebugJavaWithJavac
+.\gradlew.bat : D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ExcelUtil.java:103: 错误: 未报告的异常错误IOException; 必须对其进行
+捕获或声明以便抛出
+所在位置 C:\Users\ppjump\AppData\Local\Temp\ps-script-20cdacbf-d6ec-4a1c-b38a-b80eda5e7b6f.ps1:81 字符: 1
++ .\gradlew.bat :app:compileDebugJavaWithJavac 2>&1 | Out-File "d:\jiuj ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (D:\jiujieScan\a...必须对其进行捕获或声明以便抛出:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+            throw th;
+            ^
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:293: 错误: 找不到符号
+                    e = e2;
+                    ^
+  符号:   变量 e
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:294: 错误: 找不到符号
+                    Log.e("SERVICEDATAHANDLER", "补传任务执行失败", e);
+                                                            ^
+  符号:   变量 e
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:332: 错误: 找不到符号
+            e = e3;
+            ^
+  符号:   变量 e
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:334: 错误: 找不到符号
+            th = th2;
+            ^
+  符号:   变量 th
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:343: 错误: 找不到符号
+            throw th;
+                  ^
+  符号:   变量 th
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:696: 错误: 找不到符号
+                                    th = th2;
+                                    ^
+  符号:   变量 th
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:701: 错误: 找不到符号
+                                th = th3;
+                                ^
+  符号:   变量 th
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:706: 错误: 找不到符号
+                                throw th;
+                                      ^
+  符号:   变量 th
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:712: 错误: 找不到符号
+                                e = e2;
+                                ^
+  符号:   变量 e
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:714: 错误: 找不到符号
+                                Log.e(str5, "更新上传状态失败", e);
+                                                        ^
+  符号:   变量 e
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:720: 错误: 找不到符号
+                                th = th4;
+                                ^
+  符号:   变量 th
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:725: 错误: 找不到符号
+                                throw th;
+                                      ^
+  符号:   变量 th
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:733: 错误: 找不到符号
+                        e = e3;
+                        ^
+  符号:   变量 e
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:735: 错误: 找不到符号
+                        Log.e(str5, "更新上传状态失败", e);
+                                                ^
+  符号:   变量 e
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:741: 错误: 找不到符号
+                        th = th5;
+                        ^
+  符号:   变量 th
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:746: 错误: 找不到符号
+                        throw th;
+                              ^
+  符号:   变量 th
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:753: 错误: 找不到符号
+                e = e4;
+                ^
+  符号:   变量 e
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:756: 错误: 找不到符号
+                Log.e(str5, "更新上传状态失败", e);
+                                        ^
+  符号:   变量 e
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:762: 错误: 找不到符号
+                th = th6;
+                ^
+  符号:   变量 th
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:767: 错误: 找不到符号
+                throw th;
+                      ^
+  符号:   变量 th
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:777: 错误: 找不到符号
+            e = e5;
+            ^
+  符号:   变量 e
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:779: 错误: 找不到符号
+            th = th7;
+            ^
+  符号:   变量 th
+  位置: 类 SERVICEDATAHANDLER
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:288: 错误: 找不到符号
+                                    BaiduOCRRecognizer.this.lambda$onResponse$0$BaiduOCRRecognizer$2(str, oCRResultCall
+back, i2);
+                                                           ^
+  符号: 方法 lambda$onResponse$0$BaiduOCRRecognizer$2(String,OCRResultCallback,int)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1459: 错误: 找不到符号
+                            e = e2;
+                            ^
+  符号:   变量 e
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1463: 错误: 找不到符号
+                        e = e3;
+                        ^
+  符号:   变量 e
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1487: 错误: 找不到符号
+                                    e = e4;
+                                    ^
+  符号:   变量 e
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1490: 错误: 找不到符号
+                                e = e5;
+                                ^
+  符号:   变量 e
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1508: 错误: 找不到符号
+                                e = e6;
+                                ^
+  符号:   变量 e
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1513: 错误: 找不到符号
+                Log.e(str2, "从商品销售单中提取客户信息失败", e);
+                                               ^
+  符号:   变量 e
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1517: 错误: 找不到符号
+            e = e7;
+            ^
+  符号:   变量 e
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1778: 错误: 找不到符号
+                        Log.e(TAG, "提取产品信息失败", e);
+                                               ^
+  符号:   变量 e
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1954: 错误: 找不到符号
+                                e = e2;
+                                ^
+  符号:   变量 e
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1957: 错误: 找不到符号
+                            Log.e(TAG, "提取产品信息失败", e);
+                                                   ^
+  符号:   变量 e
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1966: 错误: 找不到符号
+                                while (r0.hasNext()) {
+                                       ^
+  符号:   变量 r0
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1968: 错误: 找不到符号
+                                    Log.i(TAG, "最终产品: " + product.productName + str11 + product.specification + ", 件数: 
+" + product.pieceCount + ", 瓶数: " + product.bottleCount);
+                                                          ^
+  符号:   变量 product
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1968: 错误: 找不到符号
+                                    Log.i(TAG, "最终产品: " + product.productName + str11 + product.specification + ", 件数: 
+" + product.pieceCount + ", 瓶数: " + product.bottleCount);
+                                                                                        ^
+  符号:   变量 product
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1968: 错误: 找不到符号
+                                    Log.i(TAG, "最终产品: " + product.productName + str11 + product.specification + ", 件数: 
+" + product.pieceCount + ", 瓶数: " + product.bottleCount);
+                                                                                                                       
+    ^
+  符号:   变量 product
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1968: 错误: 找不到符号
+                                    Log.i(TAG, "最终产品: " + product.productName + str11 + product.specification + ", 件数: 
+" + product.pieceCount + ", 瓶数: " + product.bottleCount);
+                                                                                                                       
+                                    ^
+  符号:   变量 product
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1972: 错误: 找不到符号
+                                e = e3;
+                                ^
+  符号:   变量 e
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1973: 错误: 找不到符号
+                                Log.e(TAG, "提取产品信息失败", e);
+                                                       ^
+  符号:   变量 e
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1976: 错误: 找不到符号
+                            e = e4;
+                            ^
+  符号:   变量 e
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1978: 错误: 找不到符号
+                            Log.e(TAG, "提取产品信息失败", e);
+                                                   ^
+  符号:   变量 e
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1983: 错误: 找不到符号
+                    e = e5;
+                    ^
+  符号:   变量 e
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1988: 错误: 找不到符号
+            e = e6;
+            ^
+  符号:   变量 e
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:2055: 错误: 找不到符号
+            e = e2;
+            ^
+  符号:   变量 e
+  位置: 类 BaiduOCRRecognizer
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BulkScanAdapter.java:198: 错误: 找不到符号
+                    BulkScanAdapter.this.lambda$new$0$BulkScanAdapter$ScanRecordViewHolder(view);
+                                        ^
+  符号: 方法 lambda$new$0$BulkScanAdapter$ScanRecordViewHolder(View)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\OptimizedScanExample.java:91: 错误: 找不到符号
+                        OptimizedScanExample.this.lambda$onSuccess$0$OptimizedScanExample$2(data);
+                                                 ^
+  符号: 方法 lambda$onSuccess$0$OptimizedScanExample$2(List<BasicInfo>)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PageViewModel.java:17: 错误: 无法将类 Transformations中的方法 map应用到给
+定类型;
+        this.mText = Transformations.map(mutableLiveData, new Function<Integer, String>() { // from class: com.jiujie.s
+camqode.ui.main.PageViewModel.1
+                                    ^
+  需要: LiveData<X>,Function1<X,Y>
+  找到:    MutableLiveData<Integer>,<匿名Function<Integer,String>>
+  原因: 无法推断类型变量 X,Y
+    (参数不匹配; <匿名Function<Integer,String>>无法转换为Function1<X,Y>)
+  其中, X,Y是类型变量:
+    X扩展已在方法 <X,Y>map(LiveData<X>,Function1<X,Y>)中声明的Object
+    Y扩展已在方法 <X,Y>map(LiveData<X>,Function1<X,Y>)中声明的Object
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanAdapter.java:91: 错误: 找不到符号
+                    PendingScanAdapter.this.lambda$new$0$PendingScanAdapter$ViewHolder(view);
+                                           ^
+  符号: 方法 lambda$new$0$PendingScanAdapter$ViewHolder(View)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:763: 错误: 找不到符号
+            th = th4;
+            ^
+  符号:   变量 th
+  位置: 类 PendingScanDao_Impl
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:894: 错误: 找不到符号
+            th = th4;
+            ^
+  符号:   变量 th
+  位置: 类 PendingScanDao_Impl
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:1240: 错误: 找不到符号
+            th = th4;
+            ^
+  符号:   变量 th
+  位置: 类 PendingScanDao_Impl
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanListActivity.java:167: 错误: 找不到符号
+                        PendingScanListActivity.this.lambda$onSwiped$5$PendingScanListActivity$1(position, dialogInterf
+ace);
+                                                    ^
+  符号: 方法 lambda$onSwiped$5$PendingScanListActivity$1(int,DialogInterface)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanListActivity.java:162: 错误: 找不到符号
+                        PendingScanListActivity.this.lambda$onSwiped$4$PendingScanListActivity$1(position, dialogInterf
+ace, i);
+                                                    ^
+  符号: 方法 lambda$onSwiped$4$PendingScanListActivity$1(int,DialogInterface,int)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanListActivity.java:157: 错误: 找不到符号
+                        PendingScanListActivity.this.lambda$onSwiped$3$PendingScanListActivity$1(item, position, dialog
+Interface, i);
+                                                    ^
+  符号: 方法 lambda$onSwiped$3$PendingScanListActivity$1(PendingScanItem,int,DialogInterface,int)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanListActivity.java:177: 错误: 找不到符号
+                    PendingScanListActivity.this.lambda$onSwiped$2$PendingScanListActivity$1(item, position);
+                                                ^
+  符号: 方法 lambda$onSwiped$2$PendingScanListActivity$1(PendingScanItem,int)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanListActivity.java:188: 错误: 找不到符号
+                        PendingScanListActivity.this.lambda$onSwiped$0$PendingScanListActivity$1();
+                                                    ^
+  符号: 方法 lambda$onSwiped$0$PendingScanListActivity$1()
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanListActivity.java:195: 错误: 找不到符号
+                        PendingScanListActivity.this.lambda$onSwiped$1$PendingScanListActivity$1(position);
+                                                    ^
+  符号: 方法 lambda$onSwiped$1$PendingScanListActivity$1(int)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:1874: 错误: 找不到符号
+                    PlaceholderFragment.this.lambda$onDeleteClick$1$PlaceholderFragment$17(item);
+                                            ^
+  符号: 方法 lambda$onDeleteClick$1$PlaceholderFragment$17(PendingScanItem)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:1889: 错误: 找不到符号
+                            PlaceholderFragment.this.lambda$onDeleteClick$0$PlaceholderFragment$17(fresh);
+                                                    ^
+  符号: 方法 lambda$onDeleteClick$0$PlaceholderFragment$17(List<PendingScanItem>)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:1930: 错误: 找不到符号
+                    PlaceholderFragment.this.lambda$afterTextChanged$1$PlaceholderFragment$21(keyword);
+                                            ^
+  符号: 方法 lambda$afterTextChanged$1$PlaceholderFragment$21(String)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:1950: 错误: 找不到符号
+                            PlaceholderFragment.this.lambda$afterTextChanged$0$PlaceholderFragment$21(list);
+                                                    ^
+  符号: 方法 lambda$afterTextChanged$0$PlaceholderFragment$21(List<PendingScanItem>)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:2023: 错误: 找不到符号
+                                PlaceholderFragment.this.lambda$afterTextChanged$1$PlaceholderFragment$41(newPieceCount
+);
+                                                        ^
+  符号: 方法 lambda$afterTextChanged$1$PlaceholderFragment$41(int)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:2048: 错误: 找不到符号
+                            PlaceholderFragment.this.lambda$afterTextChanged$0$PlaceholderFragment$41(fresh);
+                                                    ^
+  符号: 方法 lambda$afterTextChanged$0$PlaceholderFragment$41(List<PendingScanItem>)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:2401: 错误: 找不到符号
+                                                PlaceholderFragment.this.lambda$run$0$PlaceholderFragment$54(fresh, sho
+uldSelect, ord, finalCleanProductName);
+                                                                        ^
+  符号: 方法 lambda$run$0$PlaceholderFragment$54(List<PendingScanItem>,boolean,String,String)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:3105: 错误: 找不到符号
+                        PlaceholderFragment.this.lambda$onSuccess$0$PlaceholderFragment$59(orderInfo);
+                                                ^
+  符号: 方法 lambda$onSuccess$0$PlaceholderFragment$59(OrderInfo)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:3121: 错误: 找不到符号
+                        PlaceholderFragment.this.lambda$onError$1$PlaceholderFragment$59(error);
+                                                ^
+  符号: 方法 lambda$onError$1$PlaceholderFragment$59(String)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:3757: 错误: 找不到符号
+                        PlaceholderFragment.this.lambda$onSwiped$5$PlaceholderFragment$60(pos, dialogInterface);
+                                                ^
+  符号: 方法 lambda$onSwiped$5$PlaceholderFragment$60(int,DialogInterface)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:3752: 错误: 找不到符号
+                        PlaceholderFragment.this.lambda$onSwiped$4$PlaceholderFragment$60(pos, dialogInterface, i);
+                                                ^
+  符号: 方法 lambda$onSwiped$4$PlaceholderFragment$60(int,DialogInterface,int)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:3747: 错误: 找不到符号
+                        PlaceholderFragment.this.lambda$onSwiped$3$PlaceholderFragment$60(info, pos, dialogInterface, i
+);
+                                                ^
+  符号: 方法 lambda$onSwiped$3$PlaceholderFragment$60(BasicInfo,int,DialogInterface,int)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:3767: 错误: 找不到符号
+                    PlaceholderFragment.this.lambda$onSwiped$2$PlaceholderFragment$60(info, pos);
+                                            ^
+  符号: 方法 lambda$onSwiped$2$PlaceholderFragment$60(BasicInfo,int)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:3780: 错误: 找不到符号
+                        PlaceholderFragment.this.lambda$onSwiped$0$PlaceholderFragment$60(pos);
+                                                ^
+  符号: 方法 lambda$onSwiped$0$PlaceholderFragment$60(int)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:3787: 错误: 找不到符号
+                        PlaceholderFragment.this.lambda$onSwiped$1$PlaceholderFragment$60(pos);
+                                                ^
+  符号: 方法 lambda$onSwiped$1$PlaceholderFragment$60(int)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:3945: 错误: 找不到符号
+                        PlaceholderFragment.this.lambda$onSwiped$5$PlaceholderFragment$61(pos, dialogInterface);
+                                                ^
+  符号: 方法 lambda$onSwiped$5$PlaceholderFragment$61(int,DialogInterface)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:3940: 错误: 找不到符号
+                        PlaceholderFragment.this.lambda$onSwiped$4$PlaceholderFragment$61(pos, dialogInterface, i);
+                                                ^
+  符号: 方法 lambda$onSwiped$4$PlaceholderFragment$61(int,DialogInterface,int)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:3935: 错误: 找不到符号
+                        PlaceholderFragment.this.lambda$onSwiped$3$PlaceholderFragment$61(item, pos, dialogInterface, i
+);
+                                                ^
+  符号: 方法 lambda$onSwiped$3$PlaceholderFragment$61(PendingScanItem,int,DialogInterface,int)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:3955: 错误: 找不到符号
+                    PlaceholderFragment.this.lambda$onSwiped$2$PlaceholderFragment$61(item, pos);
+                                            ^
+  符号: 方法 lambda$onSwiped$2$PlaceholderFragment$61(PendingScanItem,int)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:3970: 错误: 找不到符号
+                            PlaceholderFragment.this.lambda$onSwiped$0$PlaceholderFragment$61(fresh);
+                                                    ^
+  符号: 方法 lambda$onSwiped$0$PlaceholderFragment$61(List<PendingScanItem>)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:3978: 错误: 找不到符号
+                        PlaceholderFragment.this.lambda$onSwiped$1$PlaceholderFragment$61(pos);
+                                                ^
+  符号: 方法 lambda$onSwiped$1$PlaceholderFragment$61(int)
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentDataBase_Impl.java:54: 错误: <匿名com.jiujie.scamqode.ui
+.main.StudentDataBase_Impl$1>中的onCreate(SupportSQLiteDatabase)无法覆盖Delegate中的onCreate(SupportSQLiteDatabase)
+            protected void onCreate(SupportSQLiteDatabase _db) {
+                           ^
+  正在尝试分配更低的访问权限; 以前为public
+D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentDataBase_Impl.java:85: 错误: <匿名com.jiujie.scamqode.ui
+.main.StudentDataBase_Impl$1>中的onValidateSchema(SupportSQLiteDatabase)无法覆盖Delegate中的onValidateSchema(SupportSQLiteDatab
+ase)
+            protected RoomOpenHelper.ValidationResult onValidateSchema(SupportSQLiteDatabase _db) {
+                                                      ^
+  正在尝试分配更低的访问权限; 以前为public
+D:\jiujieScan\app\src\main\java\com\lcw\library\imagepicker\activity\ImagePickerActivity.java:290: 错误: ImagePickerActiv
+ity中的onMediaClick(View,int)无法实现OnItemClickListener中的onMediaClick(View,int)
+    public void onMediaClick(View view, int position) throws XmlPullParserException, IOException {
+                ^
+  被覆盖的方法未抛出IOException
+D:\jiujieScan\app\src\main\java\com\lcw\library\imagepicker\activity\ImagePickerActivity.java:313: 错误: ImagePickerActiv
+ity中的onMediaCheck(View,int)无法实现OnItemClickListener中的onMediaCheck(View,int)
+    public void onMediaCheck(View view, int position) throws XmlPullParserException, IOException {
+                ^
+  被覆盖的方法未抛出IOException
+D:\jiujieScan\app\src\main\java\com\lcw\library\imagepicker\activity\ImagePreActivity.java:102: 错误: <匿名com.lcw.library.
+imagepicker.activity.ImagePreActivity$5>中的onClick(View)无法实现OnClickListener中的onClick(View)
+            public void onClick(View v) throws XmlPullParserException, IOException {
+                        ^
+  被覆盖的方法未抛出IOException
+D:\jiujieScan\app\src\main\java\com\lcw\library\imagepicker\R.java:1642: 错误: 找不到符号
+        public static final int[] ActionBar = {com.jiujie.scamqode.R.attr.background, com.jiujie.scamqode.R.attr.backgr
+oundSplit, com.jiujie.scamqode.R.attr.backgroundStacked, com.jiujie.scamqode.R.attr.contentInsetEnd, com.jiujie.scamqod
+e.R.attr.contentInsetEndWithActions, com.jiujie.scamqode.R.attr.contentInsetLeft, com.jiujie.scamqode.R.attr.contentIns
+etRight, com.jiujie.scamqode.R.attr.contentInsetStart, com.jiujie.scamqode.R.attr.contentInsetStartWithNavigation, com.
+jiujie.scamqode.R.attr.customNavigationLayout, com.jiujie.scamqode.R.attr.displayOptions, com.jiujie.scamqode.R.attr.di
+vider, com.jiujie.scamqode.R.attr.elevation, com.jiujie.scamqode.R.attr.height, com.jiujie.scamqode.R.attr.hideOnConten
+tScroll, com.jiujie.scamqode.R.attr.homeAsUpIndicator, com.jiujie.scamqode.R.attr.homeLayout, com.jiujie.scamqode.R.att
+r.icon, com.jiujie.scamqode.R.attr.indeterminateProgressStyle, com.jiujie.scamqode.R.attr.itemPadding, com.jiujie.scamq
+ode.R.attr.logo, com.jiujie.scamqode.R.attr.navigationMode, com.jiujie.scamqode.R.attr.popupTheme, com.jiujie.scamqode.
+R.attr.progressBarPadding, com.jiujie.scamqode.R.attr.progressBarStyle, com.jiujie.scamqode.R.attr.subtitle, com.jiujie
+.scamqode.R.attr.subtitleTextStyle, com.jiujie.scamqode.R.attr.title, com.jiujie.scamqode.R.attr.titleTextStyle};
+                                                                    ^
+  符号:   变量 attr
+  位置: 类 R
+D:\jiujieScan\app\src\main\java\com\lcw\library\imagepicker\R.java:1642: 错误: 找不到符号
+        public static final int[] ActionBar = {com.jiujie.scamqode.R.attr.background, com.jiujie.scamqode.R.attr.backgr
+oundSplit, com.jiujie.scamqode.R.attr.backgroundStacked, com.jiujie.scamqode.R.attr.contentInsetEnd, com.jiujie.scamqod
+e.R.attr.contentInsetEndWithActions, com.jiujie.scamqode.R.attr.contentInsetLeft, com.jiujie.scamqode.R.attr.contentIns
+etRight, com.jiujie.scamqode.R.attr.contentInsetStart, com.jiujie.scamqode.R.attr.contentInsetStartWithNavigation, com.
+jiujie.scamqode.R.attr.customNavigationLayout, com.jiujie.scamqode.R.attr.displayOptions, com.jiujie.scamqode.R.attr.di
+vider, com.jiujie.scamqode.R.attr.elevation, com.jiujie.scamqode.R.attr.height, com.jiujie.scamqode.R.attr.hideOnConten
+tScroll, com.jiujie.scamqode.R.attr.homeAsUpIndicator, com.jiujie.scamqode.R.attr.homeLayout, com.jiujie.scamqode.R.att
+r.icon, com.jiujie.scamqode.R.attr.indeterminateProgressStyle, com.jiujie.scamqode.R.attr.itemPadding, com.jiujie.scamq
+ode.R.attr.logo, com.jiujie.scamqode.R.attr.navigationMode, com.jiujie.scamqode.R.attr.popupTheme, com.jiujie.scamqode.
+R.attr.progressBarPadding, com.jiujie.scamqode.R.attr.progressBarStyle, com.jiujie.scamqode.R.attr.subtitle, com.jiujie
+.scamqode.R.attr.subtitleTextStyle, com.jiujie.scamqode.R.attr.title, com.jiujie.scamqode.R.attr.titleTextStyle};
+                                                                                                           ^
+  符号:   变量 attr
+  位置: 类 R
+D:\jiujieScan\app\src\main\java\com\lcw\library\imagepicker\R.java:1642: 错误: 找不到符号
+        public static final int[] ActionBar = {com.jiujie.scamqode.R.attr.background, com.jiujie.scamqode.R.attr.backgr
+oundSplit, com.jiujie.scamqode.R.attr.backgroundStacked, com.jiujie.scamqode.R.attr.contentInsetEnd, com.jiujie.scamqod
+e.R.attr.contentInsetEndWithActions, com.jiujie.scamqode.R.attr.contentInsetLeft, com.jiujie.scamqode.R.attr.contentIns
+etRight, com.jiujie.scamqode.R.attr.contentInsetStart, com.jiujie.scamqode.R.attr.contentInsetStartWithNavigation, com.
+jiujie.scamqode.R.attr.customNavigationLayout, com.jiujie.scamqode.R.attr.displayOptions, com.jiujie.scamqode.R.attr.di
+vider, com.jiujie.scamqode.R.attr.elevation, com.jiujie.scamqode.R.attr.height, com.jiujie.scamqode.R.attr.hideOnConten
+tScroll, com.jiujie.scamqode.R.attr.homeAsUpIndicator, com.jiujie.scamqode.R.attr.homeLayout, com.jiujie.scamqode.R.att
+r.icon, com.jiujie.scamqode.R.attr.indeterminateProgressStyle, com.jiujie.scamqode.R.attr.itemPadding, com.jiujie.scamq
+ode.R.attr.logo, com.jiujie.scamqode.R.attr.navigationMode, com.jiujie.scamqode.R.attr.popupTheme, com.jiujie.scamqode.
+R.attr.progressBarPadding, com.jiujie.scamqode.R.attr.progressBarStyle, com.jiujie.scamqode.R.attr.subtitle, com.jiujie
+.scamqode.R.attr.subtitleTextStyle, com.jiujie.scamqode.R.attr.title, com.jiujie.scamqode.R.attr.titleTextStyle};
+                                                                                                                       
+                                ^
+  符号:   变量 attr
+  位置: 类 R
+D:\jiujieScan\app\src\main\java\com\lcw\library\imagepicker\R.java:1642: 错误: 找不到符号
+        public static final int[] ActionBar = {com.jiujie.scamqode.R.attr.background, com.jiujie.scamqode.R.attr.backgr
+oundSplit, com.jiujie.scamqode.R.attr.backgroundStacked, com.jiujie.scamqode.R.attr.contentInsetEnd, com.jiujie.scamqod
+e.R.attr.contentInsetEndWithActions, com.jiujie.scamqode.R.attr.contentInsetLeft, com.jiujie.scamqode.R.attr.contentIns
+etRight, com.jiujie.scamqode.R.attr.contentInsetStart, com.jiujie.scamqode.R.attr.contentInsetStartWithNavigation, com.
+jiujie.scamqode.R.attr.customNavigationLayout, com.jiujie.scamqode.R.attr.displayOptions, com.jiujie.scamqode.R.attr.di
+vider, com.jiujie.scamqode.R.attr.elevation, com.jiujie.scamqode.R.attr.height, com.jiujie.scamqode.R.attr.hideOnConten
+tScroll, com.jiujie.scamqode.R.attr.homeAsUpIndicator, com.jiujie.scamqode.R.attr.homeLayout, com.jiujie.scamqode.R.att
+r.icon, com.jiujie.scamqode.R.attr.indeterminateProgressStyle, com.jiujie.scamqode.R.attr.itemPadding, com.jiujie.scamq
+ode.R.attr.logo, com.jiujie.scamqode.R.attr.navigationMode, com.jiujie.scamqode.R.attr.popupTheme, com.jiujie.scamqode.
+R.attr.progressBarPadding, com.jiujie.scamqode.R.attr.progressBarStyle, com.jiujie.scamqode.R.attr.subtitle, com.jiujie
+.scamqode.R.attr.subtitleTextStyle, com.jiujie.scamqode.R.attr.title, com.jiujie.scamqode.R.attr.titleTextStyle};
+                                                                                                                       
+                                                                              ^
+  符号:   变量 attr
+  位置: 类 R
+D:\jiujieScan\app\src\main\java\com\lcw\library\imagepicker\R.java:1642: 错误: 找不到符号
+        public static final int[] ActionBar = {com.jiujie.scamqode.R.attr.background, com.jiujie.scamqode.R.attr.backgr
+oundSplit, com.jiujie.scamqode.R.attr.backgroundStacked, com.jiujie.scamqode.R.attr.contentInsetEnd, com.jiujie.scamqod
+e.R.attr.contentInsetEndWithActions, com.jiujie.scamqode.R.attr.contentInsetLeft, com.jiujie.scamqode.R.attr.contentIns
+etRight, com.jiujie.scamqode.R.attr.contentInsetStart, com.jiujie.scamqode.R.attr.contentInsetStartWithNavigation, com.
+jiujie.scamqode.R.attr.customNavigationLayout, com.jiujie.scamqode.R.attr.displayOptions, com.jiujie.scamqode.R.attr.di
+vider, com.jiujie.scamqode.R.attr.elevation, com.jiujie.scamqode.R.attr.height, com.jiujie.scamqode.R.attr.hideOnConten
+tScroll, com.jiujie.scamqode.R.attr.homeAsUpIndicator, com.jiujie.scamqode.R.attr.homeLayout, com.jiujie.scamqode.R.att
+r.icon, com.jiujie.scamqode.R.attr.indeterminateProgressStyle, com.jiujie.scamqode.R.attr.itemPadding, com.jiujie.scamq
+ode.R.attr.logo, com.jiujie.scamqode.R.attr.navigationMode, com.jiujie.scamqode.R.attr.popupTheme, com.jiujie.scamqode.
+R.attr.progressBarPadding, com.jiujie.scamqode.R.attr.progressBarStyle, com.jiujie.scamqode.R.attr.subtitle, com.jiujie
+.scamqode.R.attr.subtitleTextStyle, com.jiujie.scamqode.R.attr.title, com.jiujie.scamqode.R.attr.titleTextStyle};
+                                                                                                                       
+                                                                                                                       
+   ^
+  符号:   变量 attr
+  位置: 类 R
+D:\jiujieScan\app\src\main\java\com\lcw\library\imagepicker\R.java:1642: 错误: 找不到符号
+        public static final int[] ActionBar = {com.jiujie.scamqode.R.attr.background, com.jiujie.scamqode.R.attr.backgr
+oundSplit, com.jiujie.scamqode.R.attr.backgroundStacked, com.jiujie.scamqode.R.attr.contentInsetEnd, com.jiujie.scamqod
+e.R.attr.contentInsetEndWithActions, com.jiujie.scamqode.R.attr.contentInsetLeft, com.jiujie.scamqode.R.attr.contentIns
+etRight, com.jiujie.scamqode.R.attr.contentInsetStart, com.jiujie.scamqode.R.attr.contentInsetStartWithNavigation, com.
+jiujie.scamqode.R.attr.customNavigationLayout, com.jiujie.scamqode.R.attr.displayOptions, com.jiujie.scamqode.R.attr.di
+vider, com.jiujie.scamqode.R.attr.elevation, com.jiujie.scamqode.R.attr.height, com.jiujie.scamqode.R.attr.hideOnConten
+tScroll, com.jiujie.scamqode.R.attr.homeAsUpIndicator, com.jiujie.scamqode.R.attr.homeLayout, com.jiujie.scamqode.R.att
+r.icon, com.jiujie.scamqode.R.attr.indeterminateProgressStyle, com.jiujie.scamqode.R.attr.itemPadding, com.jiujie.scamq
+ode.R.attr.logo, com.jiujie.scamqode.R.attr.navigationMode, com.jiujie.scamqode.R.attr.popupTheme, com.jiujie.scamqode.
+R.attr.progressBarPadding, com.jiujie.scamqode.R.attr.progressBarStyle, com.jiujie.scamqode.R.attr.subtitle, com.jiujie
+.scamqode.R.attr.subtitleTextStyle, com.jiujie.scamqode.R.attr.title, com.jiujie.scamqode.R.attr.titleTextStyle};
+                                                                                                                       
+                                                                                                                       
+                                                          ^
+  符号:   变量 attr
+  位置: 类 R
+D:\jiujieScan\app\src\main\java\com\lcw\library\imagepicker\R.java:1642: 错误: 找不到符号
+        public static final int[] ActionBar = {com.jiujie.scamqode.R.attr.background, com.jiujie.scamqode.R.attr.backgr
+oundSplit, com.jiujie.scamqode.R.attr.backgroundStacked, com.jiujie.scamqode.R.attr.contentInsetEnd, com.jiujie.scamqod
+e.R.attr.contentInsetEndWithActions, com.jiujie.scamqode.R.attr.contentInsetLeft, com.jiujie.scamqode.R.attr.contentIns
+etRight, com.jiujie.scamqode.R.attr.contentInsetStart, com.jiujie.scamqode.R.attr.contentInsetStartWithNavigation, com.
+jiujie.scamqode.R.attr.customNavigationLayout, com.jiujie.scamqode.R.attr.displayOptions, com.jiujie.scamqode.R.attr.di
+vider, com.jiujie.scamqode.R.attr.elevation, com.jiujie.scamqode.R.attr.height, com.jiujie.scamqode.R.attr.hideOnConten
+tScroll, com.jiujie.scamqode.R.attr.homeAsUpIndicator, com.jiujie.scamqode.R.attr.homeLayout, com.jiujie.scamqode.R.att
+r.icon, com.jiujie.scamqode.R.attr.indeterminateProgressStyle, com.jiujie.scamqode.R.attr.itemPadding, com.jiujie.scamq
+ode.R.attr.logo, com.jiujie.scamqode.R.attr.navigationMode, com.jiujie.scamqode.R.attr.popupTheme, com.jiujie.scamqode.
+R.attr.progressBarPadding, com.jiujie.scamqode.R.attr.progressBarStyle, com.jiujie.scamqode.R.attr.subtitle, com.jiujie
+.scamqode.R.attr.subtitleTextStyle, com.jiujie.scamqode.R.attr.title, com.jiujie.scamqode.R.attr.titleTextStyle};
+                                                                                                                       
+                                                                                                                       
+                                                                                                       ^
+  符号:   变量 attr
+  位置: 类 R
+D:\jiujieScan\app\src\main\java\com\lcw\library\imagepicker\R.java:1642: 错误: 找不到符号
+        public static final int[] ActionBar = {com.jiujie.scamqode.R.attr.background, com.jiujie.scamqode.R.attr.backgr
+oundSplit, com.jiujie.scamqode.R.attr.backgroundStacked, com.jiujie.scamqode.R.attr.contentInsetEnd, com.jiujie.scamqod
+e.R.attr.contentInsetEndWithActions, com.jiujie.scamqode.R.attr.contentInsetLeft, com.jiujie.scamqode.R.attr.contentIns
+etRight, com.jiujie.scamqode.R.attr.contentInsetStart, com.jiujie.scamqode.R.attr.contentInsetStartWithNavigation, com.
+jiujie.scamqode.R.attr.customNavigationLayout, com.jiujie.scamqode.R.attr.displayOptions, com.jiujie.scamqode.R.attr.di
+vider, com.jiujie.scamqode.R.attr.elevation, com.jiujie.scamqode.R.attr.height, com.jiujie.scamqode.R.attr.hideOnConten
+tScroll, com.jiujie.scamqode.R.attr.homeAsUpIndicator, com.jiujie.scamqode.R.attr.homeLayout, com.jiujie.scamqode.R.att
+r.icon, com.jiujie.scamqode.R.attr.indeterminateProgressStyle, com.jiujie.scamqode.R.attr.itemPadding, com.jiujie.scamq
+ode.R.attr.logo, com.jiujie.scamqode.R.attr.navigationMode, com.jiujie.scamqode.R.attr.popupTheme, com.jiujie.scamqode.
+R.attr.progressBarPadding, com.jiujie.scamqode.R.attr.progressBarStyle, com.jiujie.scamqode.R.attr.subtitle, com.jiujie
+.scamqode.R.attr.subtitleTextStyle, com.jiujie.scamqode.R.attr.title, com.jiujie.scamqode.R.attr.titleTextStyle};
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                              ^
+  符号:   变量 attr
+  位置: 类 R
+D:\jiujieScan\app\src\main\java\com\lcw\library\imagepicker\R.java:1642: 错误: 找不到符号
+        public static final int[] ActionBar = {com.jiujie.scamqode.R.attr.background, com.jiujie.scamqode.R.attr.backgr
+oundSplit, com.jiujie.scamqode.R.attr.backgroundStacked, com.jiujie.scamqode.R.attr.contentInsetEnd, com.jiujie.scamqod
+e.R.attr.contentInsetEndWithActions, com.jiujie.scamqode.R.attr.contentInsetLeft, com.jiujie.scamqode.R.attr.contentIns
+etRight, com.jiujie.scamqode.R.attr.contentInsetStart, com.jiujie.scamqode.R.attr.contentInsetStartWithNavigation, com.
+jiujie.scamqode.R.attr.customNavigationLayout, com.jiujie.scamqode.R.attr.displayOptions, com.jiujie.scamqode.R.attr.di
+vider, com.jiujie.scamqode.R.attr.elevation, com.jiujie.scamqode.R.attr.height, com.jiujie.scamqode.R.attr.hideOnConten
+tScroll, com.jiujie.scamqode.R.attr.homeAsUpIndicator, com.jiujie.scamqode.R.attr.homeLayout, com.jiujie.scamqode.R.att
+r.icon, com.jiujie.scamqode.R.attr.indeterminateProgressStyle, com.jiujie.scamqode.R.attr.itemPadding, com.jiujie.scamq
+ode.R.attr.logo, com.jiujie.scamqode.R.attr.navigationMode, com.jiujie.scamqode.R.attr.popupTheme, com.jiujie.scamqode.
+R.attr.progressBarPadding, com.jiujie.scamqode.R.attr.progressBarStyle, com.jiujie.scamqode.R.attr.subtitle, com.jiujie
+.scamqode.R.attr.subtitleTextStyle, com.jiujie.scamqode.R.attr.title, com.jiujie.scamqode.R.attr.titleTextStyle};
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                                                                            ^
+  符号:   变量 attr
+  位置: 类 R
+D:\jiujieScan\app\src\main\java\com\lcw\library\imagepicker\R.java:1642: 错误: 找不到符号
+        public static final int[] ActionBar = {com.jiujie.scamqode.R.attr.background, com.jiujie.scamqode.R.attr.backgr
+oundSplit, com.jiujie.scamqode.R.attr.backgroundStacked, com.jiujie.scamqode.R.attr.contentInsetEnd, com.jiujie.scamqod
+e.R.attr.contentInsetEndWithActions, com.jiujie.scamqode.R.attr.contentInsetLeft, com.jiujie.scamqode.R.attr.contentIns
+etRight, com.jiujie.scamqode.R.attr.contentInsetStart, com.jiujie.scamqode.R.attr.contentInsetStartWithNavigation, com.
+jiujie.scamqode.R.attr.customNavigationLayout, com.jiujie.scamqode.R.attr.displayOptions, com.jiujie.scamqode.R.attr.di
+vider, com.jiujie.scamqode.R.attr.elevation, com.jiujie.scamqode.R.attr.height, com.jiujie.scamqode.R.attr.hideOnConten
+tScroll, com.jiujie.scamqode.R.attr.homeAsUpIndicator, com.jiujie.scamqode.R.attr.homeLayout, com.jiujie.scamqode.R.att
+r.icon, com.jiujie.scamqode.R.attr.indeterminateProgressStyle, com.jiujie.scamqode.R.attr.itemPadding, com.jiujie.scamq
+ode.R.attr.logo, com.jiujie.scamqode.R.attr.navigationMode, com.jiujie.scamqode.R.attr.popupTheme, com.jiujie.scamqode.
+R.attr.progressBarPadding, com.jiujie.scamqode.R.attr.progressBarStyle, com.jiujie.scamqode.R.attr.subtitle, com.jiujie
+.scamqode.R.attr.subtitleTextStyle, com.jiujie.scamqode.R.attr.title, com.jiujie.scamqode.R.attr.titleTextStyle};
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                 ^
+  符号:   变量 attr
+  位置: 类 R
+D:\jiujieScan\app\src\main\java\com\lcw\library\imagepicker\R.java:1642: 错误: 找不到符号
+        public static final int[] ActionBar = {com.jiujie.scamqode.R.attr.background, com.jiujie.scamqode.R.attr.backgr
+oundSplit, com.jiujie.scamqode.R.attr.backgroundStacked, com.jiujie.scamqode.R.attr.contentInsetEnd, com.jiujie.scamqod
+e.R.attr.contentInsetEndWithActions, com.jiujie.scamqode.R.attr.contentInsetLeft, com.jiujie.scamqode.R.attr.contentIns
+etRight, com.jiujie.scamqode.R.attr.contentInsetStart, com.jiujie.scamqode.R.attr.contentInsetStartWithNavigation, com.
+jiujie.scamqode.R.attr.customNavigationLayout, com.jiujie.scamqode.R.attr.displayOptions, com.jiujie.scamqode.R.attr.di
+vider, com.jiujie.scamqode.R.attr.elevation, com.jiujie.scamqode.R.attr.height, com.jiujie.scamqode.R.attr.hideOnConten
+tScroll, com.jiujie.scamqode.R.attr.homeAsUpIndicator, com.jiujie.scamqode.R.attr.homeLayout, com.jiujie.scamqode.R.att
+r.icon, com.jiujie.scamqode.R.attr.indeterminateProgressStyle, com.jiujie.scamqode.R.attr.itemPadding, com.jiujie.scamq
+ode.R.attr.logo, com.jiujie.scamqode.R.attr.navigationMode, com.jiujie.scamqode.R.attr.popupTheme, com.jiujie.scamqode.
+R.attr.progressBarPadding, com.jiujie.scamqode.R.attr.progressBarStyle, com.jiujie.scamqode.R.attr.subtitle, com.jiujie
+.scamqode.R.attr.subtitleTextStyle, com.jiujie.scamqode.R.attr.title, com.jiujie.scamqode.R.attr.titleTextStyle};
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                                                                    ^
+  符号:   变量 attr
+  位置: 类 R
+D:\jiujieScan\app\src\main\java\com\lcw\library\imagepicker\R.java:1642: 错误: 找不到符号
+        public static final int[] ActionBar = {com.jiujie.scamqode.R.attr.background, com.jiujie.scamqode.R.attr.backgr
+oundSplit, com.jiujie.scamqode.R.attr.backgroundStacked, com.jiujie.scamqode.R.attr.contentInsetEnd, com.jiujie.scamqod
+e.R.attr.contentInsetEndWithActions, com.jiujie.scamqode.R.attr.contentInsetLeft, com.jiujie.scamqode.R.attr.contentIns
+etRight, com.jiujie.scamqode.R.attr.contentInsetStart, com.jiujie.scamqode.R.attr.contentInsetStartWithNavigation, com.
+jiujie.scamqode.R.attr.customNavigationLayout, com.jiujie.scamqode.R.attr.displayOptions, com.jiujie.scamqode.R.attr.di
+vider, com.jiujie.scamqode.R.attr.elevation, com.jiujie.scamqode.R.attr.height, com.jiujie.scamqode.R.attr.hideOnConten
+tScroll, com.jiujie.scamqode.R.attr.homeAsUpIndicator, com.jiujie.scamqode.R.attr.homeLayout, com.jiujie.scamqode.R.att
+r.icon, com.jiujie.scamqode.R.attr.indeterminateProgressStyle, com.jiujie.scamqode.R.attr.itemPadding, com.jiujie.scamq
+ode.R.attr.logo, com.jiujie.scamqode.R.attr.navigationMode, com.jiujie.scamqode.R.attr.popupTheme, com.jiujie.scamqode.
+R.attr.progressBarPadding, com.jiujie.scamqode.R.attr.progressBarStyle, com.jiujie.scamqode.R.attr.subtitle, com.jiujie
+.scamqode.R.attr.subtitleTextStyle, com.jiujie.scamqode.R.attr.title, com.jiujie.scamqode.R.attr.titleTextStyle};
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                                                                                                               ^
+  符号:   变量 attr
+  位置: 类 R
+D:\jiujieScan\app\src\main\java\com\lcw\library\imagepicker\R.java:1642: 错误: 找不到符号
+        public static final int[] ActionBar = {com.jiujie.scamqode.R.attr.background, com.jiujie.scamqode.R.attr.backgr
+oundSplit, com.jiujie.scamqode.R.attr.backgroundStacked, com.jiujie.scamqode.R.attr.contentInsetEnd, com.jiujie.scamqod
+e.R.attr.contentInsetEndWithActions, com.jiujie.scamqode.R.attr.contentInsetLeft, com.jiujie.scamqode.R.attr.contentIns
+etRight, com.jiujie.scamqode.R.attr.contentInsetStart, com.jiujie.scamqode.R.attr.contentInsetStartWithNavigation, com.
+jiujie.scamqode.R.attr.customNavigationLayout, com.jiujie.scamqode.R.attr.displayOptions, com.jiujie.scamqode.R.attr.di
+vider, com.jiujie.scamqode.R.attr.elevation, com.jiujie.scamqode.R.attr.height, com.jiujie.scamqode.R.attr.hideOnConten
+tScroll, com.jiujie.scamqode.R.attr.homeAsUpIndicator, com.jiujie.scamqode.R.attr.homeLayout, com.jiujie.scamqode.R.att
+r.icon, com.jiujie.scamqode.R.attr.indeterminateProgressStyle, com.jiujie.scamqode.R.attr.itemPadding, com.jiujie.scamq
+ode.R.attr.logo, com.jiujie.scamqode.R.attr.navigationMode, com.jiujie.scamqode.R.attr.popupTheme, com.jiujie.scamqode.
+R.attr.progressBarPadding, com.jiujie.scamqode.R.attr.progressBarStyle, com.jiujie.scamqode.R.attr.subtitle, com.jiujie
+.scamqode.R.attr.subtitleTextStyle, com.jiujie.scamqode.R.attr.title, com.jiujie.scamqode.R.attr.titleTextStyle};
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                            ^
+  符号:   变量 attr
+  位置: 类 R
+D:\jiujieScan\app\src\main\java\com\lcw\library\imagepicker\R.java:1642: 错误: 找不到符号
+        public static final int[] ActionBar = {com.jiujie.scamqode.R.attr.background, com.jiujie.scamqode.R.attr.backgr
+oundSplit, com.jiujie.scamqode.R.attr.backgroundStacked, com.jiujie.scamqode.R.attr.contentInsetEnd, com.jiujie.scamqod
+e.R.attr.contentInsetEndWithActions, com.jiujie.scamqode.R.attr.contentInsetLeft, com.jiujie.scamqode.R.attr.contentIns
+etRight, com.jiujie.scamqode.R.attr.contentInsetStart, com.jiujie.scamqode.R.attr.contentInsetStartWithNavigation, com.
+jiujie.scamqode.R.attr.customNavigationLayout, com.jiujie.scamqode.R.attr.displayOptions, com.jiujie.scamqode.R.attr.di
+vider, com.jiujie.scamqode.R.attr.elevation, com.jiujie.scamqode.R.attr.height, com.jiujie.scamqode.R.attr.hideOnConten
+tScroll, com.jiujie.scamqode.R.attr.homeAsUpIndicator, com.jiujie.scamqode.R.attr.homeLayout, com.jiujie.scamqode.R.att
+r.icon, com.jiujie.scamqode.R.attr.indeterminateProgressStyle, com.jiujie.scamqode.R.attr.itemPadding, com.jiujie.scamq
+ode.R.attr.logo, com.jiujie.scamqode.R.attr.navigationMode, com.jiujie.scamqode.R.attr.popupTheme, com.jiujie.scamqode.
+R.attr.progressBarPadding, com.jiujie.scamqode.R.attr.progressBarStyle, com.jiujie.scamqode.R.attr.subtitle, com.jiujie
+.scamqode.R.attr.subtitleTextStyle, com.jiujie.scamqode.R.attr.title, com.jiujie.scamqode.R.attr.titleTextStyle};
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                                                                  ^
+  符号:   变量 attr
+  位置: 类 R
+D:\jiujieScan\app\src\main\java\com\lcw\library\imagepicker\R.java:1642: 错误: 找不到符号
+        public static final int[] ActionBar = {com.jiujie.scamqode.R.attr.background, com.jiujie.scamqode.R.attr.backgr
+oundSplit, com.jiujie.scamqode.R.attr.backgroundStacked, com.jiujie.scamqode.R.attr.contentInsetEnd, com.jiujie.scamqod
+e.R.attr.contentInsetEndWithActions, com.jiujie.scamqode.R.attr.contentInsetLeft, com.jiujie.scamqode.R.attr.contentIns
+etRight, com.jiujie.scamqode.R.attr.contentInsetStart, com.jiujie.scamqode.R.attr.contentInsetStartWithNavigation, com.
+jiujie.scamqode.R.attr.customNavigationLayout, com.jiujie.scamqode.R.attr.displayOptions, com.jiujie.scamqode.R.attr.di
+vider, com.jiujie.scamqode.R.attr.elevation, com.jiujie.scamqode.R.attr.height, com.jiujie.scamqode.R.attr.hideOnConten
+tScroll, com.jiujie.scamqode.R.attr.homeAsUpIndicator, com.jiujie.scamqode.R.attr.homeLayout, com.jiujie.scamqode.R.att
+r.icon, com.jiujie.scamqode.R.attr.indeterminateProgressStyle, com.jiujie.scamqode.R.attr.itemPadding, com.jiujie.scamq
+ode.R.attr.logo, com.jiujie.scamqode.R.attr.navigationMode, com.jiujie.scamqode.R.attr.popupTheme, com.jiujie.scamqode.
+R.attr.progressBarPadding, com.jiujie.scamqode.R.attr.progressBarStyle, com.jiujie.scamqode.R.attr.subtitle, com.jiujie
+.scamqode.R.attr.subtitleTextStyle, com.jiujie.scamqode.R.attr.title, com.jiujie.scamqode.R.attr.titleTextStyle};
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                                                                                                     ^
+  符号:   变量 attr
+  位置: 类 R
+注: 某些输入文件使用或覆盖了已过时的 API。
+注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+注: 某些输入文件使用了未经检查或不安全的操作。
+注: 有关详细信息, 请使用 -Xlint:unchecked 重新编译。
+100 个错误
+
+> Task :app:compileDebugJavaWithJavac FAILED
+
+[Incubating] Problems report is available at: file:///D:/jiujieScan/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugJavaWithJavac'.
+> Compilation failed; see the compiler output below.
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PageViewModel.java:17: 错误: 无法将类 Transformations中的方法 map应用
+到给定类型;
+          this.mText = Transformations.map(mutableLiveData, new Function<Integer, String>() { // from class: com.jiujie
+.scamqode.ui.main.PageViewModel.1
+                                      ^
+    需要: LiveData<X>,Function1<X,Y>
+    找到:    MutableLiveData<Integer>,<匿名Function<Integer,String>>
+    原因: 无法推断类型变量 X,Y
+      (参数不匹配; <匿名Function<Integer,String>>无法转换为Function1<X,Y>)
+    其中, X,Y是类型变量:
+      X扩展已在方法 <X,Y>map(LiveData<X>,Function1<X,Y>)中声明的Object
+      Y扩展已在方法 <X,Y>map(LiveData<X>,Function1<X,Y>)中声明的Object
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ExcelUtil.java:103: 错误: 未报告的异常错误IOException; 必须对其进行捕获或声明以便抛出
+              throw th;
+              ^
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:288: 错误: 找不到符号
+                                      BaiduOCRRecognizer.this.lambda$onResponse$0$BaiduOCRRecognizer$2(str, oCRResultCa
+llback, i2);
+                                                             ^
+    符号: 方法 lambda$onResponse$0$BaiduOCRRecognizer$2(String,OCRResultCallback,int)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BulkScanAdapter.java:198: 错误: 找不到符号
+                      BulkScanAdapter.this.lambda$new$0$BulkScanAdapter$ScanRecordViewHolder(view);
+                                          ^
+    符号: 方法 lambda$new$0$BulkScanAdapter$ScanRecordViewHolder(View)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\OptimizedScanExample.java:91: 错误: 找不到符号
+                          OptimizedScanExample.this.lambda$onSuccess$0$OptimizedScanExample$2(data);
+                                                   ^
+    符号: 方法 lambda$onSuccess$0$OptimizedScanExample$2(List<BasicInfo>)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanAdapter.java:91: 错误: 找不到符号
+                      PendingScanAdapter.this.lambda$new$0$PendingScanAdapter$ViewHolder(view);
+                                             ^
+    符号: 方法 lambda$new$0$PendingScanAdapter$ViewHolder(View)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanListActivity.java:167: 错误: 找不到符号
+                          PendingScanListActivity.this.lambda$onSwiped$5$PendingScanListActivity$1(position, dialogInte
+rface);
+                                                      ^
+    符号: 方法 lambda$onSwiped$5$PendingScanListActivity$1(int,DialogInterface)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanListActivity.java:162: 错误: 找不到符号
+                          PendingScanListActivity.this.lambda$onSwiped$4$PendingScanListActivity$1(position, dialogInte
+rface, i);
+                                                      ^
+    符号: 方法 lambda$onSwiped$4$PendingScanListActivity$1(int,DialogInterface,int)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanListActivity.java:157: 错误: 找不到符号
+                          PendingScanListActivity.this.lambda$onSwiped$3$PendingScanListActivity$1(item, position, dial
+ogInterface, i);
+                                                      ^
+    符号: 方法 lambda$onSwiped$3$PendingScanListActivity$1(PendingScanItem,int,DialogInterface,int)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanListActivity.java:177: 错误: 找不到符号
+                      PendingScanListActivity.this.lambda$onSwiped$2$PendingScanListActivity$1(item, position);
+                                                  ^
+    符号: 方法 lambda$onSwiped$2$PendingScanListActivity$1(PendingScanItem,int)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanListActivity.java:188: 错误: 找不到符号
+                          PendingScanListActivity.this.lambda$onSwiped$0$PendingScanListActivity$1();
+                                                      ^
+    符号: 方法 lambda$onSwiped$0$PendingScanListActivity$1()
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanListActivity.java:195: 错误: 找不到符号
+                          PendingScanListActivity.this.lambda$onSwiped$1$PendingScanListActivity$1(position);
+                                                      ^
+    符号: 方法 lambda$onSwiped$1$PendingScanListActivity$1(int)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:1874: 错误: 找不到符号
+                      PlaceholderFragment.this.lambda$onDeleteClick$1$PlaceholderFragment$17(item);
+                                              ^
+    符号: 方法 lambda$onDeleteClick$1$PlaceholderFragment$17(PendingScanItem)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:1889: 错误: 找不到符号
+                              PlaceholderFragment.this.lambda$onDeleteClick$0$PlaceholderFragment$17(fresh);
+                                                      ^
+    符号: 方法 lambda$onDeleteClick$0$PlaceholderFragment$17(List<PendingScanItem>)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:1930: 错误: 找不到符号
+                      PlaceholderFragment.this.lambda$afterTextChanged$1$PlaceholderFragment$21(keyword);
+                                              ^
+    符号: 方法 lambda$afterTextChanged$1$PlaceholderFragment$21(String)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:1950: 错误: 找不到符号
+                              PlaceholderFragment.this.lambda$afterTextChanged$0$PlaceholderFragment$21(list);
+                                                      ^
+    符号: 方法 lambda$afterTextChanged$0$PlaceholderFragment$21(List<PendingScanItem>)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:2023: 错误: 找不到符号
+                                  PlaceholderFragment.this.lambda$afterTextChanged$1$PlaceholderFragment$41(newPieceCou
+nt);
+                                                          ^
+    符号: 方法 lambda$afterTextChanged$1$PlaceholderFragment$41(int)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:2048: 错误: 找不到符号
+                              PlaceholderFragment.this.lambda$afterTextChanged$0$PlaceholderFragment$41(fresh);
+                                                      ^
+    符号: 方法 lambda$afterTextChanged$0$PlaceholderFragment$41(List<PendingScanItem>)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:2401: 错误: 找不到符号
+                                                  PlaceholderFragment.this.lambda$run$0$PlaceholderFragment$54(fresh, s
+houldSelect, ord, finalCleanProductName);
+                                                                          ^
+    符号: 方法 lambda$run$0$PlaceholderFragment$54(List<PendingScanItem>,boolean,String,String)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:3105: 错误: 找不到符号
+                          PlaceholderFragment.this.lambda$onSuccess$0$PlaceholderFragment$59(orderInfo);
+                                                  ^
+    符号: 方法 lambda$onSuccess$0$PlaceholderFragment$59(OrderInfo)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:3121: 错误: 找不到符号
+                          PlaceholderFragment.this.lambda$onError$1$PlaceholderFragment$59(error);
+                                                  ^
+    符号: 方法 lambda$onError$1$PlaceholderFragment$59(String)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:3757: 错误: 找不到符号
+                          PlaceholderFragment.this.lambda$onSwiped$5$PlaceholderFragment$60(pos, dialogInterface);
+                                                  ^
+    符号: 方法 lambda$onSwiped$5$PlaceholderFragment$60(int,DialogInterface)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:3752: 错误: 找不到符号
+                          PlaceholderFragment.this.lambda$onSwiped$4$PlaceholderFragment$60(pos, dialogInterface, i);
+                                                  ^
+    符号: 方法 lambda$onSwiped$4$PlaceholderFragment$60(int,DialogInterface,int)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:3747: 错误: 找不到符号
+                          PlaceholderFragment.this.lambda$onSwiped$3$PlaceholderFragment$60(info, pos, dialogInterface,
+ i);
+                                                  ^
+    符号: 方法 lambda$onSwiped$3$PlaceholderFragment$60(BasicInfo,int,DialogInterface,int)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:3767: 错误: 找不到符号
+                      PlaceholderFragment.this.lambda$onSwiped$2$PlaceholderFragment$60(info, pos);
+                                              ^
+    符号: 方法 lambda$onSwiped$2$PlaceholderFragment$60(BasicInfo,int)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:3780: 错误: 找不到符号
+                          PlaceholderFragment.this.lambda$onSwiped$0$PlaceholderFragment$60(pos);
+                                                  ^
+    符号: 方法 lambda$onSwiped$0$PlaceholderFragment$60(int)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:3787: 错误: 找不到符号
+                          PlaceholderFragment.this.lambda$onSwiped$1$PlaceholderFragment$60(pos);
+                                                  ^
+    符号: 方法 lambda$onSwiped$1$PlaceholderFragment$60(int)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:3945: 错误: 找不到符号
+                          PlaceholderFragment.this.lambda$onSwiped$5$PlaceholderFragment$61(pos, dialogInterface);
+                                                  ^
+    符号: 方法 lambda$onSwiped$5$PlaceholderFragment$61(int,DialogInterface)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:3940: 错误: 找不到符号
+                          PlaceholderFragment.this.lambda$onSwiped$4$PlaceholderFragment$61(pos, dialogInterface, i);
+                                                  ^
+    符号: 方法 lambda$onSwiped$4$PlaceholderFragment$61(int,DialogInterface,int)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:3935: 错误: 找不到符号
+                          PlaceholderFragment.this.lambda$onSwiped$3$PlaceholderFragment$61(item, pos, dialogInterface,
+ i);
+                                                  ^
+    符号: 方法 lambda$onSwiped$3$PlaceholderFragment$61(PendingScanItem,int,DialogInterface,int)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:3955: 错误: 找不到符号
+                      PlaceholderFragment.this.lambda$onSwiped$2$PlaceholderFragment$61(item, pos);
+                                              ^
+    符号: 方法 lambda$onSwiped$2$PlaceholderFragment$61(PendingScanItem,int)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:3970: 错误: 找不到符号
+                              PlaceholderFragment.this.lambda$onSwiped$0$PlaceholderFragment$61(fresh);
+                                                      ^
+    符号: 方法 lambda$onSwiped$0$PlaceholderFragment$61(List<PendingScanItem>)
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PlaceholderFragment.java:3978: 错误: 找不到符号
+                          PlaceholderFragment.this.lambda$onSwiped$1$PlaceholderFragment$61(pos);
+                                                  ^
+    符号: 方法 lambda$onSwiped$1$PlaceholderFragment$61(int)
+  注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentDataBase_Impl.java:54: 错误: <匿名com.jiujie.scamqode.
+ui.main.StudentDataBase_Impl$1>中的onCreate(SupportSQLiteDatabase)无法覆盖Delegate中的onCreate(SupportSQLiteDatabase)
+              protected void onCreate(SupportSQLiteDatabase _db) {
+                             ^
+    正在尝试分配更低的访问权限; 以前为public
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\StudentDataBase_Impl.java:85: 错误: <匿名com.jiujie.scamqode.
+ui.main.StudentDataBase_Impl$1>中的onValidateSchema(SupportSQLiteDatabase)无法覆盖Delegate中的onValidateSchema(SupportSQLiteDat
+abase)
+              protected RoomOpenHelper.ValidationResult onValidateSchema(SupportSQLiteDatabase _db) {
+                                                        ^
+    正在尝试分配更低的访问权限; 以前为public
+  D:\jiujieScan\app\src\main\java\com\lcw\library\imagepicker\activity\ImagePickerActivity.java:290: 错误: ImagePickerAct
+ivity中的onMediaClick(View,int)无法实现OnItemClickListener中的onMediaClick(View,int)
+      public void onMediaClick(View view, int position) throws XmlPullParserException, IOException {
+                  ^
+    被覆盖的方法未抛出IOException
+  D:\jiujieScan\app\src\main\java\com\lcw\library\imagepicker\activity\ImagePickerActivity.java:313: 错误: ImagePickerAct
+ivity中的onMediaCheck(View,int)无法实现OnItemClickListener中的onMediaCheck(View,int)
+      public void onMediaCheck(View view, int position) throws XmlPullParserException, IOException {
+                  ^
+    被覆盖的方法未抛出IOException
+  D:\jiujieScan\app\src\main\java\com\lcw\library\imagepicker\activity\ImagePreActivity.java:102: 错误: <匿名com.lcw.librar
+y.imagepicker.activity.ImagePreActivity$5>中的onClick(View)无法实现OnClickListener中的onClick(View)
+              public void onClick(View v) throws XmlPullParserException, IOException {
+                          ^
+    被覆盖的方法未抛出IOException
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:293: 错误: 找不到符号
+                      e = e2;
+                      ^
+    符号:   变量 e
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:294: 错误: 找不到符号
+                      Log.e("SERVICEDATAHANDLER", "补传任务执行失败", e);
+                                                              ^
+    符号:   变量 e
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:332: 错误: 找不到符号
+              e = e3;
+              ^
+    符号:   变量 e
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:334: 错误: 找不到符号
+              th = th2;
+              ^
+    符号:   变量 th
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:343: 错误: 找不到符号
+              throw th;
+                    ^
+    符号:   变量 th
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:696: 错误: 找不到符号
+                                      th = th2;
+                                      ^
+    符号:   变量 th
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:701: 错误: 找不到符号
+                                  th = th3;
+                                  ^
+    符号:   变量 th
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:706: 错误: 找不到符号
+                                  throw th;
+                                        ^
+    符号:   变量 th
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:712: 错误: 找不到符号
+                                  e = e2;
+                                  ^
+    符号:   变量 e
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:714: 错误: 找不到符号
+                                  Log.e(str5, "更新上传状态失败", e);
+                                                          ^
+    符号:   变量 e
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:720: 错误: 找不到符号
+                                  th = th4;
+                                  ^
+    符号:   变量 th
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:725: 错误: 找不到符号
+                                  throw th;
+                                        ^
+    符号:   变量 th
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:733: 错误: 找不到符号
+                          e = e3;
+                          ^
+    符号:   变量 e
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:735: 错误: 找不到符号
+                          Log.e(str5, "更新上传状态失败", e);
+                                                  ^
+    符号:   变量 e
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:741: 错误: 找不到符号
+                          th = th5;
+                          ^
+    符号:   变量 th
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:746: 错误: 找不到符号
+                          throw th;
+                                ^
+    符号:   变量 th
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:753: 错误: 找不到符号
+                  e = e4;
+                  ^
+    符号:   变量 e
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:756: 错误: 找不到符号
+                  Log.e(str5, "更新上传状态失败", e);
+                                          ^
+    符号:   变量 e
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:762: 错误: 找不到符号
+                  th = th6;
+                  ^
+    符号:   变量 th
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:767: 错误: 找不到符号
+                  throw th;
+                        ^
+    符号:   变量 th
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:777: 错误: 找不到符号
+              e = e5;
+              ^
+    符号:   变量 e
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\SERVICEDATAHANDLER.java:779: 错误: 找不到符号
+              th = th7;
+              ^
+    符号:   变量 th
+    位置: 类 SERVICEDATAHANDLER
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1459: 错误: 找不到符号
+                              e = e2;
+                              ^
+    符号:   变量 e
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1463: 错误: 找不到符号
+                          e = e3;
+                          ^
+    符号:   变量 e
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1487: 错误: 找不到符号
+                                      e = e4;
+                                      ^
+    符号:   变量 e
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1490: 错误: 找不到符号
+                                  e = e5;
+                                  ^
+    符号:   变量 e
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1508: 错误: 找不到符号
+                                  e = e6;
+                                  ^
+    符号:   变量 e
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1513: 错误: 找不到符号
+                  Log.e(str2, "从商品销售单中提取客户信息失败", e);
+                                                 ^
+    符号:   变量 e
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1517: 错误: 找不到符号
+              e = e7;
+              ^
+    符号:   变量 e
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1778: 错误: 找不到符号
+                          Log.e(TAG, "提取产品信息失败", e);
+                                                 ^
+    符号:   变量 e
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1954: 错误: 找不到符号
+                                  e = e2;
+                                  ^
+    符号:   变量 e
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1957: 错误: 找不到符号
+                              Log.e(TAG, "提取产品信息失败", e);
+                                                     ^
+    符号:   变量 e
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1966: 错误: 找不到符号
+                                  while (r0.hasNext()) {
+                                         ^
+    符号:   变量 r0
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1968: 错误: 找不到符号
+                                      Log.i(TAG, "最终产品: " + product.productName + str11 + product.specification + ", 件数
+: " + product.pieceCount + ", 瓶数: " + product.bottleCount);
+                                                            ^
+    符号:   变量 product
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1968: 错误: 找不到符号
+                                      Log.i(TAG, "最终产品: " + product.productName + str11 + product.specification + ", 件数
+: " + product.pieceCount + ", 瓶数: " + product.bottleCount);
+                                                                                          ^
+    符号:   变量 product
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1968: 错误: 找不到符号
+                                      Log.i(TAG, "最终产品: " + product.productName + str11 + product.specification + ", 件数
+: " + product.pieceCount + ", 瓶数: " + product.bottleCount);
+                                                                                                                       
+      ^
+    符号:   变量 product
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1968: 错误: 找不到符号
+                                      Log.i(TAG, "最终产品: " + product.productName + str11 + product.specification + ", 件数
+: " + product.pieceCount + ", 瓶数: " + product.bottleCount);
+                                                                                                                       
+                                      ^
+    符号:   变量 product
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1972: 错误: 找不到符号
+                                  e = e3;
+                                  ^
+    符号:   变量 e
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1973: 错误: 找不到符号
+                                  Log.e(TAG, "提取产品信息失败", e);
+                                                         ^
+    符号:   变量 e
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1976: 错误: 找不到符号
+                              e = e4;
+                              ^
+    符号:   变量 e
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1978: 错误: 找不到符号
+                              Log.e(TAG, "提取产品信息失败", e);
+                                                     ^
+    符号:   变量 e
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1983: 错误: 找不到符号
+                      e = e5;
+                      ^
+    符号:   变量 e
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:1988: 错误: 找不到符号
+              e = e6;
+              ^
+    符号:   变量 e
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\BaiduOCRRecognizer.java:2055: 错误: 找不到符号
+              e = e2;
+              ^
+    符号:   变量 e
+    位置: 类 BaiduOCRRecognizer
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:763: 错误: 找不到符号
+              th = th4;
+              ^
+    符号:   变量 th
+    位置: 类 PendingScanDao_Impl
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:894: 错误: 找不到符号
+              th = th4;
+              ^
+    符号:   变量 th
+    位置: 类 PendingScanDao_Impl
+  D:\jiujieScan\app\src\main\java\com\jiujie\scamqode\ui\main\PendingScanDao_Impl.java:1240: 错误: 找不到符号
+              th = th4;
+              ^
+    符号:   变量 th
+    位置: 类 PendingScanDao_Impl
+  D:\jiujieScan\app\src\main\java\com\lcw\library\imagepicker\R.java:1642: 错误: 找不到符号
+          public static final int[] ActionBar = {com.jiujie.scamqode.R.attr.background, com.jiujie.scamqode.R.attr.back
+groundSplit, com.jiujie.scamqode.R.attr.backgroundStacked, com.jiujie.scamqode.R.attr.contentInsetEnd, com.jiujie.scamq
+ode.R.attr.contentInsetEndWithActions, com.jiujie.scamqode.R.attr.contentInsetLeft, com.jiujie.scamqode.R.attr.contentI
+nsetRight, com.jiujie.scamqode.R.attr.contentInsetStart, com.jiujie.scamqode.R.attr.contentInsetStartWithNavigation, co
+m.jiujie.scamqode.R.attr.customNavigationLayout, com.jiujie.scamqode.R.attr.displayOptions, com.jiujie.scamqode.R.attr.
+divider, com.jiujie.scamqode.R.attr.elevation, com.jiujie.scamqode.R.attr.height, com.jiujie.scamqode.R.attr.hideOnCont
+entScroll, com.jiujie.scamqode.R.attr.homeAsUpIndicator, com.jiujie.scamqode.R.attr.homeLayout, com.jiujie.scamqode.R.a
+ttr.icon, com.jiujie.scamqode.R.attr.indeterminateProgressStyle, com.jiujie.scamqode.R.attr.itemPadding, com.jiujie.sca
+mqode.R.attr.logo, com.jiujie.scamqode.R.attr.navigationMode, com.jiujie.scamqode.R.attr.popupTheme, com.jiujie.scamqod
+e.R.attr.progressBarPadding, com.jiujie.scamqode.R.attr.progressBarStyle, com.jiujie.scamqode.R.attr.subtitle, com.jiuj
+ie.scamqode.R.attr.subtitleTextStyle, com.jiujie.scamqode.R.attr.title, com.jiujie.scamqode.R.attr.titleTextStyle};
+                                                                      ^
+    符号:   变量 attr
+    位置: 类 R
+  D:\jiujieScan\app\src\main\java\com\lcw\library\imagepicker\R.java:1642: 错误: 找不到符号
+          public static final int[] ActionBar = {com.jiujie.scamqode.R.attr.background, com.jiujie.scamqode.R.attr.back
+groundSplit, com.jiujie.scamqode.R.attr.backgroundStacked, com.jiujie.scamqode.R.attr.contentInsetEnd, com.jiujie.scamq
+ode.R.attr.contentInsetEndWithActions, com.jiujie.scamqode.R.attr.contentInsetLeft, com.jiujie.scamqode.R.attr.contentI
+nsetRight, com.jiujie.scamqode.R.attr.contentInsetStart, com.jiujie.scamqode.R.attr.contentInsetStartWithNavigation, co
+m.jiujie.scamqode.R.attr.customNavigationLayout, com.jiujie.scamqode.R.attr.displayOptions, com.jiujie.scamqode.R.attr.
+divider, com.jiujie.scamqode.R.attr.elevation, com.jiujie.scamqode.R.attr.height, com.jiujie.scamqode.R.attr.hideOnCont
+entScroll, com.jiujie.scamqode.R.attr.homeAsUpIndicator, com.jiujie.scamqode.R.attr.homeLayout, com.jiujie.scamqode.R.a
+ttr.icon, com.jiujie.scamqode.R.attr.indeterminateProgressStyle, com.jiujie.scamqode.R.attr.itemPadding, com.jiujie.sca
+mqode.R.attr.logo, com.jiujie.scamqode.R.attr.navigationMode, com.jiujie.scamqode.R.attr.popupTheme, com.jiujie.scamqod
+e.R.attr.progressBarPadding, com.jiujie.scamqode.R.attr.progressBarStyle, com.jiujie.scamqode.R.attr.subtitle, com.jiuj
+ie.scamqode.R.attr.subtitleTextStyle, com.jiujie.scamqode.R.attr.title, com.jiujie.scamqode.R.attr.titleTextStyle};
+                                                                                                             ^
+    符号:   变量 attr
+    位置: 类 R
+  D:\jiujieScan\app\src\main\java\com\lcw\library\imagepicker\R.java:1642: 错误: 找不到符号
+          public static final int[] ActionBar = {com.jiujie.scamqode.R.attr.background, com.jiujie.scamqode.R.attr.back
+groundSplit, com.jiujie.scamqode.R.attr.backgroundStacked, com.jiujie.scamqode.R.attr.contentInsetEnd, com.jiujie.scamq
+ode.R.attr.contentInsetEndWithActions, com.jiujie.scamqode.R.attr.contentInsetLeft, com.jiujie.scamqode.R.attr.contentI
+nsetRight, com.jiujie.scamqode.R.attr.contentInsetStart, com.jiujie.scamqode.R.attr.contentInsetStartWithNavigation, co
+m.jiujie.scamqode.R.attr.customNavigationLayout, com.jiujie.scamqode.R.attr.displayOptions, com.jiujie.scamqode.R.attr.
+divider, com.jiujie.scamqode.R.attr.elevation, com.jiujie.scamqode.R.attr.height, com.jiujie.scamqode.R.attr.hideOnCont
+entScroll, com.jiujie.scamqode.R.attr.homeAsUpIndicator, com.jiujie.scamqode.R.attr.homeLayout, com.jiujie.scamqode.R.a
+ttr.icon, com.jiujie.scamqode.R.attr.indeterminateProgressStyle, com.jiujie.scamqode.R.attr.itemPadding, com.jiujie.sca
+mqode.R.attr.logo, com.jiujie.scamqode.R.attr.navigationMode, com.jiujie.scamqode.R.attr.popupTheme, com.jiujie.scamqod
+e.R.attr.progressBarPadding, com.jiujie.scamqode.R.attr.progressBarStyle, com.jiujie.scamqode.R.attr.subtitle, com.jiuj
+ie.scamqode.R.attr.subtitleTextStyle, com.jiujie.scamqode.R.attr.title, com.jiujie.scamqode.R.attr.titleTextStyle};
+                                                                                                                       
+                                  ^
+    符号:   变量 attr
+    位置: 类 R
+  D:\jiujieScan\app\src\main\java\com\lcw\library\imagepicker\R.java:1642: 错误: 找不到符号
+          public static final int[] ActionBar = {com.jiujie.scamqode.R.attr.background, com.jiujie.scamqode.R.attr.back
+groundSplit, com.jiujie.scamqode.R.attr.backgroundStacked, com.jiujie.scamqode.R.attr.contentInsetEnd, com.jiujie.scamq
+ode.R.attr.contentInsetEndWithActions, com.jiujie.scamqode.R.attr.contentInsetLeft, com.jiujie.scamqode.R.attr.contentI
+nsetRight, com.jiujie.scamqode.R.attr.contentInsetStart, com.jiujie.scamqode.R.attr.contentInsetStartWithNavigation, co
+m.jiujie.scamqode.R.attr.customNavigationLayout, com.jiujie.scamqode.R.attr.displayOptions, com.jiujie.scamqode.R.attr.
+divider, com.jiujie.scamqode.R.attr.elevation, com.jiujie.scamqode.R.attr.height, com.jiujie.scamqode.R.attr.hideOnCont
+entScroll, com.jiujie.scamqode.R.attr.homeAsUpIndicator, com.jiujie.scamqode.R.attr.homeLayout, com.jiujie.scamqode.R.a
+ttr.icon, com.jiujie.scamqode.R.attr.indeterminateProgressStyle, com.jiujie.scamqode.R.attr.itemPadding, com.jiujie.sca
+mqode.R.attr.logo, com.jiujie.scamqode.R.attr.navigationMode, com.jiujie.scamqode.R.attr.popupTheme, com.jiujie.scamqod
+e.R.attr.progressBarPadding, com.jiujie.scamqode.R.attr.progressBarStyle, com.jiujie.scamqode.R.attr.subtitle, com.jiuj
+ie.scamqode.R.attr.subtitleTextStyle, com.jiujie.scamqode.R.attr.title, com.jiujie.scamqode.R.attr.titleTextStyle};
+                                                                                                                       
+                                                                                ^
+    符号:   变量 attr
+    位置: 类 R
+  D:\jiujieScan\app\src\main\java\com\lcw\library\imagepicker\R.java:1642: 错误: 找不到符号
+          public static final int[] ActionBar = {com.jiujie.scamqode.R.attr.background, com.jiujie.scamqode.R.attr.back
+groundSplit, com.jiujie.scamqode.R.attr.backgroundStacked, com.jiujie.scamqode.R.attr.contentInsetEnd, com.jiujie.scamq
+ode.R.attr.contentInsetEndWithActions, com.jiujie.scamqode.R.attr.contentInsetLeft, com.jiujie.scamqode.R.attr.contentI
+nsetRight, com.jiujie.scamqode.R.attr.contentInsetStart, com.jiujie.scamqode.R.attr.contentInsetStartWithNavigation, co
+m.jiujie.scamqode.R.attr.customNavigationLayout, com.jiujie.scamqode.R.attr.displayOptions, com.jiujie.scamqode.R.attr.
+divider, com.jiujie.scamqode.R.attr.elevation, com.jiujie.scamqode.R.attr.height, com.jiujie.scamqode.R.attr.hideOnCont
+entScroll, com.jiujie.scamqode.R.attr.homeAsUpIndicator, com.jiujie.scamqode.R.attr.homeLayout, com.jiujie.scamqode.R.a
+ttr.icon, com.jiujie.scamqode.R.attr.indeterminateProgressStyle, com.jiujie.scamqode.R.attr.itemPadding, com.jiujie.sca
+mqode.R.attr.logo, com.jiujie.scamqode.R.attr.navigationMode, com.jiujie.scamqode.R.attr.popupTheme, com.jiujie.scamqod
+e.R.attr.progressBarPadding, com.jiujie.scamqode.R.attr.progressBarStyle, com.jiujie.scamqode.R.attr.subtitle, com.jiuj
+ie.scamqode.R.attr.subtitleTextStyle, com.jiujie.scamqode.R.attr.title, com.jiujie.scamqode.R.attr.titleTextStyle};
+                                                                                                                       
+                                                                                                                       
+     ^
+    符号:   变量 attr
+    位置: 类 R
+  D:\jiujieScan\app\src\main\java\com\lcw\library\imagepicker\R.java:1642: 错误: 找不到符号
+          public static final int[] ActionBar = {com.jiujie.scamqode.R.attr.background, com.jiujie.scamqode.R.attr.back
+groundSplit, com.jiujie.scamqode.R.attr.backgroundStacked, com.jiujie.scamqode.R.attr.contentInsetEnd, com.jiujie.scamq
+ode.R.attr.contentInsetEndWithActions, com.jiujie.scamqode.R.attr.contentInsetLeft, com.jiujie.scamqode.R.attr.contentI
+nsetRight, com.jiujie.scamqode.R.attr.contentInsetStart, com.jiujie.scamqode.R.attr.contentInsetStartWithNavigation, co
+m.jiujie.scamqode.R.attr.customNavigationLayout, com.jiujie.scamqode.R.attr.displayOptions, com.jiujie.scamqode.R.attr.
+divider, com.jiujie.scamqode.R.attr.elevation, com.jiujie.scamqode.R.attr.height, com.jiujie.scamqode.R.attr.hideOnCont
+entScroll, com.jiujie.scamqode.R.attr.homeAsUpIndicator, com.jiujie.scamqode.R.attr.homeLayout, com.jiujie.scamqode.R.a
+ttr.icon, com.jiujie.scamqode.R.attr.indeterminateProgressStyle, com.jiujie.scamqode.R.attr.itemPadding, com.jiujie.sca
+mqode.R.attr.logo, com.jiujie.scamqode.R.attr.navigationMode, com.jiujie.scamqode.R.attr.popupTheme, com.jiujie.scamqod
+e.R.attr.progressBarPadding, com.jiujie.scamqode.R.attr.progressBarStyle, com.jiujie.scamqode.R.attr.subtitle, com.jiuj
+ie.scamqode.R.attr.subtitleTextStyle, com.jiujie.scamqode.R.attr.title, com.jiujie.scamqode.R.attr.titleTextStyle};
+                                                                                                                       
+                                                                                                                       
+                                                            ^
+    符号:   变量 attr
+    位置: 类 R
+  D:\jiujieScan\app\src\main\java\com\lcw\library\imagepicker\R.java:1642: 错误: 找不到符号
+          public static final int[] ActionBar = {com.jiujie.scamqode.R.attr.background, com.jiujie.scamqode.R.attr.back
+groundSplit, com.jiujie.scamqode.R.attr.backgroundStacked, com.jiujie.scamqode.R.attr.contentInsetEnd, com.jiujie.scamq
+ode.R.attr.contentInsetEndWithActions, com.jiujie.scamqode.R.attr.contentInsetLeft, com.jiujie.scamqode.R.attr.contentI
+nsetRight, com.jiujie.scamqode.R.attr.contentInsetStart, com.jiujie.scamqode.R.attr.contentInsetStartWithNavigation, co
+m.jiujie.scamqode.R.attr.customNavigationLayout, com.jiujie.scamqode.R.attr.displayOptions, com.jiujie.scamqode.R.attr.
+divider, com.jiujie.scamqode.R.attr.elevation, com.jiujie.scamqode.R.attr.height, com.jiujie.scamqode.R.attr.hideOnCont
+entScroll, com.jiujie.scamqode.R.attr.homeAsUpIndicator, com.jiujie.scamqode.R.attr.homeLayout, com.jiujie.scamqode.R.a
+ttr.icon, com.jiujie.scamqode.R.attr.indeterminateProgressStyle, com.jiujie.scamqode.R.attr.itemPadding, com.jiujie.sca
+mqode.R.attr.logo, com.jiujie.scamqode.R.attr.navigationMode, com.jiujie.scamqode.R.attr.popupTheme, com.jiujie.scamqod
+e.R.attr.progressBarPadding, com.jiujie.scamqode.R.attr.progressBarStyle, com.jiujie.scamqode.R.attr.subtitle, com.jiuj
+ie.scamqode.R.attr.subtitleTextStyle, com.jiujie.scamqode.R.attr.title, com.jiujie.scamqode.R.attr.titleTextStyle};
+                                                                                                                       
+                                                                                                                       
+                                                                                                         ^
+    符号:   变量 attr
+    位置: 类 R
+  D:\jiujieScan\app\src\main\java\com\lcw\library\imagepicker\R.java:1642: 错误: 找不到符号
+          public static final int[] ActionBar = {com.jiujie.scamqode.R.attr.background, com.jiujie.scamqode.R.attr.back
+groundSplit, com.jiujie.scamqode.R.attr.backgroundStacked, com.jiujie.scamqode.R.attr.contentInsetEnd, com.jiujie.scamq
+ode.R.attr.contentInsetEndWithActions, com.jiujie.scamqode.R.attr.contentInsetLeft, com.jiujie.scamqode.R.attr.contentI
+nsetRight, com.jiujie.scamqode.R.attr.contentInsetStart, com.jiujie.scamqode.R.attr.contentInsetStartWithNavigation, co
+m.jiujie.scamqode.R.attr.customNavigationLayout, com.jiujie.scamqode.R.attr.displayOptions, com.jiujie.scamqode.R.attr.
+divider, com.jiujie.scamqode.R.attr.elevation, com.jiujie.scamqode.R.attr.height, com.jiujie.scamqode.R.attr.hideOnCont
+entScroll, com.jiujie.scamqode.R.attr.homeAsUpIndicator, com.jiujie.scamqode.R.attr.homeLayout, com.jiujie.scamqode.R.a
+ttr.icon, com.jiujie.scamqode.R.attr.indeterminateProgressStyle, com.jiujie.scamqode.R.attr.itemPadding, com.jiujie.sca
+mqode.R.attr.logo, com.jiujie.scamqode.R.attr.navigationMode, com.jiujie.scamqode.R.attr.popupTheme, com.jiujie.scamqod
+e.R.attr.progressBarPadding, com.jiujie.scamqode.R.attr.progressBarStyle, com.jiujie.scamqode.R.attr.subtitle, com.jiuj
+ie.scamqode.R.attr.subtitleTextStyle, com.jiujie.scamqode.R.attr.title, com.jiujie.scamqode.R.attr.titleTextStyle};
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                                ^
+    符号:   变量 attr
+    位置: 类 R
+  D:\jiujieScan\app\src\main\java\com\lcw\library\imagepicker\R.java:1642: 错误: 找不到符号
+          public static final int[] ActionBar = {com.jiujie.scamqode.R.attr.background, com.jiujie.scamqode.R.attr.back
+groundSplit, com.jiujie.scamqode.R.attr.backgroundStacked, com.jiujie.scamqode.R.attr.contentInsetEnd, com.jiujie.scamq
+ode.R.attr.contentInsetEndWithActions, com.jiujie.scamqode.R.attr.contentInsetLeft, com.jiujie.scamqode.R.attr.contentI
+nsetRight, com.jiujie.scamqode.R.attr.contentInsetStart, com.jiujie.scamqode.R.attr.contentInsetStartWithNavigation, co
+m.jiujie.scamqode.R.attr.customNavigationLayout, com.jiujie.scamqode.R.attr.displayOptions, com.jiujie.scamqode.R.attr.
+divider, com.jiujie.scamqode.R.attr.elevation, com.jiujie.scamqode.R.attr.height, com.jiujie.scamqode.R.attr.hideOnCont
+entScroll, com.jiujie.scamqode.R.attr.homeAsUpIndicator, com.jiujie.scamqode.R.attr.homeLayout, com.jiujie.scamqode.R.a
+ttr.icon, com.jiujie.scamqode.R.attr.indeterminateProgressStyle, com.jiujie.scamqode.R.attr.itemPadding, com.jiujie.sca
+mqode.R.attr.logo, com.jiujie.scamqode.R.attr.navigationMode, com.jiujie.scamqode.R.attr.popupTheme, com.jiujie.scamqod
+e.R.attr.progressBarPadding, com.jiujie.scamqode.R.attr.progressBarStyle, com.jiujie.scamqode.R.attr.subtitle, com.jiuj
+ie.scamqode.R.attr.subtitleTextStyle, com.jiujie.scamqode.R.attr.title, com.jiujie.scamqode.R.attr.titleTextStyle};
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                                                                              ^
+    符号:   变量 attr
+    位置: 类 R
+  D:\jiujieScan\app\src\main\java\com\lcw\library\imagepicker\R.java:1642: 错误: 找不到符号
+          public static final int[] ActionBar = {com.jiujie.scamqode.R.attr.background, com.jiujie.scamqode.R.attr.back
+groundSplit, com.jiujie.scamqode.R.attr.backgroundStacked, com.jiujie.scamqode.R.attr.contentInsetEnd, com.jiujie.scamq
+ode.R.attr.contentInsetEndWithActions, com.jiujie.scamqode.R.attr.contentInsetLeft, com.jiujie.scamqode.R.attr.contentI
+nsetRight, com.jiujie.scamqode.R.attr.contentInsetStart, com.jiujie.scamqode.R.attr.contentInsetStartWithNavigation, co
+m.jiujie.scamqode.R.attr.customNavigationLayout, com.jiujie.scamqode.R.attr.displayOptions, com.jiujie.scamqode.R.attr.
+divider, com.jiujie.scamqode.R.attr.elevation, com.jiujie.scamqode.R.attr.height, com.jiujie.scamqode.R.attr.hideOnCont
+entScroll, com.jiujie.scamqode.R.attr.homeAsUpIndicator, com.jiujie.scamqode.R.attr.homeLayout, com.jiujie.scamqode.R.a
+ttr.icon, com.jiujie.scamqode.R.attr.indeterminateProgressStyle, com.jiujie.scamqode.R.attr.itemPadding, com.jiujie.sca
+mqode.R.attr.logo, com.jiujie.scamqode.R.attr.navigationMode, com.jiujie.scamqode.R.attr.popupTheme, com.jiujie.scamqod
+e.R.attr.progressBarPadding, com.jiujie.scamqode.R.attr.progressBarStyle, com.jiujie.scamqode.R.attr.subtitle, com.jiuj
+ie.scamqode.R.attr.subtitleTextStyle, com.jiujie.scamqode.R.attr.title, com.jiujie.scamqode.R.attr.titleTextStyle};
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                   ^
+    符号:   变量 attr
+    位置: 类 R
+  D:\jiujieScan\app\src\main\java\com\lcw\library\imagepicker\R.java:1642: 错误: 找不到符号
+          public static final int[] ActionBar = {com.jiujie.scamqode.R.attr.background, com.jiujie.scamqode.R.attr.back
+groundSplit, com.jiujie.scamqode.R.attr.backgroundStacked, com.jiujie.scamqode.R.attr.contentInsetEnd, com.jiujie.scamq
+ode.R.attr.contentInsetEndWithActions, com.jiujie.scamqode.R.attr.contentInsetLeft, com.jiujie.scamqode.R.attr.contentI
+nsetRight, com.jiujie.scamqode.R.attr.contentInsetStart, com.jiujie.scamqode.R.attr.contentInsetStartWithNavigation, co
+m.jiujie.scamqode.R.attr.customNavigationLayout, com.jiujie.scamqode.R.attr.displayOptions, com.jiujie.scamqode.R.attr.
+divider, com.jiujie.scamqode.R.attr.elevation, com.jiujie.scamqode.R.attr.height, com.jiujie.scamqode.R.attr.hideOnCont
+entScroll, com.jiujie.scamqode.R.attr.homeAsUpIndicator, com.jiujie.scamqode.R.attr.homeLayout, com.jiujie.scamqode.R.a
+ttr.icon, com.jiujie.scamqode.R.attr.indeterminateProgressStyle, com.jiujie.scamqode.R.attr.itemPadding, com.jiujie.sca
+mqode.R.attr.logo, com.jiujie.scamqode.R.attr.navigationMode, com.jiujie.scamqode.R.attr.popupTheme, com.jiujie.scamqod
+e.R.attr.progressBarPadding, com.jiujie.scamqode.R.attr.progressBarStyle, com.jiujie.scamqode.R.attr.subtitle, com.jiuj
+ie.scamqode.R.attr.subtitleTextStyle, com.jiujie.scamqode.R.attr.title, com.jiujie.scamqode.R.attr.titleTextStyle};
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                                                                      ^
+    符号:   变量 attr
+    位置: 类 R
+  D:\jiujieScan\app\src\main\java\com\lcw\library\imagepicker\R.java:1642: 错误: 找不到符号
+          public static final int[] ActionBar = {com.jiujie.scamqode.R.attr.background, com.jiujie.scamqode.R.attr.back
+groundSplit, com.jiujie.scamqode.R.attr.backgroundStacked, com.jiujie.scamqode.R.attr.contentInsetEnd, com.jiujie.scamq
+ode.R.attr.contentInsetEndWithActions, com.jiujie.scamqode.R.attr.contentInsetLeft, com.jiujie.scamqode.R.attr.contentI
+nsetRight, com.jiujie.scamqode.R.attr.contentInsetStart, com.jiujie.scamqode.R.attr.contentInsetStartWithNavigation, co
+m.jiujie.scamqode.R.attr.customNavigationLayout, com.jiujie.scamqode.R.attr.displayOptions, com.jiujie.scamqode.R.attr.
+divider, com.jiujie.scamqode.R.attr.elevation, com.jiujie.scamqode.R.attr.height, com.jiujie.scamqode.R.attr.hideOnCont
+entScroll, com.jiujie.scamqode.R.attr.homeAsUpIndicator, com.jiujie.scamqode.R.attr.homeLayout, com.jiujie.scamqode.R.a
+ttr.icon, com.jiujie.scamqode.R.attr.indeterminateProgressStyle, com.jiujie.scamqode.R.attr.itemPadding, com.jiujie.sca
+mqode.R.attr.logo, com.jiujie.scamqode.R.attr.navigationMode, com.jiujie.scamqode.R.attr.popupTheme, com.jiujie.scamqod
+e.R.attr.progressBarPadding, com.jiujie.scamqode.R.attr.progressBarStyle, com.jiujie.scamqode.R.attr.subtitle, com.jiuj
+ie.scamqode.R.attr.subtitleTextStyle, com.jiujie.scamqode.R.attr.title, com.jiujie.scamqode.R.attr.titleTextStyle};
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                                                                                                                 ^
+    符号:   变量 attr
+    位置: 类 R
+  D:\jiujieScan\app\src\main\java\com\lcw\library\imagepicker\R.java:1642: 错误: 找不到符号
+          public static final int[] ActionBar = {com.jiujie.scamqode.R.attr.background, com.jiujie.scamqode.R.attr.back
+groundSplit, com.jiujie.scamqode.R.attr.backgroundStacked, com.jiujie.scamqode.R.attr.contentInsetEnd, com.jiujie.scamq
+ode.R.attr.contentInsetEndWithActions, com.jiujie.scamqode.R.attr.contentInsetLeft, com.jiujie.scamqode.R.attr.contentI
+nsetRight, com.jiujie.scamqode.R.attr.contentInsetStart, com.jiujie.scamqode.R.attr.contentInsetStartWithNavigation, co
+m.jiujie.scamqode.R.attr.customNavigationLayout, com.jiujie.scamqode.R.attr.displayOptions, com.jiujie.scamqode.R.attr.
+divider, com.jiujie.scamqode.R.attr.elevation, com.jiujie.scamqode.R.attr.height, com.jiujie.scamqode.R.attr.hideOnCont
+entScroll, com.jiujie.scamqode.R.attr.homeAsUpIndicator, com.jiujie.scamqode.R.attr.homeLayout, com.jiujie.scamqode.R.a
+ttr.icon, com.jiujie.scamqode.R.attr.indeterminateProgressStyle, com.jiujie.scamqode.R.attr.itemPadding, com.jiujie.sca
+mqode.R.attr.logo, com.jiujie.scamqode.R.attr.navigationMode, com.jiujie.scamqode.R.attr.popupTheme, com.jiujie.scamqod
+e.R.attr.progressBarPadding, com.jiujie.scamqode.R.attr.progressBarStyle, com.jiujie.scamqode.R.attr.subtitle, com.jiuj
+ie.scamqode.R.attr.subtitleTextStyle, com.jiujie.scamqode.R.attr.title, com.jiujie.scamqode.R.attr.titleTextStyle};
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                              ^
+    符号:   变量 attr
+    位置: 类 R
+  D:\jiujieScan\app\src\main\java\com\lcw\library\imagepicker\R.java:1642: 错误: 找不到符号
+          public static final int[] ActionBar = {com.jiujie.scamqode.R.attr.background, com.jiujie.scamqode.R.attr.back
+groundSplit, com.jiujie.scamqode.R.attr.backgroundStacked, com.jiujie.scamqode.R.attr.contentInsetEnd, com.jiujie.scamq
+ode.R.attr.contentInsetEndWithActions, com.jiujie.scamqode.R.attr.contentInsetLeft, com.jiujie.scamqode.R.attr.contentI
+nsetRight, com.jiujie.scamqode.R.attr.contentInsetStart, com.jiujie.scamqode.R.attr.contentInsetStartWithNavigation, co
+m.jiujie.scamqode.R.attr.customNavigationLayout, com.jiujie.scamqode.R.attr.displayOptions, com.jiujie.scamqode.R.attr.
+divider, com.jiujie.scamqode.R.attr.elevation, com.jiujie.scamqode.R.attr.height, com.jiujie.scamqode.R.attr.hideOnCont
+entScroll, com.jiujie.scamqode.R.attr.homeAsUpIndicator, com.jiujie.scamqode.R.attr.homeLayout, com.jiujie.scamqode.R.a
+ttr.icon, com.jiujie.scamqode.R.attr.indeterminateProgressStyle, com.jiujie.scamqode.R.attr.itemPadding, com.jiujie.sca
+mqode.R.attr.logo, com.jiujie.scamqode.R.attr.navigationMode, com.jiujie.scamqode.R.attr.popupTheme, com.jiujie.scamqod
+e.R.attr.progressBarPadding, com.jiujie.scamqode.R.attr.progressBarStyle, com.jiujie.scamqode.R.attr.subtitle, com.jiuj
+ie.scamqode.R.attr.subtitleTextStyle, com.jiujie.scamqode.R.attr.title, com.jiujie.scamqode.R.attr.titleTextStyle};
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                                                                    ^
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.0.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+15 actionable tasks: 7 executed, 8 up-to-date
+    符号:   变量 attr
+    位置: 类 R
+  D:\jiujieScan\app\src\main\java\com\lcw\library\imagepicker\R.java:1642: 错误: 找不到符号
+          public static final int[] ActionBar = {com.jiujie.scamqode.R.attr.background, com.jiujie.scamqode.R.attr.back
+groundSplit, com.jiujie.scamqode.R.attr.backgroundStacked, com.jiujie.scamqode.R.attr.contentInsetEnd, com.jiujie.scamq
+ode.R.attr.contentInsetEndWithActions, com.jiujie.scamqode.R.attr.contentInsetLeft, com.jiujie.scamqode.R.attr.contentI
+nsetRight, com.jiujie.scamqode.R.attr.contentInsetStart, com.jiujie.scamqode.R.attr.contentInsetStartWithNavigation, co
+m.jiujie.scamqode.R.attr.customNavigationLayout, com.jiujie.scamqode.R.attr.displayOptions, com.jiujie.scamqode.R.attr.
+divider, com.jiujie.scamqode.R.attr.elevation, com.jiujie.scamqode.R.attr.height, com.jiujie.scamqode.R.attr.hideOnCont
+entScroll, com.jiujie.scamqode.R.attr.homeAsUpIndicator, com.jiujie.scamqode.R.attr.homeLayout, com.jiujie.scamqode.R.a
+ttr.icon, com.jiujie.scamqode.R.attr.indeterminateProgressStyle, com.jiujie.scamqode.R.attr.itemPadding, com.jiujie.sca
+mqode.R.attr.logo, com.jiujie.scamqode.R.attr.navigationMode, com.jiujie.scamqode.R.attr.popupTheme, com.jiujie.scamqod
+e.R.attr.progressBarPadding, com.jiujie.scamqode.R.attr.progressBarStyle, com.jiujie.scamqode.R.attr.subtitle, com.jiuj
+ie.scamqode.R.attr.subtitleTextStyle, com.jiujie.scamqode.R.attr.title, com.jiujie.scamqode.R.attr.titleTextStyle};
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                                                                                                       ^
+    符号:   变量 attr
+    位置: 类 R
+  注: 有关详细信息, 请使用 -Xlint:unchecked 重新编译。
+  注: 某些输入文件使用或覆盖了已过时的 API。
+  注: 某些输入文件使用了未经检查或不安全的操作。
+  100 个错误
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to generate a Build Scan (Powered by Develocity).
+
+BUILD FAILED in 20s

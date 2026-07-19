@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/layout_actionBar" layout="@layout/include_layout_actionbar" />
+    <RelativeLayout android:id="@id/rl_main_bottom" android:background="#303030" android:layout_width="match_parent" android:layout_height="50.0dp" android:layout_alignParentBottom="true">
+        <TextView android:textSize="16.0sp" android:textColor="@android:color/white" android:gravity="center" android:id="@id/tv_main_imageFolders" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="10.0dp" android:text="@string/all_media" android:drawableRight="@mipmap/icon_album_index" android:drawablePadding="4.0dp" android:layout_alignParentLeft="true" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/rl_main_bottom" android:layout_below="@id/layout_actionBar">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_main_images" android:background="@android:color/black" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <TextView android:textColor="@color/text_color_white" android:gravity="center_vertical" android:id="@id/tv_image_time" android:background="@color/text_bg_gray" android:paddingLeft="16.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="24.0dp" />
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,718 @@
+[
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_mudemodeture.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\mudemodeture.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_computer_weak.wav.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\computer_weak.wav"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_navigation_empty_icon.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\navigation_empty_icon.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_night.wav.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\night.wav"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_m3_tabs_background.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\m3_tabs_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_antitriangle.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\antitriangle.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_apple.png.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\apple.png"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_btn_checkbox_checked_to_unchecked_mtrl_animation.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\btn_checkbox_checked_to_unchecked_mtrl_animation.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_m3_popupmenu_background_overlay.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\m3_popupmenu_background_overlay.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_btn_radio_on_to_off_mtrl_animation.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\btn_radio_on_to_off_mtrl_animation.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_four.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\four.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_equ.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\equ.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_ic_mtrl_chip_checked_circle.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\ic_mtrl_chip_checked_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_logarithm.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\logarithm.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_arctan.wav.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\arctan.wav"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\layout_task_item_tag.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\layout\\task_item_tag.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_error.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\error.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_first.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\first.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_btn_checkbox_checked_mtrl.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\btn_checkbox_checked_mtrl.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_test_level_drawable.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\test_level_drawable.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_pt.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\pt.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_brackets.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\brackets.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_reciprocal.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\reciprocal.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\layout_item_scan_header.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\layout\\item_scan_header.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_radian.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\radian.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_mod.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\mod.mp3"
+    },
+    {
+        "merged": "com.jiujie.scamqode.app-debug-38:/drawable-anydpi-v24_ic_launcher_foreground.xml.flat",
+        "source": "com.jiujie.scamqode.app-main-40:/drawable-anydpi-v24/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\mipmap-xxhdpi_icon_image_folder.png.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\mipmap-xxhdpi\\icon_image_folder.png"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_ic_m3_chip_checked_circle.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\ic_m3_chip_checked_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_e.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\e.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_mudemodefalse.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\mudemodefalse.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_del.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\del.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_ic_pending.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\ic_pending.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\mipmap-xxhdpi_icon_image_check.png.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\mipmap-xxhdpi\\icon_image_check.png"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\mipmap-mdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\mipmap-mdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_btn_checkbox_unchecked_to_checked_mtrl_animation.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\btn_checkbox_unchecked_to_checked_mtrl_animation.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_shape_corner_blue.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\shape_corner_blue.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\layout_item_recyclerview_video.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\layout\\item_recyclerview_video.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_nine.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\nine.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\mipmap-xxhdpi_icon_image_checked.png.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\mipmap-xxhdpi\\icon_image_checked.png"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\mipmap-xxxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\layout_window_image_folders.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\layout\\window_image_folders.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_ic_keyboard_black_24dp.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\ic_keyboard_black_24dp.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_ic_empty_list.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\ic_empty_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_ic_m3_chip_check.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\ic_m3_chip_check.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_ic_play_circle.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\ic_play_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_power.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\power.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\layout_zxing_capture.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\layout\\zxing_capture.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable-v23_m3_selection_control_ripple.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable-v23\\m3_selection_control_ripple.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\mipmap-hdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_positivetriangle.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\positivetriangle.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_event_incomplete.png.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\event_incomplete.png"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\layout_item_recyclerview_image.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\layout\\item_recyclerview_image.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\layout_fragment_bulk_scan.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\layout\\fragment_bulk_scan.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_btn_radio_on_mtrl.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\btn_radio_on_mtrl.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_mul.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\mul.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_two.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\two.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_event_complete.png.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\event_complete.png"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\mipmap-xxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_shape_pending_scan_selected.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\shape_pending_scan_selected.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_eight.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\eight.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_ic_check_circle.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\ic_check_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\layout_item_recyclerview_camera.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\layout\\item_recyclerview_camera.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable-hdpi_man_03_none.png.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable-hdpi\\man_03_none.png"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_ic_cancel_grey_400_24dp.png.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\ic_cancel_grey_400_24dp.png"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_left.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\left.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_ic_m3_chip_close.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\ic_m3_chip_close.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable-v23_m3_tabs_transparent_background.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable-v23\\m3_tabs_transparent_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\layout_item_loading.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\layout\\item_loading.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_welcomeword.wav.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\welcomeword.wav"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable-hdpi_notify_panel_notification_icon_bg.png.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable-hdpi\\notify_panel_notification_icon_bg.png"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_wan.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\wan.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_burden.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\burden.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\layout_activity_custom_scan.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\layout\\activity_custom_scan.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_ic_clock_black_24dp.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\ic_clock_black_24dp.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_one.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\one.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\mipmap-xxhdpi_icon_album_index.png.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\mipmap-xxhdpi\\icon_album_index.png"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_shape_corner_.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\shape_corner_.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable-hdpi_man_04_pressed.png.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable-hdpi\\man_04_pressed.png"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_ic_delete.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\ic_delete.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\layout_fragment_main_merged.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\layout\\fragment_main_merged.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\xml_image_picker.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\xml\\image_picker.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_tan.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\tan.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_weak_btn.wav.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\weak_btn.wav"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_six.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\six.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\layout_activity_imagepicker.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\layout\\activity_imagepicker.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_zxing_beep.ogg.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\zxing_beep.ogg"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_ic_mtrl_chip_close_circle.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\ic_mtrl_chip_close_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_five.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\five.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_setzero.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\setzero.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_yi.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\yi.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\mipmap-xxhdpi_icon_image_default.png.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\mipmap-xxhdpi\\icon_image_default.png"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_m3_tabs_line_indicator.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\m3_tabs_line_indicator.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_squared.wav.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\squared.wav"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable-v23_m3_tabs_background.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable-v23\\m3_tabs_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_notrecognize.wav.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\notrecognize.wav"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_add.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\add.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_seven.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\seven.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_say.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\say.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable-hdpi_man_03_pressed.png.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable-hdpi\\man_03_pressed.png"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_weak.wav.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\weak.wav"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\layout_set_week_dialog_new_info.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\layout\\set_week_dialog_new_info.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_m3_tabs_rounded_line_indicator.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\m3_tabs_rounded_line_indicator.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\mipmap-hdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\mipmap-hdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_remeber.wav.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\remeber.wav"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_avd_show_password.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\avd_show_password.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\mipmap-xxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\mipmap-xxhdpi_icon_image_camera.png.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\mipmap-xxhdpi\\icon_image_camera.png"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable-xhdpi_notify_panel_notification_icon_bg.png.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable-xhdpi\\notify_panel_notification_icon_bg.png"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_btn_checkbox_unchecked_mtrl.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\btn_checkbox_unchecked_mtrl.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_shi.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\shi.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\layout_fragment_main.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\layout\\fragment_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable-hdpi_man_02_none.png.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable-hdpi\\man_02_none.png"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\layout_zxing_barcode_scanner.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\layout\\zxing_barcode_scanner.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\mipmap-xxhdpi_icon_video_play.png.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\mipmap-xxhdpi\\icon_video_play.png"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_qian.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\qian.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable-hdpi_man_02_pressed.png.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable-hdpi\\man_02_pressed.png"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_pai.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\pai.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\mipmap-xxhdpi_icon_gif.png.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\mipmap-xxhdpi\\icon_gif.png"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_ic_mtrl_checked_circle.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\ic_mtrl_checked_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable-hdpi_man_01_none.png.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable-hdpi\\man_01_none.png"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_copy.wav.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\copy.wav"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\mipmap-xxhdpi_icon_video.png.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\mipmap-xxhdpi\\icon_video.png"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\mipmap-xxhdpi_icon_actionbar_back.png.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\mipmap-xxhdpi\\icon_actionbar_back.png"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\xml_file_paths.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\xml\\file_paths.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_zero.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\zero.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_log.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\log.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable-v23_m3_radiobutton_ripple.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable-v23\\m3_radiobutton_ripple.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable-hdpi_man_01_pressed.png.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable-hdpi\\man_01_pressed.png"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_shape_pending_scan_selected_green.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\shape_pending_scan_selected_green.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable-anydpi-v24_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable-anydpi-v24\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_avd_hide_password.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\avd_hide_password.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_add.png.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\add.png"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_shape_corner_yellow.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\shape_corner_yellow.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_wakeup.wav.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\wakeup.wav"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable-v23_m3_popupmenu_background_overlay.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable-v23\\m3_popupmenu_background_overlay.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\layout_item_scan_record.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\layout\\item_scan_record.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_btn_radio_off_to_on_mtrl_animation.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\btn_radio_off_to_on_mtrl_animation.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_selector_bt_commit.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\selector_bt_commit.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_angle.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\angle.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\layout_item_recyclerview_folder.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\layout\\item_recyclerview_folder.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_day.wav.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\day.wav"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\mipmap-xhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\layout_activity_pending_scan_list.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\layout\\activity_pending_scan_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable-mdpi_notify_panel_notification_icon_bg.png.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable-mdpi\\notify_panel_notification_icon_bg.png"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\mipmap-xxhdpi_icon_image_folder_checked.png.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\mipmap-xxhdpi\\icon_image_folder_checked.png"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_factorial.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\factorial.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_cos.wav.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\cos.wav"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_test_custom_background.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\test_custom_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\layout_set_week_dialog.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\layout\\set_week_dialog.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\mipmap-xhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_guijiu.png.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\guijiu.png"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_sin.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\sin.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\layout_item_pending_scan.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\layout\\item_pending_scan.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\layout_include_layout_actionbar.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\layout\\include_layout_actionbar.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_div.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\div.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\mipmap-xxxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_prescribe.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\prescribe.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_arcsin.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\arcsin.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\layout_activity_pre_image.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\layout\\activity_pre_image.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_btn_radio_off_mtrl.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\btn_radio_off_mtrl.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_three.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\three.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_right.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\right.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_history.wav.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\history.wav"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable-hdpi_man_04_none.png.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable-hdpi\\man_04_none.png"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_repeatt.wav.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\repeatt.wav"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_arccos.wav.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\arccos.wav"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_sub.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\sub.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_delcomplete.wav.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\delcomplete.wav"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable_ic_mtrl_chip_checked_black.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable\\ic_mtrl_chip_checked_black.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_capital.wav.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\capital.wav"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\drawable-v23_m3_appbar_background.xml.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\drawable-v23\\m3_appbar_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_bai.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\bai.mp3"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\mipmap-mdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-debug-38:\\raw_square.mp3.flat",
+        "source": "C:\\Users\\ppjump\\.gradle\\daemon\\9.0.0\\com.jiujie.scamqode.app-main-40:\\raw\\square.mp3"
+    }
+]

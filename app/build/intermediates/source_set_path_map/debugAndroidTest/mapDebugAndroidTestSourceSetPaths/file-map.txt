@@ -1,0 +1,4 @@
+com.jiujie.scamqode.test.app-androidTest-0 D:\jiujieScan\app\build\generated\res\resValues\androidTest\debug
+com.jiujie.scamqode.test.app-mergeDebugAndroidTestResources-1 D:\jiujieScan\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.jiujie.scamqode.test.app-mergeDebugAndroidTestResources-2 D:\jiujieScan\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.jiujie.scamqode.test.app-debugAndroidTest-3 D:\jiujieScan\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="@color/white"
+    android:padding="2dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="4dp"
+    android:elevation="2dp">
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <TextView
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="@color/colorAccent"
+            android:id="@+id/tv_order_number"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="XD-MY-2025-10-16-004"
+            android:layout_weight="2"
+            android:paddingStart="@dimen/permission_dp_3"/>
+        <TextView
+            android:textSize="12sp"
+            android:textColor="@color/gray75"
+            android:gravity="end"
+            android:id="@+id/tv_create_time"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="创建: 10-18 14:30"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/permission_dp_3"/>
+    </LinearLayout>
+    <TextView
+        android:textSize="12sp"
+        android:textColor="@color/colorLightGreen"
+        android:id="@+id/tv_product_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="品名: 53度贵酒新心品 500ml*6"
+        android:paddingStart="@dimen/permission_dp_3"/>
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp">
+        <TextView
+            android:textSize="12sp"
+            android:id="@+id/tv_scanned_count"
+            android:visibility="gone"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="已扫: 0"
+            android:layout_weight="1"/>
+    </LinearLayout>
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <TextView
+            android:textSize="11sp"
+            android:textColor="@color/color_text_0"
+            android:id="@+id/tv_customer_name"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:text="客户: 广西百色顺兴商贸有限公司"
+            android:layout_weight="1"
+            android:paddingStart="@dimen/permission_dp_3"/>
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/permission_dp_10">
+            <TextView
+                android:textSize="12sp"
+                android:textColor="@color/colorLightGreen"
+                android:gravity="center"
+                android:id="@+id/tv_piece_count"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:text="总: 100"
+                android:layout_weight="1"/>
+            <TextView
+                android:textSize="12sp"
+                android:textColor="@color/red"
+                android:gravity="center"
+                android:id="@+id/tv_remaining_count"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:text="余: 100"
+                android:layout_weight="1"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
